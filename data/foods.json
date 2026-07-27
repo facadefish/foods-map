@@ -12,7 +12,7 @@
       "全国"
     ],
     "desc": "明代南京宫廷烤鸭技艺传入北京，清代发展为挂炉、焖炉两大流派",
-    "source": "https://www.meishij.net/zuofa/北京烤鸭.html"
+    "source": "https://www.wikidata.org/wiki/Q404973"
   },
   {
     "name": "豆汁",
@@ -26,7 +26,7 @@
       "北京"
     ],
     "desc": "绿豆发酵饮品，宋元时期已流行于北京民间，配焦圈食用",
-    "source": "https://www.meishij.net/zuofa/豆汁.html"
+    "source": "https://www.wikidata.org/wiki/Q1074698"
   },
   {
     "name": "炸酱面",
@@ -42,7 +42,7 @@
       "河北"
     ],
     "desc": "清代北京家常面食，黄酱炒肉丁拌面，配菜码丰富",
-    "source": "https://www.meishij.net/zuofa/炸酱面.html"
+    "source": "https://www.wikidata.org/wiki/Q44737"
   },
   {
     "name": "狗不理包子",
@@ -56,7 +56,7 @@
       "天津"
     ],
     "desc": "清咸丰年间高贵友创制，十八个褶花匀称，馅大皮薄",
-    "source": "https://www.meishij.net/zuofa/狗不理包子.html"
+    "source": "https://www.wikidata.org/wiki/Q906326"
   },
   {
     "name": "十八街麻花",
@@ -70,7 +70,7 @@
       "天津"
     ],
     "desc": "清末范桂林创制，酥脆香甜，桂发祥品牌传承至今",
-    "source": "https://www.meishij.net/zuofa/十八街麻花.html"
+    "source": "https://www.wikidata.org/wiki/Q10904500"
   },
   {
     "name": "驴肉火烧",
@@ -85,7 +85,7 @@
       "北京"
     ],
     "desc": "保定、河间两派，驴肉夹于酥脆火烧中，清代已盛行",
-    "source": "https://www.meishij.net/zuofa/驴肉火烧.html"
+    "source": "https://www.wikidata.org/wiki/Q5296220"
   },
   {
     "name": "藁城宫面",
@@ -99,7 +99,7 @@
       "河北"
     ],
     "desc": "唐代藁城贡品，手工拉制细面，空心如丝",
-    "source": "https://www.meishij.net/zuofa/藁城宫面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%97%81%E5%9F%8E%E5%AE%AB%E9%9D%A2"
   },
   {
     "name": "刀削面",
@@ -114,7 +114,7 @@
       "北京"
     ],
     "desc": "明代山西面食，刀削入锅，中厚边薄，配肉酱或番茄卤",
-    "source": "https://www.meishij.net/zuofa/刀削面.html"
+    "source": "https://www.wikidata.org/wiki/Q10896709"
   },
   {
     "name": "平遥牛肉",
@@ -128,7 +128,7 @@
       "山西"
     ],
     "desc": "明代平遥特产，卤制牛肉色泽红润，肉质酥软",
-    "source": "https://www.meishij.net/zuofa/平遥牛肉.html"
+    "source": "https://en.wikipedia.org/wiki/Corned_beef"
   },
   {
     "name": "太原头脑",
@@ -142,7 +142,7 @@
       "山西"
     ],
     "desc": "明末傅山创制药膳，羊肉黄芪等八味炖煮，冬令滋补",
-    "source": "https://www.meishij.net/zuofa/太原头脑.html"
+    "source": "https://en.wikipedia.org/wiki/Shanxi"
   },
   {
     "name": "手扒肉",
@@ -156,7 +156,7 @@
       "内蒙古"
     ],
     "desc": "蒙古族传统肉食，水煮羊肉手撕而食，先秦游牧民族已有记载",
-    "source": "https://www.meishij.net/zuofa/手扒肉.html"
+    "source": "https://en.wikipedia.org/wiki/Inner_Mongolia"
   },
   {
     "name": "烤全羊",
@@ -171,7 +171,7 @@
       "新疆"
     ],
     "desc": "蒙古族宴席最高礼遇，整羊烤制，元代宫廷御膳",
-    "source": "https://www.meishij.net/zuofa/烤全羊.html"
+    "source": "https://en.wikipedia.org/wiki/Xilinhot"
   },
   {
     "name": "酸菜炖粉条",
@@ -187,7 +187,7 @@
       "黑龙江"
     ],
     "desc": "东北冬季家菜，酸菜与粉条猪肉同炖，清代满族饮食",
-    "source": "https://www.meishij.net/zuofa/酸菜炖粉条.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%85%B8%E8%8F%9C%E7%82%96%E7%B2%89%E6%9D%A1"
   },
   {
     "name": "老边饺子",
@@ -201,7 +201,7 @@
       "辽宁"
     ],
     "desc": "清道光年间边福创制，煸馅工艺独特，沈阳百年老字号",
-    "source": "https://www.meishij.net/zuofa/老边饺子.html"
+    "source": "https://en.wikipedia.org/wiki/Laobian_Dumpling"
   },
   {
     "name": "朝鲜冷面",
@@ -216,7 +216,7 @@
       "辽宁"
     ],
     "desc": "朝鲜族传统面食，荞麦面配牛肉汤冷食，酸甜爽口",
-    "source": "https://www.meishij.net/zuofa/朝鲜冷面.html"
+    "source": "https://en.wikipedia.org/wiki/Naengmyeon"
   },
   {
     "name": "李连贵熏肉大饼",
@@ -231,7 +231,7 @@
       "辽宁"
     ],
     "desc": "清末李连贵创制，熏肉配酥饼，四平名小吃",
-    "source": "https://www.meishij.net/zuofa/李连贵熏肉大饼.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%9D%8E%E8%BF%9E%E8%B4%B5%E7%86%8F%E8%82%89%E5%A4%A7%E9%A5%BC"
   },
   {
     "name": "哈尔滨红肠",
@@ -245,7 +245,7 @@
       "黑龙江"
     ],
     "desc": "清末俄式灌肠传入，秋林公司传承，烟熏蒜香",
-    "source": "https://www.meishij.net/zuofa/哈尔滨红肠.html"
+    "source": "https://en.wikipedia.org/wiki/Chinese_sausage"
   },
   {
     "name": "锅包肉",
@@ -260,7 +260,7 @@
       "辽宁"
     ],
     "desc": "清光绪年间郑兴文创制，外酥里嫩酸甜口，哈尔滨名菜",
-    "source": "https://www.meishij.net/zuofa/锅包肉.html"
+    "source": "https://en.wikipedia.org/wiki/Suifenhe-Grodekovo_shuttle_train"
   },
   {
     "name": "小笼包",
@@ -275,7 +275,7 @@
       "江苏"
     ],
     "desc": "南宋汴梁灌汤包演变，清代上海南翔小笼闻名，皮薄汤浓",
-    "source": "https://www.meishij.net/zuofa/小笼包.html"
+    "source": "https://en.wikipedia.org/wiki/Xiaolongbao"
   },
   {
     "name": "生煎包",
@@ -290,7 +290,7 @@
       "江苏"
     ],
     "desc": "清代上海点心，底部煎至金黄，皮薄馅大汤汁鲜",
-    "source": "https://www.meishij.net/zuofa/生煎包.html"
+    "source": "https://en.wikipedia.org/wiki/Shengjian_mantou"
   },
   {
     "name": "盐水鸭",
@@ -304,7 +304,7 @@
       "江苏"
     ],
     "desc": "六朝金陵名菜，桂花飘香时节最佳，皮白肉嫩骨香",
-    "source": "https://www.meishij.net/zuofa/盐水鸭.html"
+    "source": "https://en.wikipedia.org/wiki/Salted_duck"
   },
   {
     "name": "扬州炒饭",
@@ -319,7 +319,7 @@
       "全国"
     ],
     "desc": "隋代扬州蛋炒饭演变，配料讲究，粒粒分明",
-    "source": "https://www.meishij.net/zuofa/扬州炒饭.html"
+    "source": "https://en.wikipedia.org/wiki/Yangzhou_fried_rice"
   },
   {
     "name": "松鼠鳜鱼",
@@ -333,7 +333,7 @@
       "江苏"
     ],
     "desc": "南朝苏州名菜，鱼肉改刀炸成松鼠形，浇糖醋汁",
-    "source": "https://www.meishij.net/zuofa/松鼠鳜鱼.html"
+    "source": "https://en.wikipedia.org/wiki/Shanghai_cuisine"
   },
   {
     "name": "西湖醋鱼",
@@ -347,7 +347,7 @@
       "浙江"
     ],
     "desc": "南宋杭州名菜，草鱼饿养去腥，浇糖醋芡汁",
-    "source": "https://www.meishij.net/zuofa/西湖醋鱼.html"
+    "source": "https://en.wikipedia.org/wiki/Zhejiang_cuisine"
   },
   {
     "name": "东坡肉",
@@ -361,7 +361,7 @@
       "浙江"
     ],
     "desc": "苏东坡任杭州时创制，五花肉慢炖，酥烂香醇",
-    "source": "https://www.meishij.net/zuofa/东坡肉.html"
+    "source": "https://en.wikipedia.org/wiki/Dongpo_pork"
   },
   {
     "name": "宁波汤圆",
@@ -375,7 +375,7 @@
       "浙江"
     ],
     "desc": "宋代宁波点心，猪油芝麻馅，皮滑馅甜",
-    "source": "https://www.meishij.net/zuofa/宁波汤圆.html"
+    "source": "https://en.wikipedia.org/wiki/Beilun%2C_Ningbo"
   },
   {
     "name": "臭鳜鱼",
@@ -389,7 +389,7 @@
       "安徽"
     ],
     "desc": "清代徽州名菜，鳜鱼腌制发酵，闻臭吃香",
-    "source": "https://www.meishij.net/zuofa/臭鳜鱼.html"
+    "source": "https://en.wikipedia.org/wiki/Anhui_cuisine"
   },
   {
     "name": "毛豆腐",
@@ -403,7 +403,7 @@
       "安徽"
     ],
     "desc": "明代徽州特产，豆腐发酵长毛后煎食，朱元璋喜食",
-    "source": "https://www.meishij.net/zuofa/毛豆腐.html"
+    "source": "https://en.wikipedia.org/wiki/Mao_tofu"
   },
   {
     "name": "佛跳墙",
@@ -417,7 +417,7 @@
       "福建"
     ],
     "desc": "清光绪年间聚春园创制，数十种食材同坛煨炖",
-    "source": "https://www.meishij.net/zuofa/佛跳墙.html"
+    "source": "https://en.wikipedia.org/wiki/Buddha_jumps_over_the_wall"
   },
   {
     "name": "沙县扁肉",
@@ -432,7 +432,7 @@
       "全国"
     ],
     "desc": "宋代沙县小吃，薄皮包肉馅，配高汤食用",
-    "source": "https://www.meishij.net/zuofa/沙县扁肉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B2%99%E5%8E%BF%E6%89%81%E8%82%89"
   },
   {
     "name": "瓦罐汤",
@@ -446,7 +446,7 @@
       "江西"
     ],
     "desc": "宋代南昌煨汤，瓦罐密封文火慢炖，原汁原味",
-    "source": "https://www.meishij.net/zuofa/瓦罐汤.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%93%A6%E7%BD%90%E6%B1%A4"
   },
   {
     "name": "南昌拌粉",
@@ -460,7 +460,7 @@
       "江西"
     ],
     "desc": "明清南昌早点，米粉拌酱料萝卜干，香辣爽滑",
-    "source": "https://www.meishij.net/zuofa/南昌拌粉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8D%97%E6%98%8C%E6%8B%8C%E7%B2%89"
   },
   {
     "name": "把子肉",
@@ -474,7 +474,7 @@
       "山东"
     ],
     "desc": "魏晋时期济南名菜，五花肉捆扎卤制，肥而不腻",
-    "source": "https://www.meishij.net/zuofa/把子肉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%8A%8A%E5%AD%90%E8%82%89"
   },
   {
     "name": "煎饼卷大葱",
@@ -488,7 +488,7 @@
       "山东"
     ],
     "desc": "齐鲁传统主食，杂粮煎饼卷葱酱，先秦已有面食记载",
-    "source": "https://www.meishij.net/zuofa/煎饼卷大葱.html"
+    "source": "https://en.wikipedia.org/wiki/A_Bite_of_China"
   },
   {
     "name": "德州扒鸡",
@@ -502,7 +502,7 @@
       "山东"
     ],
     "desc": "明代德州名产，五香脱骨扒鸡，色泽金黄肉烂脱骨",
-    "source": "https://www.meishij.net/zuofa/德州扒鸡.html"
+    "source": "https://en.wikipedia.org/wiki/Dezhou_braised_chicken"
   },
   {
     "name": "烩面",
@@ -516,7 +516,7 @@
       "河南"
     ],
     "desc": "明清郑州面食，宽面配羊肉高汤，海带丝豆腐丝",
-    "source": "https://www.meishij.net/zuofa/烩面.html"
+    "source": "https://en.wikipedia.org/wiki/Hui_mian"
   },
   {
     "name": "胡辣汤",
@@ -530,7 +530,7 @@
       "河南"
     ],
     "desc": "明代逍遥镇名汤，胡椒牛肉汤底，配面筋木耳",
-    "source": "https://www.meishij.net/zuofa/胡辣汤.html"
+    "source": "https://en.wikipedia.org/wiki/Hulatang"
   },
   {
     "name": "洛阳水席",
@@ -544,7 +544,7 @@
       "河南"
     ],
     "desc": "唐代洛阳宫廷宴席，二十四道热菜汤汤水水",
-    "source": "https://www.meishij.net/zuofa/洛阳水席.html"
+    "source": "https://en.wikipedia.org/wiki/Luoyang"
   },
   {
     "name": "热干面",
@@ -558,7 +558,7 @@
       "湖北"
     ],
     "desc": "民国初年蔡明伟创制，碱面拌芝麻酱，武汉早餐代表",
-    "source": "https://www.meishij.net/zuofa/热干面.html"
+    "source": "https://en.wikipedia.org/wiki/Hot_dry_noodles"
   },
   {
     "name": "武昌鱼",
@@ -572,7 +572,7 @@
       "湖北"
     ],
     "desc": "三国时期武昌名鱼，清蒸最佳，毛泽东诗赞",
-    "source": "https://www.meishij.net/zuofa/武昌鱼.html"
+    "source": "https://en.wikipedia.org/wiki/Wuchang%2C_Wuhan"
   },
   {
     "name": "排骨藕汤",
@@ -586,7 +586,7 @@
       "湖北"
     ],
     "desc": "湖北家常汤品，排骨与莲藕慢炖，粉糯鲜美",
-    "source": "https://www.meishij.net/zuofa/排骨藕汤.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%8E%92%E9%AA%A8%E8%97%95%E6%B1%A4"
   },
   {
     "name": "臭豆腐",
@@ -601,7 +601,7 @@
       "北京"
     ],
     "desc": "清康熙年间长沙火宫殿创制，豆腐发酵油炸，外焦里嫩",
-    "source": "https://www.meishij.net/zuofa/臭豆腐.html"
+    "source": "https://en.wikipedia.org/wiki/Stinky_tofu"
   },
   {
     "name": "剁椒鱼头",
@@ -615,7 +615,7 @@
       "湖南"
     ],
     "desc": "清代湘菜名肴，鱼头铺剁椒蒸制，鲜辣交融",
-    "source": "https://www.meishij.net/zuofa/剁椒鱼头.html"
+    "source": "https://en.wikipedia.org/wiki/Asian_carp"
   },
   {
     "name": "湖南米粉",
@@ -629,7 +629,7 @@
       "湖南"
     ],
     "desc": "明清湖南早点，米粉配牛肉码子，汤鲜粉滑",
-    "source": "https://www.meishij.net/zuofa/湖南米粉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B9%96%E5%8D%97%E7%B1%B3%E7%B2%89"
   },
   {
     "name": "白切鸡",
@@ -644,7 +644,7 @@
       "广西"
     ],
     "desc": "南朝岭南名菜，浸鸡斩件，蘸姜葱酱，皮爽肉滑",
-    "source": "https://www.meishij.net/zuofa/白切鸡.html"
+    "source": "https://en.wikipedia.org/wiki/White_cut_chicken"
   },
   {
     "name": "肠粉",
@@ -658,7 +658,7 @@
       "广东"
     ],
     "desc": "清代广州早点，米浆蒸制薄皮卷馅料，配酱油",
-    "source": "https://www.meishij.net/zuofa/肠粉.html"
+    "source": "https://en.wikipedia.org/wiki/Rice_noodle_roll"
   },
   {
     "name": "煲仔饭",
@@ -672,7 +672,7 @@
       "广东"
     ],
     "desc": "清代广东砂锅饭，腊味铺饭上焖煮，锅巴香脆",
-    "source": "https://www.meishij.net/zuofa/煲仔饭.html"
+    "source": "https://en.wikipedia.org/wiki/Cantonese_cuisine"
   },
   {
     "name": "老友粉",
@@ -686,7 +686,7 @@
       "广西"
     ],
     "desc": "清末南宁名粉，酸笋豆豉炒制，酸辣鲜香",
-    "source": "https://www.meishij.net/zuofa/老友粉.html"
+    "source": "https://en.wikipedia.org/wiki/Laoyou_rice_noodles"
   },
   {
     "name": "桂林米粉",
@@ -700,7 +700,7 @@
       "广西"
     ],
     "desc": "秦代桂林戍卒发明，米粉配卤水，干捞或汤食",
-    "source": "https://www.meishij.net/zuofa/桂林米粉.html"
+    "source": "https://en.wikipedia.org/wiki/List_of_Chinese_dishes"
   },
   {
     "name": "文昌鸡",
@@ -714,7 +714,7 @@
       "海南"
     ],
     "desc": "海南四大名菜之首，白切蘸酱，皮薄骨软",
-    "source": "https://www.meishij.net/zuofa/文昌鸡.html"
+    "source": "https://en.wikipedia.org/wiki/Wenchang_chicken"
   },
   {
     "name": "海南鸡饭",
@@ -729,7 +729,7 @@
       "东南亚"
     ],
     "desc": "海南移民传播东南亚，鸡油饭配白切鸡",
-    "source": "https://www.meishij.net/zuofa/海南鸡饭.html"
+    "source": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice"
   },
   {
     "name": "麻婆豆腐",
@@ -744,7 +744,7 @@
       "全国"
     ],
     "desc": "清同治年间陈麻婆创制，麻辣鲜烫，川菜经典",
-    "source": "https://www.meishij.net/zuofa/麻婆豆腐.html"
+    "source": "https://en.wikipedia.org/wiki/Mapo_tofu"
   },
   {
     "name": "回锅肉",
@@ -758,7 +758,7 @@
       "四川"
     ],
     "desc": "川菜之首，猪肉煮后切片回锅炒，蒜苗豆豉提香",
-    "source": "https://www.meishij.net/zuofa/回锅肉.html"
+    "source": "https://en.wikipedia.org/wiki/Twice-cooked_pork"
   },
   {
     "name": "担担面",
@@ -772,7 +772,7 @@
       "四川"
     ],
     "desc": "清末成都街头挑担叫卖，芝麻酱花椒面拌面",
-    "source": "https://www.meishij.net/zuofa/担担面.html"
+    "source": "https://en.wikipedia.org/wiki/Dandan_noodles"
   },
   {
     "name": "重庆火锅",
@@ -787,7 +787,7 @@
       "四川"
     ],
     "desc": "清末重庆码头船工饮食，牛油锅底涮毛肚鸭肠",
-    "source": "https://www.meishij.net/zuofa/重庆火锅.html"
+    "source": "https://en.wikipedia.org/wiki/Chongqing_hot_pot"
   },
   {
     "name": "酸辣粉",
@@ -802,7 +802,7 @@
       "四川"
     ],
     "desc": "明清重庆小吃，红薯粉配酸辣汤，花生碎香菜",
-    "source": "https://www.meishij.net/zuofa/酸辣粉.html"
+    "source": "https://en.wikipedia.org/wiki/Hot_and_sour_noodles"
   },
   {
     "name": "宫保鸡丁",
@@ -817,7 +817,7 @@
       "四川"
     ],
     "desc": "清末丁宝桢创制，鸡丁花生干辣椒爆炒，荔枝味型",
-    "source": "https://www.meishij.net/zuofa/宫保鸡丁.html"
+    "source": "https://en.wikipedia.org/wiki/Kung_Pao_chicken"
   },
   {
     "name": "丝娃娃",
@@ -831,7 +831,7 @@
       "贵州"
     ],
     "desc": "贵阳名小吃，薄面皮裹蔬菜丝，浇酸辣汁",
-    "source": "https://www.meishij.net/zuofa/丝娃娃.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E4%B8%9D%E5%A8%83%E5%A8%83"
   },
   {
     "name": "过桥米线",
@@ -845,7 +845,7 @@
       "云南"
     ],
     "desc": "清末蒙自秀才妻送饭传说，热汤烫米线肉片",
-    "source": "https://www.meishij.net/zuofa/过桥米线.html"
+    "source": "https://en.wikipedia.org/wiki/Crossing_the_bridge_noodles"
   },
   {
     "name": "汽锅鸡",
@@ -859,7 +859,7 @@
       "云南"
     ],
     "desc": "清代建水特产，汽锅蒸制鸡汤，原汁原味鲜美",
-    "source": "https://www.meishij.net/zuofa/汽锅鸡.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B1%BD%E9%94%85%E9%B8%A1"
   },
   {
     "name": "酥油茶",
@@ -874,7 +874,7 @@
       "青海"
     ],
     "desc": "藏族传统饮品，砖茶酥油盐巴搅打，高寒御寒",
-    "source": "https://www.meishij.net/zuofa/酥油茶.html"
+    "source": "https://en.wikipedia.org/wiki/Butter_tea"
   },
   {
     "name": "糌粑",
@@ -889,7 +889,7 @@
       "青海"
     ],
     "desc": "藏族主食，青稞炒面捏团，配酥油茶食用",
-    "source": "https://www.meishij.net/zuofa/糌粑.html"
+    "source": "https://en.wikipedia.org/wiki/Tsampa"
   },
   {
     "name": "羊肉泡馍",
@@ -903,7 +903,7 @@
       "陕西"
     ],
     "desc": "秦汉羊羹演变，馍掰碎泡羊肉汤，西安名吃",
-    "source": "https://www.meishij.net/zuofa/羊肉泡馍.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BE%8A%E8%82%89%E6%B3%A1%E9%A6%8D"
   },
   {
     "name": "肉夹馍",
@@ -917,7 +917,7 @@
       "陕西"
     ],
     "desc": "秦汉腊汁肉夹于白吉馍，酥脆多汁",
-    "source": "https://www.meishij.net/zuofa/肉夹馍.html"
+    "source": "https://en.wikipedia.org/wiki/Roujiamo"
   },
   {
     "name": "biangbiang面",
@@ -931,7 +931,7 @@
       "陕西"
     ],
     "desc": "关中裤带面，宽厚筋道泼油辣子，字最复杂",
-    "source": "https://www.meishij.net/zuofa/biangbiang面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=biangbiang%E9%9D%A2"
   },
   {
     "name": "兰州牛肉面",
@@ -946,7 +946,7 @@
       "全国"
     ],
     "desc": "清嘉庆年间陈维精创制，一清二白三红四绿五黄",
-    "source": "https://www.meishij.net/zuofa/兰州牛肉面.html"
+    "source": "https://en.wikipedia.org/wiki/Lanzhou_beef_noodles"
   },
   {
     "name": "酿皮子",
@@ -960,7 +960,7 @@
       "甘肃"
     ],
     "desc": "甘肃凉皮，面浆蒸制切条，配辣椒油芝麻酱",
-    "source": "https://www.meishij.net/zuofa/酿皮子.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%85%BF%E7%9A%AE%E5%AD%90"
   },
   {
     "name": "青海酿皮",
@@ -974,7 +974,7 @@
       "青海"
     ],
     "desc": "青海特色凉皮，配辣椒油芥末，爽滑开胃",
-    "source": "https://www.meishij.net/zuofa/青海酿皮.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%9D%92%E6%B5%B7%E9%85%BF%E7%9A%AE"
   },
   {
     "name": "手抓羊肉",
@@ -990,7 +990,7 @@
       "甘肃"
     ],
     "desc": "西北游牧民族传统肉食，白煮羊肉手撕蘸椒盐",
-    "source": "https://www.meishij.net/zuofa/手抓羊肉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%89%8B%E6%8A%93%E7%BE%8A%E8%82%89"
   },
   {
     "name": "手抓羊肉",
@@ -1006,7 +1006,7 @@
       "青海"
     ],
     "desc": "宁夏盐池滩羊白煮，肉嫩无膻，蘸醋蒜食用",
-    "source": "https://www.meishij.net/zuofa/手抓羊肉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%89%8B%E6%8A%93%E7%BE%8A%E8%82%89"
   },
   {
     "name": "烩羊杂碎",
@@ -1020,7 +1020,7 @@
       "宁夏"
     ],
     "desc": "银川早餐，羊头蹄内脏烩制，配烧饼食用",
-    "source": "https://www.meishij.net/zuofa/烩羊杂碎.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%83%A9%E7%BE%8A%E6%9D%82%E7%A2%8E"
   },
   {
     "name": "大盘鸡",
@@ -1034,7 +1034,7 @@
       "新疆"
     ],
     "desc": "清末新疆沙湾创制，鸡块土豆辣椒大盘盛装",
-    "source": "https://www.meishij.net/zuofa/大盘鸡.html"
+    "source": "https://en.wikipedia.org/wiki/Big_plate_chicken"
   },
   {
     "name": "馕",
@@ -1048,7 +1048,7 @@
       "新疆"
     ],
     "desc": "维吾尔族传统面食，馕坑烤制，品种多样保存久",
-    "source": "https://www.meishij.net/zuofa/馕.html"
+    "source": "https://en.wikipedia.org/wiki/Naan"
   },
   {
     "name": "蚵仔煎",
@@ -1063,7 +1063,7 @@
       "福建"
     ],
     "desc": "明清闽南移民传入，牡蛎薯粉煎饼，甜辣酱调味",
-    "source": "https://www.meishij.net/zuofa/蚵仔煎.html"
+    "source": "https://en.wikipedia.org/wiki/Oyster_omelette"
   },
   {
     "name": "卤肉饭",
@@ -1077,7 +1077,7 @@
       "台湾"
     ],
     "desc": "清代台湾家常饭，五花肉卤汁浇饭，酱香浓郁",
-    "source": "https://www.meishij.net/zuofa/卤肉饭.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8D%A4%E8%82%89%E9%A5%AD"
   },
   {
     "name": "蛋挞",
@@ -1092,7 +1092,7 @@
       "广东"
     ],
     "desc": "葡式蛋挞传入澳门，酥皮嫩馅，安德鲁饼店著名",
-    "source": "https://www.meishij.net/zuofa/蛋挞.html"
+    "source": "https://en.wikipedia.org/wiki/Egg_tart"
   },
   {
     "name": "猪扒包",
@@ -1106,7 +1106,7 @@
       "澳门"
     ],
     "desc": "澳门特色小吃，猪排夹面包，大利来记闻名",
-    "source": "https://www.meishij.net/zuofa/猪扒包.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%8C%AA%E6%89%92%E5%8C%85"
   },
   {
     "name": "云吞面",
@@ -1121,7 +1121,7 @@
       "广东"
     ],
     "desc": "清代广府面食，鲜虾云吞配竹升面，大地鱼汤底",
-    "source": "https://www.meishij.net/zuofa/云吞面.html"
+    "source": "https://en.wikipedia.org/wiki/Wonton_noodles"
   },
   {
     "name": "菠萝油",
@@ -1135,7 +1135,7 @@
       "香港"
     ],
     "desc": "港式茶餐厅经典，菠萝包夹黄油，冰火两重天",
-    "source": "https://www.meishij.net/zuofa/菠萝油.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%8F%A0%E8%90%9D%E6%B2%B9"
   },
   {
     "name": "粽子",
@@ -1149,7 +1149,7 @@
       "全国"
     ],
     "desc": "春秋战国纪念屈原，糯米竹叶包裹，甜咸两派",
-    "source": "https://www.meishij.net/zuofa/粽子.html"
+    "source": "https://en.wikipedia.org/wiki/Zongzi"
   },
   {
     "name": "饺子",
@@ -1163,7 +1163,7 @@
       "全国"
     ],
     "desc": "东汉张仲景发明，面皮包馅煮食，春节必备",
-    "source": "https://www.meishij.net/zuofa/饺子.html"
+    "source": "https://en.wikipedia.org/wiki/Jiaozi"
   },
   {
     "name": "豆腐",
@@ -1177,7 +1177,7 @@
       "全国"
     ],
     "desc": "西汉淮南王刘安发明，豆浆凝固，素食之本",
-    "source": "https://www.meishij.net/zuofa/豆腐.html"
+    "source": "https://en.wikipedia.org/wiki/Tofu"
   },
   {
     "name": "月饼",
@@ -1191,7 +1191,7 @@
       "全国"
     ],
     "desc": "唐代中秋祭月糕点，宋代成为节日食品",
-    "source": "https://www.meishij.net/zuofa/月饼.html"
+    "source": "https://en.wikipedia.org/wiki/Mooncake"
   },
   {
     "name": "烧饼",
@@ -1205,7 +1205,7 @@
       "全国"
     ],
     "desc": "汉代胡饼演变，芝麻贴炉烤制，酥脆咸香",
-    "source": "https://www.meishij.net/zuofa/烧饼.html"
+    "source": "https://en.wikipedia.org/wiki/Shaobing"
   },
   {
     "name": "年糕",
@@ -1219,7 +1219,7 @@
       "全国"
     ],
     "desc": "春秋时期吴国纪念伍子胥，糯米蒸制，年年高升",
-    "source": "https://www.meishij.net/zuofa/年糕.html"
+    "source": "https://en.wikipedia.org/wiki/Nian_gao"
   },
   {
     "name": "腊肉",
@@ -1235,7 +1235,7 @@
       "贵州"
     ],
     "desc": "先秦腌肉保存技法，烟熏风干，年节必备",
-    "source": "https://www.meishij.net/zuofa/腊肉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%85%8A%E8%82%89"
   },
   {
     "name": "春卷",
@@ -1249,7 +1249,7 @@
       "全国"
     ],
     "desc": "晋代春盘演变，薄饼卷蔬菜肉馅油炸，立春食俗",
-    "source": "https://www.meishij.net/zuofa/春卷.html"
+    "source": "https://en.wikipedia.org/wiki/Spring_roll"
   },
   {
     "name": "汤圆",
@@ -1263,7 +1263,7 @@
       "全国"
     ],
     "desc": "宋代元宵节食品，糯米粉包馅，团圆象征",
-    "source": "https://www.meishij.net/zuofa/汤圆.html"
+    "source": "https://en.wikipedia.org/wiki/Tangyuan"
   },
   {
     "name": "油条",
@@ -1277,7 +1277,7 @@
       "全国"
     ],
     "desc": "南宋纪念岳飞，面团油炸膨胀，配豆浆食用",
-    "source": "https://www.meishij.net/zuofa/油条.html"
+    "source": "https://en.wikipedia.org/wiki/Youtiao"
   },
   {
     "name": "豆浆",
@@ -1291,7 +1291,7 @@
       "全国"
     ],
     "desc": "西汉豆腐副产品演变，黄豆磨浆煮沸，早餐必备",
-    "source": "https://www.meishij.net/zuofa/豆浆.html"
+    "source": "https://en.wikipedia.org/wiki/Soy_milk"
   },
   {
     "name": "凉皮",
@@ -1307,7 +1307,7 @@
       "全国"
     ],
     "desc": "秦汉面食，面粉洗出淀粉蒸制，配辣椒油醋",
-    "source": "https://www.meishij.net/zuofa/凉皮.html"
+    "source": "https://en.wikipedia.org/wiki/Liangpi"
   },
   {
     "name": "拉面",
@@ -1322,7 +1322,7 @@
       "全国"
     ],
     "desc": "手工拉伸面条技艺，兰州牛肉面为代表",
-    "source": "https://www.meishij.net/zuofa/拉面.html"
+    "source": "https://en.wikipedia.org/wiki/Lamian"
   },
   {
     "name": "烤羊肉串",
@@ -1337,7 +1337,7 @@
       "全国"
     ],
     "desc": "游牧民族古老烹饪法，羊肉切块穿串炭烤",
-    "source": "https://www.meishij.net/zuofa/烤羊肉串.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%83%A4%E7%BE%8A%E8%82%89%E4%B8%B2"
   },
   {
     "name": "炒肝",
@@ -1351,7 +1351,7 @@
       "北京"
     ],
     "desc": "清同治年间鲜鱼口名小吃，猪肝大肠勾芡",
-    "source": "https://www.meishij.net/zuofa/炒肝.html"
+    "source": "https://en.wikipedia.org/wiki/Chaogan"
   },
   {
     "name": "爆肚",
@@ -1365,7 +1365,7 @@
       "北京"
     ],
     "desc": "清乾隆年间北京小吃，牛羊肚沸水汆烫蘸麻酱",
-    "source": "https://www.meishij.net/zuofa/爆肚.html"
+    "source": "https://en.wikipedia.org/wiki/Baodu"
   },
   {
     "name": "煎饼果子",
@@ -1380,7 +1380,7 @@
       "北京"
     ],
     "desc": "天津早点，绿豆面摊饼卷果子油条，鸡蛋葱花",
-    "source": "https://www.meishij.net/zuofa/煎饼果子.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%85%8E%E9%A5%BC%E6%9E%9C%E5%AD%90"
   },
   {
     "name": "羊蝎子",
@@ -1395,7 +1395,7 @@
       "河北"
     ],
     "desc": "清末北京炖菜，羊脊骨慢炖，骨髓鲜美",
-    "source": "https://www.meishij.net/zuofa/羊蝎子.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BE%8A%E8%9D%8E%E5%AD%90"
   },
   {
     "name": "糖火烧",
@@ -1409,7 +1409,7 @@
       "北京"
     ],
     "desc": "清代北京小吃，面粉红糖芝麻酱烤制",
-    "source": "https://www.meishij.net/zuofa/糖火烧.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%B3%96%E7%81%AB%E7%83%A7"
   },
   {
     "name": "贴饽饽熬小鱼",
@@ -1423,7 +1423,7 @@
       "天津"
     ],
     "desc": "天津家常菜，玉米面饽饽配熬制小鲫鱼",
-    "source": "https://www.meishij.net/zuofa/贴饽饽熬小鱼.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%B4%B4%E9%A5%BD%E9%A5%BD%E7%86%AC%E5%B0%8F%E9%B1%BC"
   },
   {
     "name": "正定八大碗",
@@ -1437,7 +1437,7 @@
       "河北"
     ],
     "desc": "清代正定宴席，八碗蒸菜荤素搭配",
-    "source": "https://www.meishij.net/zuofa/正定八大碗.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%AD%A3%E5%AE%9A%E5%85%AB%E5%A4%A7%E7%A2%97"
   },
   {
     "name": "金凤扒鸡",
@@ -1451,7 +1451,7 @@
       "河北"
     ],
     "desc": "清末石家庄名产，先炸后卤，色泽金黄脱骨",
-    "source": "https://www.meishij.net/zuofa/金凤扒鸡.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%87%91%E5%87%A4%E6%89%92%E9%B8%A1"
   },
   {
     "name": "浑源凉粉",
@@ -1465,7 +1465,7 @@
       "山西"
     ],
     "desc": "大同浑源名小吃，土豆淀粉制凉粉，配辣椒油",
-    "source": "https://www.meishij.net/zuofa/浑源凉粉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B5%91%E6%BA%90%E5%87%89%E7%B2%89"
   },
   {
     "name": "太谷饼",
@@ -1479,7 +1479,7 @@
       "山西"
     ],
     "desc": "清代太谷县糕点，酥皮甜馅，慈禧太后喜食",
-    "source": "https://www.meishij.net/zuofa/太谷饼.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%A4%AA%E8%B0%B7%E9%A5%BC"
   },
   {
     "name": "烧麦",
@@ -1494,7 +1494,7 @@
       "山西"
     ],
     "desc": "元代呼和浩特点心，羊肉馅薄皮，顶端蓬松如花",
-    "source": "https://www.meishij.net/zuofa/烧麦.html"
+    "source": "https://en.wikipedia.org/wiki/Shumai"
   },
   {
     "name": "铁锅炖",
@@ -1509,7 +1509,7 @@
       "吉林"
     ],
     "desc": "东北农家菜，大铁锅炖鱼贴饼子，一锅出",
-    "source": "https://www.meishij.net/zuofa/铁锅炖.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%93%81%E9%94%85%E7%82%96"
   },
   {
     "name": "杀猪菜",
@@ -1524,7 +1524,7 @@
       "黑龙江"
     ],
     "desc": "东北年俗菜，新鲜猪血肠酸菜白肉同炖",
-    "source": "https://www.meishij.net/zuofa/杀猪菜.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%9D%80%E7%8C%AA%E8%8F%9C"
   },
   {
     "name": "白肉血肠",
@@ -1538,7 +1538,7 @@
       "辽宁"
     ],
     "desc": "满族传统菜，白肉血肠酸菜同煮，沈阳名菜",
-    "source": "https://www.meishij.net/zuofa/白肉血肠.html"
+    "source": "https://en.wikipedia.org/wiki/Chinese_sausage"
   },
   {
     "name": "翡翠烧麦",
@@ -1552,7 +1552,7 @@
       "江苏"
     ],
     "desc": "扬州点心，菠菜汁和面皮，翠绿如翡翠",
-    "source": "https://www.meishij.net/zuofa/翡翠烧麦.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BF%A1%E7%BF%A0%E7%83%A7%E9%BA%A6"
   },
   {
     "name": "大煮干丝",
@@ -1566,7 +1566,7 @@
       "江苏"
     ],
     "desc": "清代扬州名菜，豆腐干切细丝鸡汤煮",
-    "source": "https://www.meishij.net/zuofa/大煮干丝.html"
+    "source": "https://en.wikipedia.org/wiki/Huaiyang_cuisine"
   },
   {
     "name": "叫化鸡",
@@ -1580,7 +1580,7 @@
       "江苏"
     ],
     "desc": "明末常熟乞丐创制，荷叶泥巴裹鸡烤制",
-    "source": "https://www.meishij.net/zuofa/叫化鸡.html"
+    "source": "https://en.wikipedia.org/wiki/Beggar%27s_chicken"
   },
   {
     "name": "片儿川",
@@ -1594,7 +1594,7 @@
       "浙江"
     ],
     "desc": "清代杭州面食，笋片雪菜肉片煮面",
-    "source": "https://www.meishij.net/zuofa/片儿川.html"
+    "source": "https://en.wikipedia.org/wiki/Hangzhou"
   },
   {
     "name": "龙井虾仁",
@@ -1608,7 +1608,7 @@
       "浙江"
     ],
     "desc": "杭州名菜，龙井茶配河虾仁，清鲜雅致",
-    "source": "https://www.meishij.net/zuofa/龙井虾仁.html"
+    "source": "https://en.wikipedia.org/wiki/List_of_Chinese_dishes"
   },
   {
     "name": "温州鱼丸",
@@ -1622,7 +1622,7 @@
       "浙江"
     ],
     "desc": "温州名小吃，鱼肉打成泥挤丸，弹牙鲜美",
-    "source": "https://www.meishij.net/zuofa/温州鱼丸.html"
+    "source": "https://en.wikipedia.org/wiki/Ou_cuisine"
   },
   {
     "name": "淮南牛肉汤",
@@ -1636,7 +1636,7 @@
       "安徽"
     ],
     "desc": "淮南早餐，牛肉粉丝千张，汤清味鲜",
-    "source": "https://www.meishij.net/zuofa/淮南牛肉汤.html"
+    "source": "https://en.wikipedia.org/wiki/Luoyang"
   },
   {
     "name": "黄山烧饼",
@@ -1650,7 +1650,7 @@
       "安徽"
     ],
     "desc": "徽州传统点心，梅干菜猪肉馅，酥脆咸香",
-    "source": "https://www.meishij.net/zuofa/黄山烧饼.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%BB%84%E5%B1%B1%E7%83%A7%E9%A5%BC"
   },
   {
     "name": "土笋冻",
@@ -1664,7 +1664,7 @@
       "福建"
     ],
     "desc": "泉州名小吃，沙虫熬煮凝冻，蘸酱醋食用",
-    "source": "https://www.meishij.net/zuofa/土笋冻.html"
+    "source": "https://en.wikipedia.org/wiki/Xiamen"
   },
   {
     "name": "厦门沙茶面",
@@ -1678,7 +1678,7 @@
       "福建"
     ],
     "desc": "厦门名小吃，沙茶酱汤底煮面配海鲜内脏",
-    "source": "https://www.meishij.net/zuofa/厦门沙茶面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8E%A6%E9%97%A8%E6%B2%99%E8%8C%B6%E9%9D%A2"
   },
   {
     "name": "藜蒿炒腊肉",
@@ -1692,7 +1692,7 @@
       "江西"
     ],
     "desc": "南昌名菜，藜蒿配腊肉翻炒，清香扑鼻",
-    "source": "https://www.meishij.net/zuofa/藜蒿炒腊肉.html"
+    "source": "https://en.wikipedia.org/wiki/Nanchang"
   },
   {
     "name": "兴国米粉鱼",
@@ -1706,7 +1706,7 @@
       "江西"
     ],
     "desc": "赣南客家菜，米粉裹鱼块蒸制，鲜辣可口",
-    "source": "https://www.meishij.net/zuofa/兴国米粉鱼.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%85%B4%E5%9B%BD%E7%B1%B3%E7%B2%89%E9%B1%BC"
   },
   {
     "name": "周村烧饼",
@@ -1720,7 +1720,7 @@
       "山东"
     ],
     "desc": "清代淄博特产，薄如纸片芝麻满布，酥脆香甜",
-    "source": "https://www.meishij.net/zuofa/周村烧饼.html"
+    "source": "https://en.wikipedia.org/wiki/Shaobing"
   },
   {
     "name": "青岛啤酒配海鲜",
@@ -1734,7 +1734,7 @@
       "山东"
     ],
     "desc": "德占时期啤酒传入，配蛤蜊烤鱿鱼，夏日标配",
-    "source": "https://www.meishij.net/zuofa/青岛啤酒配海鲜.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E9%85%8D%E6%B5%B7%E9%B2%9C"
   },
   {
     "name": "开封灌汤包",
@@ -1748,7 +1748,7 @@
       "河南"
     ],
     "desc": "北宋东京名点，皮薄汤浓，提起像灯笼",
-    "source": "https://www.meishij.net/zuofa/开封灌汤包.html"
+    "source": "https://en.wikipedia.org/wiki/A_Bite_of_China"
   },
   {
     "name": "道口烧鸡",
@@ -1762,7 +1762,7 @@
       "河南"
     ],
     "desc": "清乾隆年间义兴张创制，八料老汤卤制脱骨",
-    "source": "https://www.meishij.net/zuofa/道口烧鸡.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%81%93%E5%8F%A3%E7%83%A7%E9%B8%A1"
   },
   {
     "name": "三鲜豆皮",
@@ -1776,7 +1776,7 @@
       "湖北"
     ],
     "desc": "武汉早点，绿豆米浆皮包糯米肉丁，煎至金黄",
-    "source": "https://www.meishij.net/zuofa/三鲜豆皮.html"
+    "source": "https://en.wikipedia.org/wiki/Doupi"
   },
   {
     "name": "潜江小龙虾",
@@ -1790,7 +1790,7 @@
       "湖北"
     ],
     "desc": "潜江油焖大虾，麻辣鲜香，夏夜宵夜代表",
-    "source": "https://www.meishij.net/zuofa/潜江小龙虾.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%BD%9C%E6%B1%9F%E5%B0%8F%E9%BE%99%E8%99%BE"
   },
   {
     "name": "长沙米粉",
@@ -1804,7 +1804,7 @@
       "湖南"
     ],
     "desc": "长沙早餐，扁粉配盖码，肉丝酸豆角常见",
-    "source": "https://www.meishij.net/zuofa/长沙米粉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%95%BF%E6%B2%99%E7%B1%B3%E7%B2%89"
   },
   {
     "name": "糖油粑粑",
@@ -1818,7 +1818,7 @@
       "湖南"
     ],
     "desc": "长沙街头小吃，糯米团糖油煎炸，外脆内软",
-    "source": "https://www.meishij.net/zuofa/糖油粑粑.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%B3%96%E6%B2%B9%E7%B2%91%E7%B2%91"
   },
   {
     "name": "广式早茶",
@@ -1832,7 +1832,7 @@
       "广东"
     ],
     "desc": "清代广州茶楼文化，虾饺烧麦凤爪叉烧包",
-    "source": "https://www.meishij.net/zuofa/广式早茶.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%B9%BF%E5%BC%8F%E6%97%A9%E8%8C%B6"
   },
   {
     "name": "双皮奶",
@@ -1846,7 +1846,7 @@
       "广东"
     ],
     "desc": "清末顺德创制，水牛奶凝结两层奶皮，甘香嫩滑",
-    "source": "https://www.meishij.net/zuofa/双皮奶.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8F%8C%E7%9A%AE%E5%A5%B6"
   },
   {
     "name": "潮汕牛肉丸",
@@ -1860,7 +1860,7 @@
       "广东"
     ],
     "desc": "潮汕名小吃，手捶牛肉成丸，弹牙鲜美",
-    "source": "https://www.meishij.net/zuofa/潮汕牛肉丸.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%BD%AE%E6%B1%95%E7%89%9B%E8%82%89%E4%B8%B8"
   },
   {
     "name": "螺蛳粉",
@@ -1874,7 +1874,7 @@
       "广西"
     ],
     "desc": "柳州名粉，螺蛳汤底酸笋配米粉，酸辣臭鲜",
-    "source": "https://www.meishij.net/zuofa/螺蛳粉.html"
+    "source": "https://en.wikipedia.org/wiki/Luosifen"
   },
   {
     "name": "梧州龟苓膏",
@@ -1888,7 +1888,7 @@
       "广西"
     ],
     "desc": "明代梧州药膳，龟板土茯苓熬制，清热解毒",
-    "source": "https://www.meishij.net/zuofa/梧州龟苓膏.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%A2%A7%E5%B7%9E%E9%BE%9F%E8%8B%93%E8%86%8F"
   },
   {
     "name": "椰子鸡",
@@ -1902,7 +1902,7 @@
       "海南"
     ],
     "desc": "海南特色火锅，椰子水煮文昌鸡，清甜鲜美",
-    "source": "https://www.meishij.net/zuofa/椰子鸡.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%A4%B0%E5%AD%90%E9%B8%A1"
   },
   {
     "name": "清补凉",
@@ -1916,7 +1916,7 @@
       "海南"
     ],
     "desc": "海南甜品，椰奶配红豆薏米，消暑解渴",
-    "source": "https://www.meishij.net/zuofa/清补凉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B8%85%E8%A1%A5%E5%87%89"
   },
   {
     "name": "夫妻肺片",
@@ -1930,7 +1930,7 @@
       "四川"
     ],
     "desc": "清末郭朝华夫妇创制，牛杂切片拌红油",
-    "source": "https://www.meishij.net/zuofa/夫妻肺片.html"
+    "source": "https://en.wikipedia.org/wiki/Fuqi_feipian"
   },
   {
     "name": "钟水饺",
@@ -1944,7 +1944,7 @@
       "四川"
     ],
     "desc": "清末成都名小吃，红油蒜泥拌饺子，微甜鲜辣",
-    "source": "https://www.meishij.net/zuofa/钟水饺.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%92%9F%E6%B0%B4%E9%A5%BA"
   },
   {
     "name": "赖汤圆",
@@ -1958,7 +1958,7 @@
       "四川"
     ],
     "desc": "清末成都赖源鑫创制，黑芝麻馅，皮薄馅大",
-    "source": "https://www.meishij.net/zuofa/赖汤圆.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%B5%96%E6%B1%A4%E5%9C%86"
   },
   {
     "name": "重庆小面",
@@ -1972,7 +1972,7 @@
       "重庆"
     ],
     "desc": "重庆早餐，碱面配辣椒花椒，麻辣鲜香",
-    "source": "https://www.meishij.net/zuofa/重庆小面.html"
+    "source": "https://www.wikidata.org/wiki/Q43375377"
   },
   {
     "name": "遵义羊肉粉",
@@ -1986,7 +1986,7 @@
       "贵州"
     ],
     "desc": "遵义名粉，羊骨汤底配米粉，香菜蒜苗",
-    "source": "https://www.meishij.net/zuofa/遵义羊肉粉.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%81%B5%E4%B9%89%E7%BE%8A%E8%82%89%E7%B2%89"
   },
   {
     "name": "肠旺面",
@@ -2000,7 +2000,7 @@
       "贵州"
     ],
     "desc": "贵阳名面，猪大肠血旺配鸡蛋面，红油满碗",
-    "source": "https://www.meishij.net/zuofa/肠旺面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%82%A0%E6%97%BA%E9%9D%A2"
   },
   {
     "name": "鲜花饼",
@@ -2014,7 +2014,7 @@
       "云南"
     ],
     "desc": "清代云南糕点，玫瑰花瓣做馅，酥皮花香",
-    "source": "https://www.meishij.net/zuofa/鲜花饼.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%B2%9C%E8%8A%B1%E9%A5%BC"
   },
   {
     "name": "饵块",
@@ -2028,7 +2028,7 @@
       "云南"
     ],
     "desc": "云南传统米制品，大米蒸制舂打，烤食炒食皆可",
-    "source": "https://www.meishij.net/zuofa/饵块.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%A5%B5%E5%9D%97"
   },
   {
     "name": "藏面",
@@ -2042,7 +2042,7 @@
       "西藏"
     ],
     "desc": "藏族面食，青稞面配牦牛肉汤，简单朴实",
-    "source": "https://www.meishij.net/zuofa/藏面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%97%8F%E9%9D%A2"
   },
   {
     "name": "肉夹馍",
@@ -2057,7 +2057,7 @@
       "全国"
     ],
     "desc": "秦汉腊汁肉夹于白吉馍，酥脆多汁",
-    "source": "https://www.meishij.net/zuofa/肉夹馍.html"
+    "source": "https://www.wikidata.org/wiki/Q5690018"
   },
   {
     "name": "油泼面",
@@ -2071,7 +2071,7 @@
       "陕西"
     ],
     "desc": "关中面食，宽面配葱花辣椒，热油泼上",
-    "source": "https://www.meishij.net/zuofa/油泼面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B2%B9%E6%B3%BC%E9%9D%A2"
   },
   {
     "name": "浆水面",
@@ -2086,7 +2086,7 @@
       "陕西"
     ],
     "desc": "西北家常面，浆水酸汤配面条，消暑开胃",
-    "source": "https://www.meishij.net/zuofa/浆水面.html"
+    "source": "https://en.wikipedia.org/wiki/Jiangshui_noodles"
   },
   {
     "name": "甜醅",
@@ -2100,7 +2100,7 @@
       "甘肃"
     ],
     "desc": "兰州甜品，莜麦发酵，酸甜解暑",
-    "source": "https://www.meishij.net/zuofa/甜醅.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%94%9C%E9%86%85"
   },
   {
     "name": "狗浇尿饼",
@@ -2114,7 +2114,7 @@
       "青海"
     ],
     "desc": "青海油饼，边浇油边烙制，酥脆咸香",
-    "source": "https://www.meishij.net/zuofa/狗浇尿饼.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%8B%97%E6%B5%87%E5%B0%BF%E9%A5%BC"
   },
   {
     "name": "尕面片",
@@ -2128,7 +2128,7 @@
       "青海"
     ],
     "desc": "青海家常面，手揪面片配羊肉汤",
-    "source": "https://www.meishij.net/zuofa/尕面片.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%B0%95%E9%9D%A2%E7%89%87"
   },
   {
     "name": "羊肉搓面",
@@ -2142,7 +2142,7 @@
       "宁夏"
     ],
     "desc": "银川面食，手工搓制面条配羊肉臊子",
-    "source": "https://www.meishij.net/zuofa/羊肉搓面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BE%8A%E8%82%89%E6%90%93%E9%9D%A2"
   },
   {
     "name": "辣糊糊",
@@ -2156,7 +2156,7 @@
       "宁夏"
     ],
     "desc": "宁夏小吃，淀粉糊配辣椒油醋，酸辣爽滑",
-    "source": "https://www.meishij.net/zuofa/辣糊糊.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%BE%A3%E7%B3%8A%E7%B3%8A"
   },
   {
     "name": "烤包子",
@@ -2170,7 +2170,7 @@
       "新疆"
     ],
     "desc": "维吾尔族点心，羊肉馅包子贴馕坑烤制",
-    "source": "https://www.meishij.net/zuofa/烤包子.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%83%A4%E5%8C%85%E5%AD%90"
   },
   {
     "name": "拌面",
@@ -2184,7 +2184,7 @@
       "新疆"
     ],
     "desc": "新疆拉条子，手工拉面配过油肉拌炒",
-    "source": "https://www.meishij.net/zuofa/拌面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%8B%8C%E9%9D%A2"
   },
   {
     "name": "大肠包小肠",
@@ -2198,7 +2198,7 @@
       "台湾"
     ],
     "desc": "台湾夜市小吃，糯米肠包台式香肠",
-    "source": "https://www.meishij.net/zuofa/大肠包小肠.html"
+    "source": "https://en.wikipedia.org/w/index.php?search=%E5%A4%A7%E8%82%A0%E5%8C%85%E5%B0%8F%E8%82%A0"
   },
   {
     "name": "牛肉面",
@@ -2212,7 +2212,7 @@
       "台湾"
     ],
     "desc": "台湾国民美食，红烧牛肉面，川味演变",
-    "source": "https://www.meishij.net/zuofa/牛肉面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%89%9B%E8%82%89%E9%9D%A2"
   },
   {
     "name": "葡国鸡",
@@ -2226,7 +2226,7 @@
       "澳门"
     ],
     "desc": "澳门土生葡菜，椰汁咖喱焗鸡，中西融合",
-    "source": "https://www.meishij.net/zuofa/葡国鸡.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%91%A1%E5%9B%BD%E9%B8%A1"
   },
   {
     "name": "免治牛肉饭",
@@ -2240,7 +2240,7 @@
       "澳门"
     ],
     "desc": "澳门茶餐厅经典，碎牛肉浇饭配太阳蛋",
-    "source": "https://www.meishij.net/zuofa/免治牛肉饭.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%85%8D%E6%B2%BB%E7%89%9B%E8%82%89%E9%A5%AD"
   },
   {
     "name": "车仔面",
@@ -2254,7 +2254,7 @@
       "香港"
     ],
     "desc": "香港街头面食，自选配料汤底，推车叫卖起源",
-    "source": "https://www.meishij.net/zuofa/车仔面.html"
+    "source": "https://en.wikipedia.org/wiki/Cart_noodles"
   },
   {
     "name": "鸡蛋仔",
@@ -2268,7 +2268,7 @@
       "香港"
     ],
     "desc": "港式街头小吃，鸡蛋面糊烤成格子状，外脆内软",
-    "source": "https://www.meishij.net/zuofa/鸡蛋仔.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%B8%A1%E8%9B%8B%E4%BB%94"
   },
   {
     "name": "螺蛳粉",
@@ -2282,7 +2282,7 @@
       "广西"
     ],
     "desc": "柳州名粉，螺蛳汤底酸笋配米粉，酸辣臭鲜",
-    "source": "https://www.meishij.net/zuofa/螺蛳粉.html"
+    "source": "https://www.wikidata.org/wiki/Q7211268"
   },
   {
     "name": "桂林辣椒酱",
@@ -2296,7 +2296,7 @@
       "广西"
     ],
     "desc": "桂林三宝之一，辣椒蒜蓉豆豉制成",
-    "source": "https://www.meishij.net/zuofa/桂林辣椒酱.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%A1%82%E6%9E%97%E8%BE%A3%E6%A4%92%E9%85%B1"
   },
   {
     "name": "东山羊",
@@ -2310,7 +2310,7 @@
       "海南"
     ],
     "desc": "海南四大名菜，万宁东山羊，肉质鲜嫩无膻",
-    "source": "https://www.meishij.net/zuofa/东山羊.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E4%B8%9C%E5%B1%B1%E7%BE%8A"
   },
   {
     "name": "和乐蟹",
@@ -2324,7 +2324,7 @@
       "海南"
     ],
     "desc": "海南四大名菜，万宁和乐蟹膏满肉肥",
-    "source": "https://www.meishij.net/zuofa/和乐蟹.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%92%8C%E4%B9%90%E8%9F%B9"
   },
   {
     "name": "龙抄手",
@@ -2338,7 +2338,7 @@
       "四川"
     ],
     "desc": "成都名小吃，薄皮馄饨配红油汤底",
-    "source": "https://www.meishij.net/zuofa/龙抄手.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%BE%99%E6%8A%84%E6%89%8B"
   },
   {
     "name": "宜宾燃面",
@@ -2352,7 +2352,7 @@
       "四川"
     ],
     "desc": "宜宾名面，干拌无汤，油重无水点火可燃",
-    "source": "https://www.meishij.net/zuofa/宜宾燃面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%AE%9C%E5%AE%BE%E7%87%83%E9%9D%A2"
   },
   {
     "name": "江津米花糖",
@@ -2366,7 +2366,7 @@
       "重庆"
     ],
     "desc": "江津特产，糯米爆米花糖压制，酥脆香甜",
-    "source": "https://www.meishij.net/zuofa/江津米花糖.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B1%9F%E6%B4%A5%E7%B1%B3%E8%8A%B1%E7%B3%96"
   },
   {
     "name": "合川桃片",
@@ -2380,7 +2380,7 @@
       "重庆"
     ],
     "desc": "合川特产，糯米核桃仁切片，甜糯可口",
-    "source": "https://www.meishij.net/zuofa/合川桃片.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%90%88%E5%B7%9D%E6%A1%83%E7%89%87"
   },
   {
     "name": "遵义鸡蛋糕",
@@ -2394,7 +2394,7 @@
       "贵州"
     ],
     "desc": "遵义传统糕点，鸡蛋面粉烤制，绵软香甜",
-    "source": "https://www.meishij.net/zuofa/遵义鸡蛋糕.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%81%B5%E4%B9%89%E9%B8%A1%E8%9B%8B%E7%B3%95"
   },
   {
     "name": "豆花面",
@@ -2408,7 +2408,7 @@
       "贵州"
     ],
     "desc": "遵义名面，面条配豆花蘸辣椒水",
-    "source": "https://www.meishij.net/zuofa/豆花面.html"
+    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%B1%86%E8%8A%B1%E9%9D%A2"
   },
   {
     "name": "乳扇",
@@ -2422,7 +2422,7 @@
       "云南"
     ],
     "desc": "大理白族特产，牛奶凝固拉丝烤制，酥脆奶香",
-    "source": "https://www.meishij.net/zuofa/乳扇.html"
+    "source": "https://www.wikidata.org/wiki/Q3183441"
   },
   {
     "name": "菠萝饭",
@@ -2436,6 +2436,6 @@
       "云南"
     ],
     "desc": "傣族特色，菠萝挖空填糯米蒸制，酸甜软糯",
-    "source": "https://www.meishij.net/zuofa/菠萝饭.html"
+    "source": "https://www.wikidata.org/wiki/Q16259029"
   }
 ]

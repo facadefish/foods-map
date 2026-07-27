@@ -77,28 +77,45 @@ def check_desc_length(item):
     return []
 
 
+def check_province_coverage(data):
+    """检查每省至少2条"""
+    province_counts = {}
+    for item in data:
+        p = item.get("origin", {}).get("province", "")
+        province_counts[p] = province_counts.get(p, 0) + 1
+    errors = []
+    for p, c in province_counts.items():
+        if c < 2:
+            errors.append(f"{p}: 仅 {c} 条 (需 >=2)")
+    return errors, len(province_counts)
+
+
 def check_source_urls(data):
+    """抽样验证 source URL: 状态200且正文包含name"""
+    random.seed(42)
     samples = random.sample(data, min(SAMPLE_SIZE, len(data)))
     ok_count = 0
     fail_count = 0
-    print(f"\n=== 抽样验证 source URL ({SAMPLE_SIZE} 条) ===")
+    print(f"\n=== 抽样验证 source URL ({SAMPLE_SIZE} 条, seed=42) ===")
     for item in samples:
         url = item.get("source", "")
         name = item.get("name", "")
         try:
+            # 获取正文并检查是否包含name
             result = subprocess.run(
-                ["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+                ["curl", "-s", "-L",
                  "-H", "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
                  url],
-                capture_output=True, text=True, timeout=10
+                capture_output=True, timeout=15
             )
-            code = result.stdout.strip()
-            if code == "200":
+            output = result.stdout.decode("utf-8", errors="ignore")
+            if result.returncode == 0 and name in output:
                 ok_count += 1
-                print(f"  [OK] {name}: {code}")
+                print(f"  [OK] {name}")
             else:
                 fail_count += 1
-                print(f"  [FAIL] {name}: {code} - {url}")
+                has_name = name in output if result.returncode == 0 else False
+                print(f"  [FAIL] {name}: returncode={result.returncode}, has_name={has_name}")
         except Exception as e:
             fail_count += 1
             print(f"  [ERROR] {name}: {e}")
@@ -154,6 +171,16 @@ def main():
         sys.exit(1)
     else:
         print("[OK] 34 省全覆盖")
+
+    print("\n=== 每省 >=2 条检查 ===")
+    prov_errors, prov_count = check_province_coverage(data)
+    if prov_errors:
+        print(f"[FAIL] 以下省份不足2条:")
+        for e in prov_errors:
+            print(f"  {e}")
+        sys.exit(1)
+    else:
+        print(f"[OK] {prov_count} 省每省 >=2 条")
 
     ok_count = check_source_urls(data)
     if ok_count < MIN_200_COUNT:
