@@ -25,7 +25,7 @@ function initMap() {
       sources: {
         'terrain': {
           type: 'raster',
-          tiles: ['/tiles/relief/{z}/{x}/{y}.webp'],
+          tiles: ['./tiles/relief/{z}/{x}/{y}.webp'],
           tileSize: 256,
           minzoom: 3,
           maxzoom: 7,
