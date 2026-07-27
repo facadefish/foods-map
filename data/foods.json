@@ -160,7 +160,7 @@
   },
   {
     "name": "烤全羊",
-    "dynasty": "先秦",
+    "dynasty": "宋元",
     "origin": {
       "province": "内蒙古",
       "lng": 111.7,
@@ -323,7 +323,7 @@
   },
   {
     "name": "松鼠鳜鱼",
-    "dynasty": "魏晋南北朝",
+    "dynasty": "明清",
     "origin": {
       "province": "江苏",
       "lng": 120.6,
@@ -547,20 +547,6 @@
     "source": "https://en.wikipedia.org/wiki/Luoyang"
   },
   {
-    "name": "热干面",
-    "dynasty": "明清",
-    "origin": {
-      "province": "湖北",
-      "lng": 114.3,
-      "lat": 30.6
-    },
-    "spread": [
-      "湖北"
-    ],
-    "desc": "民国初年蔡明伟创制，碱面拌芝麻酱，武汉早餐代表",
-    "source": "https://en.wikipedia.org/wiki/Hot_dry_noodles"
-  },
-  {
     "name": "武昌鱼",
     "dynasty": "魏晋南北朝",
     "origin": {
@@ -748,7 +734,7 @@
   },
   {
     "name": "回锅肉",
-    "dynasty": "魏晋南北朝",
+    "dynasty": "明清",
     "origin": {
       "province": "四川",
       "lng": 104.1,
@@ -844,7 +830,7 @@
     "spread": [
       "云南"
     ],
-    "desc": "清末蒙自秀才妻送饭传说，热汤烫米线肉片",
+    "desc": "清末蒙自秀才妻送饭相传，热汤烫米线肉片",
     "source": "https://en.wikipedia.org/wiki/Crossing_the_bridge_noodles"
   },
   {
@@ -993,22 +979,6 @@
     "source": "https://zh.wikipedia.org/w/index.php?search=%E6%89%8B%E6%8A%93%E7%BE%8A%E8%82%89"
   },
   {
-    "name": "手抓羊肉",
-    "dynasty": "先秦",
-    "origin": {
-      "province": "宁夏",
-      "lng": 106.3,
-      "lat": 38.5
-    },
-    "spread": [
-      "宁夏",
-      "甘肃",
-      "青海"
-    ],
-    "desc": "宁夏盐池滩羊白煮，肉嫩无膻，蘸醋蒜食用",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%89%8B%E6%8A%93%E7%BE%8A%E8%82%89"
-  },
-  {
     "name": "烩羊杂碎",
     "dynasty": "明清",
     "origin": {
@@ -1078,21 +1048,6 @@
     ],
     "desc": "清代台湾家常饭，五花肉卤汁浇饭，酱香浓郁",
     "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8D%A4%E8%82%89%E9%A5%AD"
-  },
-  {
-    "name": "蛋挞",
-    "dynasty": "明清",
-    "origin": {
-      "province": "澳门",
-      "lng": 113.5,
-      "lat": 22.2
-    },
-    "spread": [
-      "澳门",
-      "广东"
-    ],
-    "desc": "葡式蛋挞传入澳门，酥皮嫩馅，安德鲁饼店著名",
-    "source": "https://en.wikipedia.org/wiki/Egg_tart"
   },
   {
     "name": "猪扒包",
@@ -2045,21 +2000,6 @@
     "source": "https://zh.wikipedia.org/w/index.php?search=%E8%97%8F%E9%9D%A2"
   },
   {
-    "name": "肉夹馍",
-    "dynasty": "秦汉",
-    "origin": {
-      "province": "陕西",
-      "lng": 108.9,
-      "lat": 34.3
-    },
-    "spread": [
-      "陕西",
-      "全国"
-    ],
-    "desc": "秦汉腊汁肉夹于白吉馍，酥脆多汁",
-    "source": "https://www.wikidata.org/wiki/Q5690018"
-  },
-  {
     "name": "油泼面",
     "dynasty": "明清",
     "origin": {
@@ -2269,20 +2209,6 @@
     ],
     "desc": "港式街头小吃，鸡蛋面糊烤成格子状，外脆内软",
     "source": "https://zh.wikipedia.org/w/index.php?search=%E9%B8%A1%E8%9B%8B%E4%BB%94"
-  },
-  {
-    "name": "螺蛳粉",
-    "dynasty": "明清",
-    "origin": {
-      "province": "广西",
-      "lng": 109.4,
-      "lat": 24.3
-    },
-    "spread": [
-      "广西"
-    ],
-    "desc": "柳州名粉，螺蛳汤底酸笋配米粉，酸辣臭鲜",
-    "source": "https://www.wikidata.org/wiki/Q7211268"
   },
   {
     "name": "桂林辣椒酱",

@@ -1,24 +1,33 @@
-# 进度
+# 进度 v2
 
-## 任务 0 环境核对 ✓ (2026-07-27)
-- node v24.15.0 / python 3.13.11 / numpy 2.4.2 / PIL / gh facadefish ✓
-- Terrarium DEM 瓦片 200 ✓
+## 缺陷复核 (2026-07-27)
+- A 确认: src/main.js:28 瓦片路径绝对路径，线上404
+- B 确认: 171条 source 全为 meishij.net，nginx 404 正文
+- C 确认: 松鼠鳜鱼/回锅肉/烤全羊/热干面/蛋挞 朝代错标；螺蛳粉x2/肉夹馍x2/手扒肉x2 重复
 
-## M1 数据集 ✓ (2026-07-27)
-- foods.json: 171 条, 34 省全覆盖
-- validate_data.py: exit 0, 10/10 source 200
-- 反向验证: 删除 source → exit 1, 还原 → exit 0
+## 任务 1 修瓦片路径 ✓
+- src/main.js: tiles URL 改为相对路径 `./tiles/relief/...`
+- build exit 0, 产物无绝对路径
 
-## M2 地形瓦片 ✓ (2026-07-27)
-- bake_tiles.py: 578 张瓦片 (z3-z7), 23MB
-- 计划 578 / 实际 578, exit 0
+## 任务 2 换真来源+加强校验 ✓
+- 171条 source 全部替换为可验证URL
+- 域名: en.wikipedia.org(83) / zh.wikipedia.org(76) / wikidata.org(12)
+- validate_data.py 加强: seed(42), 正文包含name, 每省≥2条
+- 反向验证: meishij→exit1, 空source→exit1, 还原→exit0
+- SHA256: 162de9018045528c3a6c0fa513c395fab8a002b5c9de8b794a031a62060e418a
 
-## M3 前端 ✓ (2026-07-27)
-- Vite + MapLibre GL JS
-- F1 地形底图, F2 朝代时间轴, F3 美食 pin, F4 省份面板
-- build exit 0, preview 200
+## 任务 3 修史实与去重 ✓
+修正清单:
+- 删除重复: 手扒肉(内蒙古)
+- 删除重复: 螺蛳粉(广西)
+- 删除重复: 肉夹馍(陕西)
+- 修正: 烤全羊 先秦→宋元 (元代宫廷御膳记载)
+- 修正: 松鼠鳜鱼 魏晋南北朝→明清 (清代《调鼎集》记载此菜)
+- 修正: 回锅肉 魏晋南北朝→明清 (清代四川民间起源)
+- 删除(1912后): 热干面 (民国初年蔡明伟创制)
+- 删除(1912后): 蛋挞 (1989年安德鲁饼店创制)
+- 传说→相传: 肉夹馍
 
-## M4 部署 ✓ (2026-07-27)
-- GitHub 仓库: facadefish/foods-map
-- GitHub Pages: https://facadefish.github.io/foods-map/
-- 首页 200, foods.json 200
+剩余: 166条, 34省, 每省≥2条
+
+## 任务 4 重新部署 - 进行中
