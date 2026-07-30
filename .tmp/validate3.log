@@ -1,0 +1,41 @@
+=== 加载数据 ===
+条数: 150
+
+=== Schema 与字段校验 ===
+[OK] 全部通过
+
+=== 省份覆盖: 34/34 ===
+[OK] 34 省全覆盖
+
+=== 每省 >=2 条检查 ===
+[OK] 34 省每省 >=2 条
+
+=== 全量验证 source URL (150 条) ===
+Traceback (most recent call last):
+  File "C:\Users\xushe\Documents\CCprojects\Foods\scripts\validate_data.py", line 288, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\xushe\Documents\CCprojects\Foods\scripts\validate_data.py", line 278, in main
+    src_errors = check_source_urls(data)
+  File "C:\Users\xushe\Documents\CCprojects\Foods\scripts\validate_data.py", line 210, in check_source_urls
+    for i, name, err in ex.map(worker, enumerate(data)):
+                        ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xushe\miniconda3\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\xushe\miniconda3\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\xushe\miniconda3\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\xushe\miniconda3\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\xushe\miniconda3\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\xushe\Documents\CCprojects\Foods\scripts\validate_data.py", line 206, in worker
+    err = verify_source(item)
+  File "C:\Users\xushe\Documents\CCprojects\Foods\scripts\validate_data.py", line 185, in verify_source
+    body = out
+           ^^^
+NameError: name 'out' is not defined. Did you mean: 'oct'?

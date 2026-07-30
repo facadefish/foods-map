@@ -1,0 +1,73 @@
+当前: baidu=69 360=77
+待迁移 96
+OK   北京烤鸭 https://baike.sogou.com/m/v182739974.htm
+  retry 豆汁 after 120s
+  retry 豆汁 after 120s
+  retry 豆汁 after 120s
+FAIL 豆汁
+  retry 炸酱面 after 120s
+OK   炸酱面 https://baike.sogou.com/m/v101341.htm
+  retry 狗不理包子 after 120s
+  retry 狗不理包子 after 120s
+OK   狗不理包子 https://baike.sogou.com/m/v64374891.htm
+  retry 驴肉火烧 after 120s
+OK   驴肉火烧 https://baike.sogou.com/m/v77475.htm
+OK   刀削面 https://baike.sogou.com/m/v113467.htm
+OK   平遥牛肉 https://baike.sogou.com/m/v3076323.htm
+  retry 太原头脑 after 120s
+  retry 太原头脑 after 120s
+  retry 太原头脑 after 120s
+FAIL 太原头脑
+OK   烤全羊 https://baike.sogou.com/m/v415627.htm
+  retry 酸菜炖粉条 after 120s
+  retry 酸菜炖粉条 after 120s
+  retry 酸菜炖粉条 after 120s
+FAIL 酸菜炖粉条
+  retry 老边饺子 after 120s
+  retry 老边饺子 after 120s
+  retry 老边饺子 after 120s
+FAIL 老边饺子
+OK   朝鲜冷面 https://baike.sogou.com/m/v63438588.htm
+OK   李连贵熏肉大饼 https://baike.sogou.com/m/v1359888.htm
+  retry 哈尔滨红肠 after 120s
+OK   哈尔滨红肠 https://baike.sogou.com/m/v507411.htm
+  retry 锅包肉 after 120s
+  retry 锅包肉 after 120s
+OK   锅包肉 https://baike.sogou.com/m/v183724.htm
+  retry 小笼包 after 120s
+  retry 小笼包 after 120s
+  retry 小笼包 after 120s
+FAIL 小笼包
+OK   盐水鸭 https://baike.sogou.com/m/v163044.htm
+  retry 扬州炒饭 after 120s
+  retry 扬州炒饭 after 120s
+OK   扬州炒饭 https://baike.sogou.com/m/v87311.htm
+  retry 松鼠鳜鱼 after 120s
+OK   松鼠鳜鱼 https://baike.sogou.com/m/v162406.htm
+  retry 西湖醋鱼 after 120s
+  retry 西湖醋鱼 after 120s
+OK   西湖醋鱼 https://baike.sogou.com/m/v163126.htm
+  retry 东坡肉 after 120s
+OK   东坡肉 https://baike.sogou.com/m/v165998.htm
+  retry 宁波汤圆 after 120s
+  retry 宁波汤圆 after 120s
+  retry 宁波汤圆 after 120s
+FAIL 宁波汤圆
+  retry 臭鳜鱼 after 120s
+OK   臭鳜鱼 https://baike.sogou.com/m/v4604225.htm
+  retry 毛豆腐 after 120s
+  retry 毛豆腐 after 120s
+OK   毛豆腐 https://baike.sogou.com/m/v435984.htm
+OK   佛跳墙 https://baike.sogou.com/m/v64517728.htm
+  retry 沙县扁肉 after 120s
+  retry 沙县扁肉 after 120s
+  retry 沙县扁肉 after 120s
+FAIL 沙县扁肉
+OK   瓦罐汤 https://baike.sogou.com/m/v8198901.htm
+  retry 南昌拌粉 after 120s
+  retry 南昌拌粉 after 120s
+  retry 南昌拌粉 after 120s
+FAIL 南昌拌粉
+OK   把子肉 https://baike.sogou.com/m/v192840.htm
+  retry 煎饼卷大葱 after 120s
+  retry 煎饼卷大葱 after 120s
