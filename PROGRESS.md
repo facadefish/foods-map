@@ -9,7 +9,7 @@
 - uv 能力：uv 0.11.7 可用；当前无 pyproject.toml/uv.lock，若烘焙需依赖则按任务书锁定。
 - gh 能力：gh.exe 存在，但 gh --version 被配置目录权限阻断，需继续查明并记录。
 - 2026-08-13进展：已确认真实浏览器访问本地页被安全策略拒绝；反向门禁已红→绿；只读功能/视觉子代理均判定浏览器未验收。地形邻域 padding、force/损坏修复能力已写入脚本，但三轮全量重烘均未在上限内完成，见 BLOCKED.md；当前 public/dist 各578张、0坏、WEBP、256×256。
-- 收口：未提交/未推送；线上三资源、Actions success、线上冒烟均未执行。开发服务器端口未发现可监听实例；既有 `.ua/` 与 `audit-desktop-*` 保留未动。
+- 2026-08-22 部署：已提交并推送 master（2ee0f4e）；GitHub Actions run 32562718305 成功；线上 https://facadefish.github.io/foods-map/ 返回 200，HTML 含 `中国历代美食地图`，`/data/foods.json` 返回 200 且数组长度 150，瓦片 `/tiles/relief/5/25/12.webp` 返回 200；既有 `.ua/` 与 `audit-desktop-*` 保留未动。
 
 ## 本轮理解（2026-07-29 开工前）
 - 目标：B(76条搜索页+2条菜系页假source) 与 C(史实错标/1912后条目) 返工，验收全绿且来源史实真实优先。
