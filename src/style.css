@@ -6,6 +6,8 @@
   --accent: #8b4513;
   --accent2: #2f4f4f;
   --border: #d4c5a9;
+  --paper: rgba(245, 240, 230, 0.94);
+  --shadow: 0 12px 36px rgba(58, 46, 31, 0.16);
   --pin-先秦: #6b8e23;
   --pin-秦汉: #b8860b;
   --pin-魏晋南北朝: #8b6914;
@@ -25,6 +27,19 @@ body {
   background: var(--bg);
   color: var(--text);
   overflow: hidden;
+}
+
+button, input {
+  font: inherit;
+}
+
+button:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 #app {
@@ -50,17 +65,31 @@ body {
   z-index: 10;
   display: flex;
   align-items: center;
-  padding: 12px 16px;
-  background: rgba(245, 240, 230, 0.9);
-  backdrop-filter: blur(8px);
+  padding: 10px 18px;
+  background: var(--paper);
+  backdrop-filter: blur(12px) saturate(0.8);
   border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 12px rgba(58, 46, 31, 0.08);
 }
 
 .timeline-label {
-  font-size: 14px;
-  font-weight: bold;
-  margin-right: 12px;
+  min-width: 188px;
+  margin-right: 20px;
   color: var(--accent);
+}
+
+.timeline-label strong {
+  display: block;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+}
+
+.timeline-label span {
+  display: block;
+  margin-top: 2px;
+  color: var(--accent2);
+  font-size: 10px;
+  letter-spacing: 0.3em;
 }
 
 .timeline-track {
@@ -75,6 +104,7 @@ body {
 }
 
 .dynasty-btn {
+  min-height: 40px;
   padding: 6px 16px;
   border: 1px solid var(--border);
   border-radius: 4px;
@@ -83,7 +113,7 @@ body {
   cursor: pointer;
   font-size: 13px;
   white-space: nowrap;
-  transition: all 0.2s;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 
 .dynasty-btn:hover {
@@ -100,13 +130,13 @@ body {
 /* 省份面板 */
 .panel {
   position: absolute;
-  top: 60px;
+  top: 57px;
   left: 0;
   bottom: 0;
   width: 280px;
   z-index: 10;
-  background: rgba(245, 240, 230, 0.95);
-  backdrop-filter: blur(8px);
+  background: var(--paper);
+  backdrop-filter: blur(12px) saturate(0.8);
   border-right: 1px solid var(--border);
   display: flex;
   flex-direction: column;
@@ -131,8 +161,16 @@ body {
 }
 
 .panel-toggle {
+  position: absolute;
+  top: 10px;
+  right: -44px;
+  width: 44px;
+  height: 44px;
   background: none;
-  border: none;
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-left: 0;
+  border-radius: 0 6px 6px 0;
   font-size: 18px;
   cursor: pointer;
   color: var(--text);
@@ -159,7 +197,12 @@ body {
 }
 
 .province-item, .food-item {
+  width: 100%;
   padding: 10px 16px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
   cursor: pointer;
   border-bottom: 1px solid rgba(212, 197, 169, 0.3);
   transition: background 0.2s;
@@ -181,7 +224,7 @@ body {
 
 .province-count {
   font-size: 12px;
-  color: #888;
+  color: #665f54;
 }
 
 .food-item {
@@ -231,16 +274,18 @@ body {
   width: 320px;
   padding: 20px;
   background: rgba(245, 240, 230, 0.98);
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(12px) saturate(0.8);
   border: 1px solid var(--border);
   border-radius: 8px;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  box-shadow: var(--shadow);
 }
 
 .detail-close {
   position: absolute;
-  top: 8px;
-  right: 12px;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px;
   background: none;
   border: none;
   font-size: 24px;
@@ -278,10 +323,72 @@ body {
   text-decoration: underline;
 }
 
+.food-marker-button {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.food-marker-button::before {
+  content: '';
+  position: absolute;
+  inset: 14px;
+  border: 2px solid #fffaf0;
+  border-radius: 50%;
+  background: var(--marker-color);
+  box-shadow: 0 2px 6px rgba(58, 46, 31, 0.38);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.food-marker-button:hover::before,
+.food-marker-button:focus-visible::before {
+  transform: scale(1.45);
+  box-shadow: 0 3px 10px rgba(58, 46, 31, 0.48);
+}
+
+.maplibregl-ctrl-top-right {
+  top: 64px;
+}
+
+.app-status {
+  position: absolute;
+  z-index: 20;
+  top: 76px;
+  left: 50%;
+  max-width: min(420px, calc(100vw - 32px));
+  padding: 12px 16px;
+  transform: translateX(-50%);
+  border: 1px solid #b86b54;
+  border-radius: 6px;
+  background: #fff8ec;
+  box-shadow: var(--shadow);
+  color: #762d20;
+  font-size: 14px;
+}
+
 /* 移动适配 */
 @media (max-width: 768px) {
   .timeline {
     padding: 8px 12px;
+  }
+
+  .timeline-label {
+    min-width: 38px;
+    margin-right: 8px;
+  }
+
+  .timeline-label strong {
+    font-size: 13px;
+    writing-mode: vertical-rl;
+    letter-spacing: 0.12em;
+  }
+
+  .timeline-label span {
+    display: none;
   }
 
   .panel {
@@ -305,8 +412,16 @@ body {
     transform: translateY(calc(100% - 48px));
   }
 
+  .panel.collapsed.expanded {
+    transform: translateY(0);
+  }
+
   .panel-toggle {
-    transform: rotate(90deg);
+    top: -44px;
+    right: 12px;
+    border: 1px solid var(--border);
+    border-bottom: 0;
+    border-radius: 6px 6px 0 0;
   }
 
   .detail-card {
@@ -315,5 +430,14 @@ body {
     right: 10px;
     left: 10px;
     width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

@@ -1,6 +1,6 @@
 # 中国历代美食地图 · 设计文档
 
-版本 v0.1（2026-07-27）｜状态：待实施
+版本 v0.2（2026-08-13）｜状态：已实施，持续验收
 
 ## 1. 产品概述
 
@@ -49,6 +49,7 @@ Foods/
 |---|---|---|
 | name | string | 美食名，如「北京烤鸭」 |
 | dynasty | string | 起源朝代，6 期之一 |
+| year | integer | 雏形或文献首见年份，必须落在 dynasty 区间且不晚于 1912 年 |
 | origin | object `{province, lng, lat}` | 起源省份与经纬度 |
 | spread | string[] | 现今主要分布省份 |
 | desc | string，≤80 字 | 一句来历/特点 |
@@ -83,7 +84,7 @@ Foods/
 
 ## 7. 部署
 
-gh 建仓库 foods-map → push main（含 tiles 与 data 产物）→ 开 GitHub Pages → `https://facadefish.github.io/foods-map/`。
+gh 建仓库 foods-map → push master（含 tiles 与 data 产物）→ GitHub Actions 发布 Pages → `https://facadefish.github.io/foods-map/`。
 vite `base` 必须配 `'/foods-map/'`。
 
 ## 8. 风险与对策

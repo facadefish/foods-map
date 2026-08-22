@@ -148,8 +148,13 @@ def check_province_coverage(data):
     for item in data:
         p = item.get("origin", {}).get("province", "")
         province_counts[p] = province_counts.get(p, 0) + 1
+    actual = set(province_counts)
+    expected = set(ALL_PROVINCES)
     errors = []
-    for p, c in province_counts.items():
+    if actual != expected:
+        errors.append(f"省份集合不匹配：缺少 {sorted(expected - actual)}，多出 {sorted(actual - expected)}")
+    for p in ALL_PROVINCES:
+        c = province_counts.get(p, 0)
         if c < 2:
             errors.append(f"{p}: 仅 {c} 条 (需 >=2)")
     return errors, len(province_counts)
@@ -243,6 +248,7 @@ def main():
 
     print("\n=== Schema 与字段校验 ===")
     all_errors = []
+    seen_names = set()
     provinces = set()
     for i, item in enumerate(data):
         errors = []
@@ -252,6 +258,10 @@ def main():
         errors.extend(check_year(item))
         errors.extend(check_coordinates(item))
         errors.extend(check_desc_length(item))
+        normalized_name = str(item.get("name", "")).strip()
+        if normalized_name in seen_names:
+            errors.append("name 重复")
+        seen_names.add(normalized_name)
         if errors:
             for e in errors:
                 all_errors.append(f"[{i}] {item.get('name', '?')}: {e}")

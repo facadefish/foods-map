@@ -4,6 +4,7 @@ import os
 import math
 import json
 import time
+import argparse
 import urllib.request
 import numpy as np
 from PIL import Image
@@ -19,6 +20,7 @@ RETRY_DELAY = 2
 
 # 着色参数
 WATER_COLOR = (235, 222, 196)  # 纸色底
+DEM_CACHE = {}
 
 
 def lonlat_to_tile(lon, lat, z):
@@ -32,7 +34,7 @@ def lonlat_to_tile(lon, lat, z):
 def decode_dem(img_data):
     """解码 Terrarium DEM"""
     img = Image.open(img_data).convert("RGB")
-    arr = np.array(img, dtype=np.float64)
+    arr = np.array(img, dtype=np.float32)
     elevation = arr[:, :, 0] * 256 + arr[:, :, 1] + arr[:, :, 2] / 256 - 32768
     return elevation
 
@@ -42,42 +44,18 @@ def colorize(elevation):
     h, w = elevation.shape
     result = np.zeros((h, w, 3), dtype=np.uint8)
 
-    # 分段插值
-    # < 200m: 绿色系
-    # 200-1000m: 黄褐色系
-    # 1000-3000m: 灰褐色系
-    # > 3000m: 灰白色系
-    for i in range(h):
-        for j in range(w):
-            e = elevation[i, j]
-            if e < 0:  # 海洋
-                result[i, j] = WATER_COLOR
-            elif e < 200:
-                t = e / 200
-                r = int(180 + (200 - 180) * t)
-                g = int(200 + (190 - 200) * t)
-                b = int(150 + (140 - 150) * t)
-                result[i, j] = (r, g, b)
-            elif e < 1000:
-                t = (e - 200) / 800
-                r = int(200 + (180 - 200) * t)
-                g = int(190 + (160 - 190) * t)
-                b = int(140 + (120 - 140) * t)
-                result[i, j] = (r, g, b)
-            elif e < 3000:
-                t = (e - 1000) / 2000
-                r = int(180 + (160 - 180) * t)
-                g = int(160 + (140 - 160) * t)
-                b = int(120 + (110 - 120) * t)
-                result[i, j] = (r, g, b)
-            else:
-                t = min((e - 3000) / 2000, 1.0)
-                r = int(160 + (200 - 160) * t)
-                g = int(140 + (190 - 140) * t)
-                b = int(110 + (180 - 110) * t)
-                result[i, j] = (r, g, b)
+    def segment(mask, low, high, start, end):
+        t = np.clip((elevation[mask] - low) / (high - low), 0, 1)
+        result[mask] = np.asarray(start) + (np.asarray(end) - np.asarray(start)) * t[:, None]
 
-    return result
+    water = elevation < 0
+    result[water] = WATER_COLOR
+    segment((elevation >= 0) & (elevation < 200), 0, 200, (180, 200, 150), (200, 190, 140))
+    segment((elevation >= 200) & (elevation < 1000), 200, 1000, (200, 190, 140), (180, 160, 120))
+    segment((elevation >= 1000) & (elevation < 3000), 1000, 3000, (180, 160, 120), (160, 140, 110))
+    segment(elevation >= 3000, 3000, 5000, (160, 140, 110), (200, 190, 180))
+
+    return result.astype(np.uint8)
 
 
 def hillshade(elevation, azimuth=315, altitude=48):
@@ -113,18 +91,45 @@ def download_tile(z, x, y):
                 raise
 
 
-def process_tile(z, x, y):
+def load_dem(z, x, y):
+    """下载并缓存一个 DEM 瓦片，供相邻像素参与梯度计算"""
+    n = 2 ** z
+    key = (z, x % n, max(0, min(n - 1, y)))
+    if key not in DEM_CACHE:
+        import io
+        DEM_CACHE[key] = decode_dem(io.BytesIO(download_tile(*key)))
+    return DEM_CACHE[key]
+
+
+def padded_dem(z, x, y):
+    """用 3x3 DEM 邻域拼出带一瓦片边界的高程阵列"""
+    n = 2 ** z
+    rows = []
+    for dy in (-1, 0, 1):
+        row = [load_dem(z, (x + dx) % n, max(0, min(n - 1, y + dy))) for dx in (-1, 0, 1)]
+        rows.append(np.concatenate(row, axis=1))
+    return np.concatenate(rows, axis=0)
+
+
+def process_tile(z, x, y, force=False):
     """处理单个瓦片"""
     output_path = os.path.join(OUTPUT_DIR, str(z), str(x), f"{y}.webp")
-    if os.path.exists(output_path):
-        return True
+    if os.path.exists(output_path) and not force:
+        try:
+            with Image.open(output_path) as existing:
+                existing.verify()
+            with Image.open(output_path) as existing:
+                if existing.format == "WEBP" and existing.size == (256, 256):
+                    return True
+        except Exception:
+            pass
+        print(f"  [WARN] 损坏瓦片将重新生成: z{z}/{x}/{y}")
 
     try:
-        data = download_tile(z, x, y)
-        import io
-        elevation = decode_dem(io.BytesIO(data))
-        colored = colorize(elevation)
-        shade = hillshade(elevation)
+        elevation = padded_dem(z, x, y)
+        center = (slice(TILE_SIZE, TILE_SIZE * 2), slice(TILE_SIZE, TILE_SIZE * 2))
+        colored = colorize(elevation[center])
+        shade = hillshade(elevation)[center]
 
         # 合成阴影
         shade_3d = np.stack([shade, shade, shade], axis=2)
@@ -141,15 +146,20 @@ def process_tile(z, x, y):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="烘焙中国地形瓦片")
+    parser.add_argument("--force", action="store_true", help="忽略现有有效瓦片，强制重烘全部目标瓦片")
+    args = parser.parse_args()
     print("=== 烘焙中国地形瓦片 ===")
     print(f"Bounds: {BOUNDS}")
     print(f"Zoom: {ZOOM_RANGE[0]}-{ZOOM_RANGE[1]}")
+    print(f"Mode: {'force rebuild' if args.force else 'repair invalid only'}")
 
     total_planned = 0
     total_actual = 0
     all_ok = True
 
     for z in range(ZOOM_RANGE[0], ZOOM_RANGE[1] + 1):
+        DEM_CACHE.clear()
         x1, y1 = lonlat_to_tile(BOUNDS[0], BOUNDS[1], z)
         x2, y2 = lonlat_to_tile(BOUNDS[2], BOUNDS[3], z)
 
@@ -161,7 +171,7 @@ def main():
 
         for x in range(x1, x2 + 1):
             for y in range(y1, y2 + 1):
-                if process_tile(z, x, y):
+                if process_tile(z, x, y, force=args.force):
                     actual += 1
                     total_actual += 1
                 print(f"  z{z}/{x}/{y} done ({actual}/{planned})", end="\r")
