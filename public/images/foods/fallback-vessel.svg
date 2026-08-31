@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+  <rect width="800" height="540" fill="#f4eee4"/>
+  <g fill="none" stroke="#b99a62" stroke-width="4" opacity=".9">
+    <path d="M248 280c18 82 58 119 152 119s134-37 152-119"/>
+    <path d="M227 274h346c0 36-77 52-173 52s-173-16-173-52Z"/>
+    <path d="M290 310c25 35 59 51 110 51s85-16 110-51"/>
+    <path d="M400 152c-34 41-32 74 0 104 32-30 34-63 0-104Z"/>
+    <path d="M350 214c-33 16-41 46-26 70M450 214c33 16 41 46 26 70"/>
+  </g>
+  <path d="M161 429c124-37 354-37 478 0" fill="none" stroke="#d6a5a0" stroke-width="7" opacity=".7"/>
+  <text x="400" y="485" text-anchor="middle" font-family="serif" font-size="28" fill="#2f2a28" letter-spacing="6">味觉器物</text>
+</svg>

@@ -3,71 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>中国历代美食地图</title>
-  <script type="module" crossorigin src="/foods-map/assets/index-C1MOoVDB.js"></script>
-  <link rel="stylesheet" crossorigin href="/foods-map/assets/index-CKNuy7z5.css">
+  <meta name="theme-color" content="#f4eee4">
+  <meta name="description" content="在地图上探索中国美食的起源、历史与地域故事。">
+  <title>中国历代美食地图</title>
+  <script type="module" crossorigin src="/foods-map/assets/index-CONSNhML.js"></script>
+  <link rel="stylesheet" crossorigin href="/foods-map/assets/index-BdNlHKS_.css">
 </head>
 <body>
-  <div id="app">
-    <!-- 朝代时间轴 -->
-    <div id="timeline" class="timeline">
-      <div class="timeline-label">朝代</div>
-      <div class="timeline-track">
-        <button class="dynasty-btn active" data-dynasty="all">全部</button>
-        <button class="dynasty-btn" data-dynasty="先秦">先秦</button>
-        <button class="dynasty-btn" data-dynasty="秦汉">秦汉</button>
-        <button class="dynasty-btn" data-dynasty="魏晋南北朝">魏晋南北朝</button>
-        <button class="dynasty-btn" data-dynasty="隋唐">隋唐</button>
-        <button class="dynasty-btn" data-dynasty="宋元">宋元</button>
-        <button class="dynasty-btn" data-dynasty="明清">明清</button>
-      </div>
-    </div>
-
-    <!-- 省份面板 -->
-    <div id="panel" class="panel">
-      <div class="panel-header">
-        <h2>省份</h2>
-        <button id="panel-toggle" class="panel-toggle">◀</button>
-      </div>
-      <div class="panel-search">
-        <input type="text" id="province-search" placeholder="搜索省份...">
-      </div>
-      <div id="province-list" class="province-list"></div>
-      <div id="food-list" class="food-list" style="display:none">
-        <button id="back-to-provinces" class="back-btn">← 返回省份列表</button>
-        <h3 id="current-province"></h3>
-        <div id="province-foods"></div>
-      </div>
-    </div>
-
-    <!-- 地图容器 -->
-    <div id="map"></div>
-
-    <!-- 详情卡 -->
-    <div id="detail-card" class="detail-card" style="display:none">
-      <button id="detail-close" class="detail-close">×</button>
-      <h3 id="detail-name"></h3>
-      <div class="detail-row">
-        <span class="detail-label">朝代：</span>
-        <span id="detail-dynasty"></span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-label">起源地：</span>
-        <span id="detail-origin"></span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-label">现今分布：</span>
-        <span id="detail-spread"></span>
-      </div>
-      <div class="detail-row">
-        <span class="detail-label">简介：</span>
-        <span id="detail-desc"></span>
-      </div>
-      <div class="detail-row">
-        <a id="detail-source" href="#" target="_blank" rel="noopener">查看资料来源 →</a>
-      </div>
-    </div>
-  </div>
-
+  <div id="app"></div>
 </body>
 </html>

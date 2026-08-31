@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540">
+  <rect width="800" height="540" fill="#dfe7e5"/>
+  <path d="M108 245c58-54 95-100 162-108 66-8 89 35 142 28 51-7 85-52 141-32 58 21 72 91 105 132 25 31 36 74 5 96-34 24-70-2-114 22-51 28-71 86-135 82-50-3-66-51-112-62-51-12-105 21-141-15-33-33-13-105 48-143Z" fill="#f4eee4" stroke="#b99a62" stroke-width="5"/>
+  <path d="M155 200c80 39 122 28 192 16 64-11 108 8 177 47 43 24 88 31 121 17M195 282c54-19 93-6 145 22 57 31 108 28 184 5M287 133c-31 63-21 100 19 153 24 31 29 83 11 128" fill="none" stroke="#a4ae8b" stroke-width="3" opacity=".8"/>
+  <g fill="#b99a62" opacity=".85">
+    <circle cx="237" cy="235" r="12"/><circle cx="405" cy="192" r="12"/><circle cx="522" cy="302" r="12"/>
+  </g>
+  <g fill="none" stroke="#fffaf2" stroke-width="5"><circle cx="237" cy="235" r="20"/><circle cx="405" cy="192" r="20"/><circle cx="522" cy="302" r="20"/></g>
+  <text x="400" y="480" text-anchor="middle" font-family="serif" font-size="32" fill="#526875" letter-spacing="8">TASTE ATLAS</text>
+</svg>

@@ -1,5 +1,7 @@
 [
   {
+    "id": "food-001",
+    "slug": "food-001",
     "name": "北京烤鸭",
     "dynasty": "明清",
     "origin": {
@@ -12,9 +14,12 @@
       "全国"
     ],
     "desc": "明代南京宫廷烤鸭技艺传入北京，清代发展为挂炉、焖炉两大流派",
-    "source": "https://www.wikidata.org/wiki/Q404973"
+    "source": "https://baike.sogou.com/m/v182739974.htm",
+    "year": 1500
   },
   {
+    "id": "food-002",
+    "slug": "food-002",
     "name": "豆汁",
     "dynasty": "宋元",
     "origin": {
@@ -26,9 +31,12 @@
       "北京"
     ],
     "desc": "绿豆发酵饮品，宋元时期已流行于北京民间，配焦圈食用",
-    "source": "https://www.wikidata.org/wiki/Q1074698"
+    "source": "https://baike.so.com/doc/5398583-32377613.html",
+    "year": 1000
   },
   {
+    "id": "food-003",
+    "slug": "food-003",
     "name": "炸酱面",
     "dynasty": "明清",
     "origin": {
@@ -42,9 +50,12 @@
       "河北"
     ],
     "desc": "清代北京家常面食，黄酱炒肉丁拌面，配菜码丰富",
-    "source": "https://www.wikidata.org/wiki/Q44737"
+    "source": "https://baike.sogou.com/m/v101341.htm",
+    "year": 1880
   },
   {
+    "id": "food-004",
+    "slug": "food-004",
     "name": "狗不理包子",
     "dynasty": "明清",
     "origin": {
@@ -56,23 +67,12 @@
       "天津"
     ],
     "desc": "清咸丰年间高贵友创制，十八个褶花匀称，馅大皮薄",
-    "source": "https://www.wikidata.org/wiki/Q906326"
+    "source": "https://baike.sogou.com/m/v64374891.htm",
+    "year": 1858
   },
   {
-    "name": "十八街麻花",
-    "dynasty": "明清",
-    "origin": {
-      "province": "天津",
-      "lng": 117.2,
-      "lat": 39.1
-    },
-    "spread": [
-      "天津"
-    ],
-    "desc": "清末范桂林创制，酥脆香甜，桂发祥品牌传承至今",
-    "source": "https://www.wikidata.org/wiki/Q10904500"
-  },
-  {
+    "id": "food-005",
+    "slug": "food-005",
     "name": "驴肉火烧",
     "dynasty": "明清",
     "origin": {
@@ -85,25 +85,31 @@
       "北京"
     ],
     "desc": "保定、河间两派，驴肉夹于酥脆火烧中，清代已盛行",
-    "source": "https://www.wikidata.org/wiki/Q5296220"
+    "source": "https://baike.sogou.com/m/v77475.htm",
+    "year": 1800
   },
   {
+    "id": "food-006",
+    "slug": "food-006",
     "name": "藁城宫面",
     "dynasty": "隋唐",
     "origin": {
       "province": "河北",
       "lng": 114.8,
-      "lat": 38.0
+      "lat": 38
     },
     "spread": [
       "河北"
     ],
-    "desc": "唐代藁城贡品，手工拉制细面，空心如丝",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%97%81%E5%9F%8E%E5%AE%AB%E9%9D%A2"
+    "desc": "相传唐代即为藁城贡面，手工拉制空心如丝",
+    "source": "https://baike.sogou.com/m/v18637854.htm",
+    "year": 600
   },
   {
+    "id": "food-007",
+    "slug": "food-007",
     "name": "刀削面",
-    "dynasty": "明清",
+    "dynasty": "宋元",
     "origin": {
       "province": "山西",
       "lng": 112.5,
@@ -113,10 +119,13 @@
       "山西",
       "北京"
     ],
-    "desc": "明代山西面食，刀削入锅，中厚边薄，配肉酱或番茄卤",
-    "source": "https://www.wikidata.org/wiki/Q10896709"
+    "desc": "相传起源于元代，刀削入锅，中厚边薄",
+    "source": "https://baike.sogou.com/m/v113467.htm",
+    "year": 1300
   },
   {
+    "id": "food-008",
+    "slug": "food-008",
     "name": "平遥牛肉",
     "dynasty": "明清",
     "origin": {
@@ -127,10 +136,13 @@
     "spread": [
       "山西"
     ],
-    "desc": "明代平遥特产，卤制牛肉色泽红润，肉质酥软",
-    "source": "https://en.wikipedia.org/wiki/Corned_beef"
+    "desc": "平遥特产卤牛肉，清代工艺成熟，色泽红润肉质酥软",
+    "source": "https://baike.sogou.com/m/v3076323.htm",
+    "year": 1800
   },
   {
+    "id": "food-009",
+    "slug": "food-009",
     "name": "太原头脑",
     "dynasty": "明清",
     "origin": {
@@ -142,23 +154,12 @@
       "山西"
     ],
     "desc": "明末傅山创制药膳，羊肉黄芪等八味炖煮，冬令滋补",
-    "source": "https://en.wikipedia.org/wiki/Shanxi"
+    "source": "https://m.baike.so.com/doc/6157383-32353146.html",
+    "year": 1640
   },
   {
-    "name": "手扒肉",
-    "dynasty": "先秦",
-    "origin": {
-      "province": "内蒙古",
-      "lng": 111.7,
-      "lat": 40.8
-    },
-    "spread": [
-      "内蒙古"
-    ],
-    "desc": "蒙古族传统肉食，水煮羊肉手撕而食，先秦游牧民族已有记载",
-    "source": "https://en.wikipedia.org/wiki/Inner_Mongolia"
-  },
-  {
+    "id": "food-010",
+    "slug": "food-010",
     "name": "烤全羊",
     "dynasty": "宋元",
     "origin": {
@@ -171,9 +172,12 @@
       "新疆"
     ],
     "desc": "蒙古族宴席最高礼遇，整羊烤制，元代宫廷御膳",
-    "source": "https://en.wikipedia.org/wiki/Xilinhot"
+    "source": "https://baike.sogou.com/m/v415627.htm",
+    "year": 1300
   },
   {
+    "id": "food-011",
+    "slug": "food-011",
     "name": "酸菜炖粉条",
     "dynasty": "明清",
     "origin": {
@@ -187,9 +191,12 @@
       "黑龙江"
     ],
     "desc": "东北冬季家菜，酸菜与粉条猪肉同炖，清代满族饮食",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%85%B8%E8%8F%9C%E7%82%96%E7%B2%89%E6%9D%A1"
+    "source": "https://baike.so.com/doc/3086987-3253712.html",
+    "year": 1700
   },
   {
+    "id": "food-012",
+    "slug": "food-012",
     "name": "老边饺子",
     "dynasty": "明清",
     "origin": {
@@ -201,9 +208,12 @@
       "辽宁"
     ],
     "desc": "清道光年间边福创制，煸馅工艺独特，沈阳百年老字号",
-    "source": "https://en.wikipedia.org/wiki/Laobian_Dumpling"
+    "source": "https://m.baike.so.com/doc/7726976-8001071.html",
+    "year": 1829
   },
   {
+    "id": "food-013",
+    "slug": "food-013",
     "name": "朝鲜冷面",
     "dynasty": "明清",
     "origin": {
@@ -216,9 +226,12 @@
       "辽宁"
     ],
     "desc": "朝鲜族传统面食，荞麦面配牛肉汤冷食，酸甜爽口",
-    "source": "https://en.wikipedia.org/wiki/Naengmyeon"
+    "source": "https://baike.sogou.com/m/v63438588.htm",
+    "year": 1800
   },
   {
+    "id": "food-014",
+    "slug": "food-014",
     "name": "李连贵熏肉大饼",
     "dynasty": "明清",
     "origin": {
@@ -230,10 +243,13 @@
       "吉林",
       "辽宁"
     ],
-    "desc": "清末李连贵创制，熏肉配酥饼，四平名小吃",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%9D%8E%E8%BF%9E%E8%B4%B5%E7%86%8F%E8%82%89%E5%A4%A7%E9%A5%BC"
+    "desc": "清道光年间李连贵创制，熏肉配酥饼，四平名吃",
+    "source": "https://baike.sogou.com/m/v1359888.htm",
+    "year": 1842
   },
   {
+    "id": "food-015",
+    "slug": "food-015",
     "name": "哈尔滨红肠",
     "dynasty": "明清",
     "origin": {
@@ -245,9 +261,12 @@
       "黑龙江"
     ],
     "desc": "清末俄式灌肠传入，秋林公司传承，烟熏蒜香",
-    "source": "https://en.wikipedia.org/wiki/Chinese_sausage"
+    "source": "https://baike.sogou.com/m/v507411.htm",
+    "year": 1900
   },
   {
+    "id": "food-016",
+    "slug": "food-016",
     "name": "锅包肉",
     "dynasty": "明清",
     "origin": {
@@ -260,25 +279,13 @@
       "辽宁"
     ],
     "desc": "清光绪年间郑兴文创制，外酥里嫩酸甜口，哈尔滨名菜",
-    "source": "https://en.wikipedia.org/wiki/Suifenhe-Grodekovo_shuttle_train"
+    "source": "https://baike.sogou.com/m/v183724.htm",
+    "year": 1907
   },
   {
+    "id": "food-017",
+    "slug": "food-017",
     "name": "小笼包",
-    "dynasty": "宋元",
-    "origin": {
-      "province": "上海",
-      "lng": 121.5,
-      "lat": 31.2
-    },
-    "spread": [
-      "上海",
-      "江苏"
-    ],
-    "desc": "南宋汴梁灌汤包演变，清代上海南翔小笼闻名，皮薄汤浓",
-    "source": "https://en.wikipedia.org/wiki/Xiaolongbao"
-  },
-  {
-    "name": "生煎包",
     "dynasty": "明清",
     "origin": {
       "province": "上海",
@@ -289,12 +296,15 @@
       "上海",
       "江苏"
     ],
-    "desc": "清代上海点心，底部煎至金黄，皮薄馅大汤汁鲜",
-    "source": "https://en.wikipedia.org/wiki/Shengjian_mantou"
+    "desc": "清同治年间上海南翔创制，皮薄汤浓",
+    "source": "https://baike.so.com/doc/30514674-32314552.html",
+    "year": 1871
   },
   {
+    "id": "food-018",
+    "slug": "food-018",
     "name": "盐水鸭",
-    "dynasty": "魏晋南北朝",
+    "dynasty": "明清",
     "origin": {
       "province": "江苏",
       "lng": 118.8,
@@ -303,10 +313,13 @@
     "spread": [
       "江苏"
     ],
-    "desc": "六朝金陵名菜，桂花飘香时节最佳，皮白肉嫩骨香",
-    "source": "https://en.wikipedia.org/wiki/Salted_duck"
+    "desc": "明清时期南京盛行，桂花鸭时节最佳，皮白肉嫩",
+    "source": "https://baike.sogou.com/m/v163044.htm",
+    "year": 1500
   },
   {
+    "id": "food-019",
+    "slug": "food-019",
     "name": "扬州炒饭",
     "dynasty": "隋唐",
     "origin": {
@@ -318,10 +331,13 @@
       "江苏",
       "全国"
     ],
-    "desc": "隋代扬州蛋炒饭演变，配料讲究，粒粒分明",
-    "source": "https://en.wikipedia.org/wiki/Yangzhou_fried_rice"
+    "desc": "相传隋代越国公碎金饭演变，粒粒分明配料讲究",
+    "source": "https://baike.sogou.com/m/v87311.htm",
+    "year": 600
   },
   {
+    "id": "food-020",
+    "slug": "food-020",
     "name": "松鼠鳜鱼",
     "dynasty": "明清",
     "origin": {
@@ -332,10 +348,13 @@
     "spread": [
       "江苏"
     ],
-    "desc": "南朝苏州名菜，鱼肉改刀炸成松鼠形，浇糖醋汁",
-    "source": "https://en.wikipedia.org/wiki/Shanghai_cuisine"
+    "desc": "相传清乾隆年间松鹤楼成名，鱼身改刀炸如松鼠，浇糖醋汁",
+    "source": "https://baike.sogou.com/m/v162406.htm",
+    "year": 1750
   },
   {
+    "id": "food-021",
+    "slug": "food-021",
     "name": "西湖醋鱼",
     "dynasty": "宋元",
     "origin": {
@@ -347,9 +366,12 @@
       "浙江"
     ],
     "desc": "南宋杭州名菜，草鱼饿养去腥，浇糖醋芡汁",
-    "source": "https://en.wikipedia.org/wiki/Zhejiang_cuisine"
+    "source": "https://baike.sogou.com/m/v163126.htm",
+    "year": 1180
   },
   {
+    "id": "food-022",
+    "slug": "food-022",
     "name": "东坡肉",
     "dynasty": "宋元",
     "origin": {
@@ -361,9 +383,12 @@
       "浙江"
     ],
     "desc": "苏东坡任杭州时创制，五花肉慢炖，酥烂香醇",
-    "source": "https://en.wikipedia.org/wiki/Dongpo_pork"
+    "source": "https://baike.sogou.com/m/v165998.htm",
+    "year": 1080
   },
   {
+    "id": "food-023",
+    "slug": "food-023",
     "name": "宁波汤圆",
     "dynasty": "宋元",
     "origin": {
@@ -375,9 +400,12 @@
       "浙江"
     ],
     "desc": "宋代宁波点心，猪油芝麻馅，皮滑馅甜",
-    "source": "https://en.wikipedia.org/wiki/Beilun%2C_Ningbo"
+    "source": "https://m.baike.so.com/doc/24997505-25959076.html",
+    "year": 1100
   },
   {
+    "id": "food-024",
+    "slug": "food-024",
     "name": "臭鳜鱼",
     "dynasty": "明清",
     "origin": {
@@ -389,9 +417,12 @@
       "安徽"
     ],
     "desc": "清代徽州名菜，鳜鱼腌制发酵，闻臭吃香",
-    "source": "https://en.wikipedia.org/wiki/Anhui_cuisine"
+    "source": "https://baike.sogou.com/m/v4604225.htm",
+    "year": 1800
   },
   {
+    "id": "food-025",
+    "slug": "food-025",
     "name": "毛豆腐",
     "dynasty": "明清",
     "origin": {
@@ -402,10 +433,13 @@
     "spread": [
       "安徽"
     ],
-    "desc": "明代徽州特产，豆腐发酵长毛后煎食，朱元璋喜食",
-    "source": "https://en.wikipedia.org/wiki/Mao_tofu"
+    "desc": "相传元末明初朱元璋军中所食，豆腐发酵长毛后煎食",
+    "source": "https://baike.sogou.com/m/v435984.htm",
+    "year": 1368
   },
   {
+    "id": "food-026",
+    "slug": "food-026",
     "name": "佛跳墙",
     "dynasty": "明清",
     "origin": {
@@ -416,10 +450,13 @@
     "spread": [
       "福建"
     ],
-    "desc": "清光绪年间聚春园创制，数十种食材同坛煨炖",
-    "source": "https://en.wikipedia.org/wiki/Buddha_jumps_over_the_wall"
+    "desc": "清光绪年间聚春园郑春发创制，数十种食材同坛煨炖",
+    "source": "https://baike.sogou.com/m/v64517728.htm",
+    "year": 1876
   },
   {
+    "id": "food-027",
+    "slug": "food-027",
     "name": "沙县扁肉",
     "dynasty": "宋元",
     "origin": {
@@ -432,9 +469,12 @@
       "全国"
     ],
     "desc": "宋代沙县小吃，薄皮包肉馅，配高汤食用",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B2%99%E5%8E%BF%E6%89%81%E8%82%89"
+    "source": "https://baike.so.com/doc/1741740-1841376.html",
+    "year": 1100
   },
   {
+    "id": "food-028",
+    "slug": "food-028",
     "name": "瓦罐汤",
     "dynasty": "宋元",
     "origin": {
@@ -446,9 +486,12 @@
       "江西"
     ],
     "desc": "宋代南昌煨汤，瓦罐密封文火慢炖，原汁原味",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%93%A6%E7%BD%90%E6%B1%A4"
+    "source": "https://baike.sogou.com/m/v8198901.htm",
+    "year": 1050
   },
   {
+    "id": "food-029",
+    "slug": "food-029",
     "name": "南昌拌粉",
     "dynasty": "明清",
     "origin": {
@@ -460,37 +503,46 @@
       "江西"
     ],
     "desc": "明清南昌早点，米粉拌酱料萝卜干，香辣爽滑",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8D%97%E6%98%8C%E6%8B%8C%E7%B2%89"
+    "source": "https://m.baike.so.com/doc/6747896-32364734.html",
+    "year": 1750
   },
   {
+    "id": "food-030",
+    "slug": "food-030",
     "name": "把子肉",
     "dynasty": "魏晋南北朝",
     "origin": {
       "province": "山东",
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.7
     },
     "spread": [
       "山东"
     ],
-    "desc": "魏晋时期济南名菜，五花肉捆扎卤制，肥而不腻",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%8A%8A%E5%AD%90%E8%82%89"
+    "desc": "相传与三国结拜旧俗相关，五花肉捆扎卤制，肥而不腻",
+    "source": "https://baike.sogou.com/m/v192840.htm",
+    "year": 250
   },
   {
+    "id": "food-031",
+    "slug": "food-031",
     "name": "煎饼卷大葱",
-    "dynasty": "先秦",
+    "dynasty": "魏晋南北朝",
     "origin": {
       "province": "山东",
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.7
     },
     "spread": [
       "山东"
     ],
-    "desc": "齐鲁传统主食，杂粮煎饼卷葱酱，先秦已有面食记载",
-    "source": "https://en.wikipedia.org/wiki/A_Bite_of_China"
+    "desc": "山东传统主食，北魏《齐民要术》已载煎饼，卷葱酱食用",
+    "source": "https://wapbaike.baidu.com/item/%E7%85%8E%E9%A5%BC%E5%8D%B7%E5%A4%A7%E8%91%B1",
+    "year": 500
   },
   {
+    "id": "food-032",
+    "slug": "food-032",
     "name": "德州扒鸡",
     "dynasty": "明清",
     "origin": {
@@ -501,10 +553,13 @@
     "spread": [
       "山东"
     ],
-    "desc": "明代德州名产，五香脱骨扒鸡，色泽金黄肉烂脱骨",
-    "source": "https://en.wikipedia.org/wiki/Dezhou_braised_chicken"
+    "desc": "清代康熙年间成名，五香脱骨，色泽金黄肉烂脱骨",
+    "source": "https://wapbaike.baidu.com/item/%E5%BE%B7%E5%B7%9E%E6%89%92%E9%B8%A1",
+    "year": 1690
   },
   {
+    "id": "food-033",
+    "slug": "food-033",
     "name": "烩面",
     "dynasty": "明清",
     "origin": {
@@ -516,11 +571,14 @@
       "河南"
     ],
     "desc": "明清郑州面食，宽面配羊肉高汤，海带丝豆腐丝",
-    "source": "https://en.wikipedia.org/wiki/Hui_mian"
+    "source": "https://wapbaike.baidu.com/item/%E7%83%A9%E9%9D%A2",
+    "year": 1850
   },
   {
+    "id": "food-034",
+    "slug": "food-034",
     "name": "胡辣汤",
-    "dynasty": "明清",
+    "dynasty": "宋元",
     "origin": {
       "province": "河南",
       "lng": 113.7,
@@ -529,10 +587,13 @@
     "spread": [
       "河南"
     ],
-    "desc": "明代逍遥镇名汤，胡椒牛肉汤底，配面筋木耳",
-    "source": "https://en.wikipedia.org/wiki/Hulatang"
+    "desc": "相传源于北宋御膳，逍遥镇名汤，胡椒牛肉汤底",
+    "source": "https://wapbaike.baidu.com/item/%E8%83%A1%E8%BE%A3%E6%B1%A4",
+    "year": 1050
   },
   {
+    "id": "food-035",
+    "slug": "food-035",
     "name": "洛阳水席",
     "dynasty": "隋唐",
     "origin": {
@@ -543,10 +604,13 @@
     "spread": [
       "河南"
     ],
-    "desc": "唐代洛阳宫廷宴席，二十四道热菜汤汤水水",
-    "source": "https://en.wikipedia.org/wiki/Luoyang"
+    "desc": "相传始于唐代武则天时期，二十四道菜汤汤水水",
+    "source": "https://wapbaike.baidu.com/item/%E6%B4%9B%E9%98%B3%E6%B0%B4%E5%B8%AD",
+    "year": 700
   },
   {
+    "id": "food-036",
+    "slug": "food-036",
     "name": "武昌鱼",
     "dynasty": "魏晋南北朝",
     "origin": {
@@ -558,9 +622,12 @@
       "湖北"
     ],
     "desc": "三国时期武昌名鱼，清蒸最佳，毛泽东诗赞",
-    "source": "https://en.wikipedia.org/wiki/Wuchang%2C_Wuhan"
+    "source": "https://wapbaike.baidu.com/item/%E6%AD%A6%E6%98%8C%E9%B1%BC",
+    "year": 265
   },
   {
+    "id": "food-037",
+    "slug": "food-037",
     "name": "排骨藕汤",
     "dynasty": "明清",
     "origin": {
@@ -571,10 +638,13 @@
     "spread": [
       "湖北"
     ],
-    "desc": "湖北家常汤品，排骨与莲藕慢炖，粉糯鲜美",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%8E%92%E9%AA%A8%E8%97%95%E6%B1%A4"
+    "desc": "湖北家常汤品，清代已盛行，排骨莲藕慢炖粉糯",
+    "source": "https://wapbaike.baidu.com/item/%E6%8E%92%E9%AA%A8%E8%97%95%E6%B1%A4",
+    "year": 1800
   },
   {
+    "id": "food-038",
+    "slug": "food-038",
     "name": "臭豆腐",
     "dynasty": "明清",
     "origin": {
@@ -586,10 +656,13 @@
       "湖南",
       "北京"
     ],
-    "desc": "清康熙年间长沙火宫殿创制，豆腐发酵油炸，外焦里嫩",
-    "source": "https://en.wikipedia.org/wiki/Stinky_tofu"
+    "desc": "相传清康熙年间王致和偶得，长沙火宫殿扬名，外焦里嫩",
+    "source": "https://wapbaike.baidu.com/item/%E8%87%AD%E8%B1%86%E8%85%90",
+    "year": 1669
   },
   {
+    "id": "food-039",
+    "slug": "food-039",
     "name": "剁椒鱼头",
     "dynasty": "明清",
     "origin": {
@@ -600,26 +673,15 @@
     "spread": [
       "湖南"
     ],
-    "desc": "清代湘菜名肴，鱼头铺剁椒蒸制，鲜辣交融",
-    "source": "https://en.wikipedia.org/wiki/Asian_carp"
+    "desc": "相传清代文人黄宗宪避难时所创，鱼头铺剁椒蒸制",
+    "source": "https://wapbaike.baidu.com/item/%E5%89%81%E6%A4%92%E9%B1%BC%E5%A4%B4",
+    "year": 1750
   },
   {
-    "name": "湖南米粉",
-    "dynasty": "明清",
-    "origin": {
-      "province": "湖南",
-      "lng": 112.9,
-      "lat": 28.2
-    },
-    "spread": [
-      "湖南"
-    ],
-    "desc": "明清湖南早点，米粉配牛肉码子，汤鲜粉滑",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B9%96%E5%8D%97%E7%B1%B3%E7%B2%89"
-  },
-  {
+    "id": "food-040",
+    "slug": "food-040",
     "name": "白切鸡",
-    "dynasty": "魏晋南北朝",
+    "dynasty": "明清",
     "origin": {
       "province": "广东",
       "lng": 113.3,
@@ -629,12 +691,15 @@
       "广东",
       "广西"
     ],
-    "desc": "南朝岭南名菜，浸鸡斩件，蘸姜葱酱，皮爽肉滑",
-    "source": "https://en.wikipedia.org/wiki/White_cut_chicken"
+    "desc": "清代广东名菜，浸鸡斩件蘸姜葱酱，皮爽肉滑",
+    "source": "https://wapbaike.baidu.com/item/%E7%99%BD%E5%88%87%E9%B8%A1",
+    "year": 1750
   },
   {
+    "id": "food-041",
+    "slug": "food-041",
     "name": "肠粉",
-    "dynasty": "明清",
+    "dynasty": "隋唐",
     "origin": {
       "province": "广东",
       "lng": 113.3,
@@ -643,10 +708,13 @@
     "spread": [
       "广东"
     ],
-    "desc": "清代广州早点，米浆蒸制薄皮卷馅料，配酱油",
-    "source": "https://en.wikipedia.org/wiki/Rice_noodle_roll"
+    "desc": "相传源于唐代泷州，米浆蒸制薄皮卷馅，清代广州盛行",
+    "source": "https://wapbaike.baidu.com/item/%E8%82%A0%E7%B2%89",
+    "year": 700
   },
   {
+    "id": "food-042",
+    "slug": "food-042",
     "name": "煲仔饭",
     "dynasty": "明清",
     "origin": {
@@ -658,23 +726,12 @@
       "广东"
     ],
     "desc": "清代广东砂锅饭，腊味铺饭上焖煮，锅巴香脆",
-    "source": "https://en.wikipedia.org/wiki/Cantonese_cuisine"
+    "source": "https://wapbaike.baidu.com/item/%E7%85%B2%E4%BB%94%E9%A5%AD",
+    "year": 1800
   },
   {
-    "name": "老友粉",
-    "dynasty": "明清",
-    "origin": {
-      "province": "广西",
-      "lng": 108.3,
-      "lat": 22.8
-    },
-    "spread": [
-      "广西"
-    ],
-    "desc": "清末南宁名粉，酸笋豆豉炒制，酸辣鲜香",
-    "source": "https://en.wikipedia.org/wiki/Laoyou_rice_noodles"
-  },
-  {
+    "id": "food-043",
+    "slug": "food-043",
     "name": "桂林米粉",
     "dynasty": "秦汉",
     "origin": {
@@ -685,39 +742,48 @@
     "spread": [
       "广西"
     ],
-    "desc": "秦代桂林戍卒发明，米粉配卤水，干捞或汤食",
-    "source": "https://en.wikipedia.org/wiki/List_of_Chinese_dishes"
+    "desc": "相传秦代戍卒南征时创制，米粉配卤水，干捞或汤食",
+    "source": "https://wapbaike.baidu.com/item/%E6%A1%82%E6%9E%97%E7%B1%B3%E7%B2%89",
+    "year": -214
   },
   {
+    "id": "food-044",
+    "slug": "food-044",
     "name": "文昌鸡",
     "dynasty": "明清",
     "origin": {
       "province": "海南",
       "lng": 110.3,
-      "lat": 20.0
+      "lat": 20
     },
     "spread": [
       "海南"
     ],
-    "desc": "海南四大名菜之首，白切蘸酱，皮薄骨软",
-    "source": "https://en.wikipedia.org/wiki/Wenchang_chicken"
+    "desc": "明代已负盛名，海南四大名菜之首，白切蘸酱皮薄骨软",
+    "source": "https://wapbaike.baidu.com/item/%E6%96%87%E6%98%8C%E9%B8%A1",
+    "year": 1500
   },
   {
+    "id": "food-045",
+    "slug": "food-045",
     "name": "海南鸡饭",
     "dynasty": "明清",
     "origin": {
       "province": "海南",
       "lng": 110.3,
-      "lat": 20.0
+      "lat": 20
     },
     "spread": [
       "海南",
       "东南亚"
     ],
-    "desc": "海南移民传播东南亚，鸡油饭配白切鸡",
-    "source": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice"
+    "desc": "清末文昌鸡饭定型，后由海南移民传至东南亚",
+    "source": "https://wapbaike.baidu.com/item/%E6%B5%B7%E5%8D%97%E9%B8%A1%E9%A5%AD",
+    "year": 1880
   },
   {
+    "id": "food-046",
+    "slug": "food-046",
     "name": "麻婆豆腐",
     "dynasty": "明清",
     "origin": {
@@ -730,9 +796,12 @@
       "全国"
     ],
     "desc": "清同治年间陈麻婆创制，麻辣鲜烫，川菜经典",
-    "source": "https://en.wikipedia.org/wiki/Mapo_tofu"
+    "source": "https://wapbaike.baidu.com/item/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90",
+    "year": 1862
   },
   {
+    "id": "food-047",
+    "slug": "food-047",
     "name": "回锅肉",
     "dynasty": "明清",
     "origin": {
@@ -743,10 +812,13 @@
     "spread": [
       "四川"
     ],
-    "desc": "川菜之首，猪肉煮后切片回锅炒，蒜苗豆豉提香",
-    "source": "https://en.wikipedia.org/wiki/Twice-cooked_pork"
+    "desc": "清末四川民间定型，猪肉煮后回锅炒，蒜苗豆豉提香",
+    "source": "https://wapbaike.baidu.com/item/%E5%9B%9E%E9%94%85%E8%82%89",
+    "year": 1850
   },
   {
+    "id": "food-048",
+    "slug": "food-048",
     "name": "担担面",
     "dynasty": "明清",
     "origin": {
@@ -757,10 +829,13 @@
     "spread": [
       "四川"
     ],
-    "desc": "清末成都街头挑担叫卖，芝麻酱花椒面拌面",
-    "source": "https://en.wikipedia.org/wiki/Dandan_noodles"
+    "desc": "清道光年间自贡挑担叫卖起家，芝麻酱花椒拌面",
+    "source": "https://wapbaike.baidu.com/item/%E6%8B%85%E6%8B%85%E9%9D%A2",
+    "year": 1841
   },
   {
+    "id": "food-049",
+    "slug": "food-049",
     "name": "重庆火锅",
     "dynasty": "明清",
     "origin": {
@@ -773,9 +848,12 @@
       "四川"
     ],
     "desc": "清末重庆码头船工饮食，牛油锅底涮毛肚鸭肠",
-    "source": "https://en.wikipedia.org/wiki/Chongqing_hot_pot"
+    "source": "https://wapbaike.baidu.com/item/%E9%87%8D%E5%BA%86%E7%81%AB%E9%94%85",
+    "year": 1900
   },
   {
+    "id": "food-050",
+    "slug": "food-050",
     "name": "酸辣粉",
     "dynasty": "明清",
     "origin": {
@@ -788,9 +866,12 @@
       "四川"
     ],
     "desc": "明清重庆小吃，红薯粉配酸辣汤，花生碎香菜",
-    "source": "https://en.wikipedia.org/wiki/Hot_and_sour_noodles"
+    "source": "https://wapbaike.baidu.com/item/%E9%85%B8%E8%BE%A3%E7%B2%89",
+    "year": 1750
   },
   {
+    "id": "food-051",
+    "slug": "food-051",
     "name": "宫保鸡丁",
     "dynasty": "明清",
     "origin": {
@@ -803,53 +884,48 @@
       "四川"
     ],
     "desc": "清末丁宝桢创制，鸡丁花生干辣椒爆炒，荔枝味型",
-    "source": "https://en.wikipedia.org/wiki/Kung_Pao_chicken"
+    "source": "https://wapbaike.baidu.com/item/%E5%AE%AB%E4%BF%9D%E9%B8%A1%E4%B8%81",
+    "year": 1876
   },
   {
-    "name": "丝娃娃",
-    "dynasty": "明清",
-    "origin": {
-      "province": "贵州",
-      "lng": 106.7,
-      "lat": 26.6
-    },
-    "spread": [
-      "贵州"
-    ],
-    "desc": "贵阳名小吃，薄面皮裹蔬菜丝，浇酸辣汁",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E4%B8%9D%E5%A8%83%E5%A8%83"
-  },
-  {
+    "id": "food-052",
+    "slug": "food-052",
     "name": "过桥米线",
     "dynasty": "明清",
     "origin": {
       "province": "云南",
       "lng": 102.7,
-      "lat": 25.0
+      "lat": 25
     },
     "spread": [
       "云南"
     ],
     "desc": "清末蒙自秀才妻送饭相传，热汤烫米线肉片",
-    "source": "https://en.wikipedia.org/wiki/Crossing_the_bridge_noodles"
+    "source": "https://wapbaike.baidu.com/item/%E8%BF%87%E6%A1%A5%E7%B1%B3%E7%BA%BF",
+    "year": 1800
   },
   {
+    "id": "food-053",
+    "slug": "food-053",
     "name": "汽锅鸡",
     "dynasty": "明清",
     "origin": {
       "province": "云南",
       "lng": 102.7,
-      "lat": 25.0
+      "lat": 25
     },
     "spread": [
       "云南"
     ],
     "desc": "清代建水特产，汽锅蒸制鸡汤，原汁原味鲜美",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B1%BD%E9%94%85%E9%B8%A1"
+    "source": "https://wapbaike.baidu.com/item/%E6%B1%BD%E9%94%85%E9%B8%A1",
+    "year": 1760
   },
   {
+    "id": "food-054",
+    "slug": "food-054",
     "name": "酥油茶",
-    "dynasty": "先秦",
+    "dynasty": "隋唐",
     "origin": {
       "province": "西藏",
       "lng": 91.1,
@@ -859,10 +935,13 @@
       "西藏",
       "青海"
     ],
-    "desc": "藏族传统饮品，砖茶酥油盐巴搅打，高寒御寒",
-    "source": "https://en.wikipedia.org/wiki/Butter_tea"
+    "desc": "相传随唐代文成公主入藏而兴，砖茶酥油搅打，高寒御寒",
+    "source": "https://wapbaike.baidu.com/item/%E9%85%A5%E6%B2%B9%E8%8C%B6",
+    "year": 641
   },
   {
+    "id": "food-055",
+    "slug": "food-055",
     "name": "糌粑",
     "dynasty": "先秦",
     "origin": {
@@ -874,12 +953,15 @@
       "西藏",
       "青海"
     ],
-    "desc": "藏族主食，青稞炒面捏团，配酥油茶食用",
-    "source": "https://en.wikipedia.org/wiki/Tsampa"
+    "desc": "藏族主食，青藏高原先民青稞炒面捏团，配酥油茶",
+    "source": "https://wapbaike.baidu.com/item/%E7%B3%8C%E7%B2%91",
+    "year": -1000
   },
   {
+    "id": "food-056",
+    "slug": "food-056",
     "name": "羊肉泡馍",
-    "dynasty": "秦汉",
+    "dynasty": "宋元",
     "origin": {
       "province": "陕西",
       "lng": 108.9,
@@ -888,10 +970,13 @@
     "spread": [
       "陕西"
     ],
-    "desc": "秦汉羊羹演变，馍掰碎泡羊肉汤，西安名吃",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BE%8A%E8%82%89%E6%B3%A1%E9%A6%8D"
+    "desc": "相传北宋赵匡胤时羊肉汤泡馍演变，馍掰碎泡汤，西安名吃",
+    "source": "https://wapbaike.baidu.com/item/%E7%BE%8A%E8%82%89%E6%B3%A1%E9%A6%8D",
+    "year": 960
   },
   {
+    "id": "food-057",
+    "slug": "food-057",
     "name": "肉夹馍",
     "dynasty": "秦汉",
     "origin": {
@@ -902,10 +987,13 @@
     "spread": [
       "陕西"
     ],
-    "desc": "秦汉腊汁肉夹于白吉馍，酥脆多汁",
-    "source": "https://en.wikipedia.org/wiki/Roujiamo"
+    "desc": "相传战国腊汁肉夹于白吉馍，酥脆多汁",
+    "source": "https://wapbaike.baidu.com/item/%E8%82%89%E5%A4%B9%E9%A6%8D",
+    "year": -210
   },
   {
+    "id": "food-058",
+    "slug": "food-058",
     "name": "biangbiang面",
     "dynasty": "明清",
     "origin": {
@@ -916,10 +1004,13 @@
     "spread": [
       "陕西"
     ],
-    "desc": "关中裤带面，宽厚筋道泼油辣子，字最复杂",
-    "source": "https://zh.wikipedia.org/w/index.php?search=biangbiang%E9%9D%A2"
+    "desc": "相传清代关中民间面食，宽厚筋道泼油辣子",
+    "source": "https://wapbaike.baidu.com/item/biangbiang%E9%9D%A2",
+    "year": 1700
   },
   {
+    "id": "food-059",
+    "slug": "food-059",
     "name": "兰州牛肉面",
     "dynasty": "明清",
     "origin": {
@@ -932,9 +1023,12 @@
       "全国"
     ],
     "desc": "清嘉庆年间陈维精创制，一清二白三红四绿五黄",
-    "source": "https://en.wikipedia.org/wiki/Lanzhou_beef_noodles"
+    "source": "https://wapbaike.baidu.com/item/%E5%85%B0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2",
+    "year": 1799
   },
   {
+    "id": "food-060",
+    "slug": "food-060",
     "name": "酿皮子",
     "dynasty": "明清",
     "origin": {
@@ -945,10 +1039,13 @@
     "spread": [
       "甘肃"
     ],
-    "desc": "甘肃凉皮，面浆蒸制切条，配辣椒油芝麻酱",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%85%BF%E7%9A%AE%E5%AD%90"
+    "desc": "清代甘肃流行，面浆蒸制切条，配辣椒油芝麻酱",
+    "source": "https://wapbaike.baidu.com/item/%E9%85%BF%E7%9A%AE%E5%AD%90",
+    "year": 1800
   },
   {
+    "id": "food-061",
+    "slug": "food-061",
     "name": "青海酿皮",
     "dynasty": "明清",
     "origin": {
@@ -959,10 +1056,13 @@
     "spread": [
       "青海"
     ],
-    "desc": "青海特色凉皮，配辣椒油芥末，爽滑开胃",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%9D%92%E6%B5%B7%E9%85%BF%E7%9A%AE"
+    "desc": "清代青海民间酿皮，配辣椒油芥末，爽滑开胃",
+    "source": "https://wapbaike.baidu.com/item/%E9%9D%92%E6%B5%B7%E9%85%BF%E7%9A%AE",
+    "year": 1800
   },
   {
+    "id": "food-062",
+    "slug": "food-062",
     "name": "手抓羊肉",
     "dynasty": "先秦",
     "origin": {
@@ -975,10 +1075,13 @@
       "宁夏",
       "甘肃"
     ],
-    "desc": "西北游牧民族传统肉食，白煮羊肉手撕蘸椒盐",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%89%8B%E6%8A%93%E7%BE%8A%E8%82%89"
+    "desc": "西北游牧民族传统肉食，先秦已有，白煮手撕蘸椒盐",
+    "source": "https://wapbaike.baidu.com/item/%E6%89%8B%E6%8A%93%E7%BE%8A%E8%82%89",
+    "year": -800
   },
   {
+    "id": "food-063",
+    "slug": "food-063",
     "name": "烩羊杂碎",
     "dynasty": "明清",
     "origin": {
@@ -989,24 +1092,13 @@
     "spread": [
       "宁夏"
     ],
-    "desc": "银川早餐，羊头蹄内脏烩制，配烧饼食用",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%83%A9%E7%BE%8A%E6%9D%82%E7%A2%8E"
+    "desc": "清代银川传统早餐，羊杂烩制配烧饼食用",
+    "source": "https://wapbaike.baidu.com/item/%E7%83%A9%E7%BE%8A%E6%9D%82%E7%A2%8E",
+    "year": 1750
   },
   {
-    "name": "大盘鸡",
-    "dynasty": "明清",
-    "origin": {
-      "province": "新疆",
-      "lng": 87.6,
-      "lat": 43.8
-    },
-    "spread": [
-      "新疆"
-    ],
-    "desc": "清末新疆沙湾创制，鸡块土豆辣椒大盘盛装",
-    "source": "https://en.wikipedia.org/wiki/Big_plate_chicken"
-  },
-  {
+    "id": "food-064",
+    "slug": "food-064",
     "name": "馕",
     "dynasty": "先秦",
     "origin": {
@@ -1017,82 +1109,49 @@
     "spread": [
       "新疆"
     ],
-    "desc": "维吾尔族传统面食，馕坑烤制，品种多样保存久",
-    "source": "https://en.wikipedia.org/wiki/Naan"
+    "desc": "维吾尔族传统面食，考古见两千余年前遗存，馕坑烤制",
+    "source": "https://wapbaike.baidu.com/item/%E9%A6%95",
+    "year": -800
   },
   {
+    "id": "food-065",
+    "slug": "food-065",
     "name": "蚵仔煎",
     "dynasty": "明清",
     "origin": {
       "province": "台湾",
       "lng": 121.5,
-      "lat": 25.0
+      "lat": 25
     },
     "spread": [
       "台湾",
       "福建"
     ],
-    "desc": "明清闽南移民传入，牡蛎薯粉煎饼，甜辣酱调味",
-    "source": "https://en.wikipedia.org/wiki/Oyster_omelette"
+    "desc": "相传郑成功时期创于闽南沿海，牡蛎薯粉煎制",
+    "source": "https://wapbaike.baidu.com/item/%E8%9A%B5%E4%BB%94%E7%85%8E",
+    "year": 1661
   },
   {
-    "name": "卤肉饭",
-    "dynasty": "明清",
-    "origin": {
-      "province": "台湾",
-      "lng": 121.5,
-      "lat": 25.0
-    },
-    "spread": [
-      "台湾"
-    ],
-    "desc": "清代台湾家常饭，五花肉卤汁浇饭，酱香浓郁",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8D%A4%E8%82%89%E9%A5%AD"
-  },
-  {
-    "name": "猪扒包",
-    "dynasty": "明清",
-    "origin": {
-      "province": "澳门",
-      "lng": 113.5,
-      "lat": 22.2
-    },
-    "spread": [
-      "澳门"
-    ],
-    "desc": "澳门特色小吃，猪排夹面包，大利来记闻名",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%8C%AA%E6%89%92%E5%8C%85"
-  },
-  {
+    "id": "food-066",
+    "slug": "food-066",
     "name": "云吞面",
     "dynasty": "明清",
     "origin": {
-      "province": "香港",
-      "lng": 114.2,
-      "lat": 22.3
+      "province": "广东",
+      "lng": 113.3,
+      "lat": 23.1
     },
     "spread": [
-      "香港",
-      "广东"
-    ],
-    "desc": "清代广府面食，鲜虾云吞配竹升面，大地鱼汤底",
-    "source": "https://en.wikipedia.org/wiki/Wonton_noodles"
-  },
-  {
-    "name": "菠萝油",
-    "dynasty": "明清",
-    "origin": {
-      "province": "香港",
-      "lng": 114.2,
-      "lat": 22.3
-    },
-    "spread": [
+      "广东",
       "香港"
     ],
-    "desc": "港式茶餐厅经典，菠萝包夹黄油，冰火两重天",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%8F%A0%E8%90%9D%E6%B2%B9"
+    "desc": "清同治年间广州西关兴起，鲜虾云吞配竹升面",
+    "source": "https://baike.so.com/doc/58980-32335774.html",
+    "year": 1870
   },
   {
+    "id": "food-067",
+    "slug": "food-067",
     "name": "粽子",
     "dynasty": "先秦",
     "origin": {
@@ -1103,10 +1162,13 @@
     "spread": [
       "全国"
     ],
-    "desc": "春秋战国纪念屈原，糯米竹叶包裹，甜咸两派",
-    "source": "https://en.wikipedia.org/wiki/Zongzi"
+    "desc": "相传为纪念战国屈原而兴，糯米竹叶包裹，甜咸两派",
+    "source": "https://wapbaike.baidu.com/item/%E7%B2%BD%E5%AD%90",
+    "year": -278
   },
   {
+    "id": "food-068",
+    "slug": "food-068",
     "name": "饺子",
     "dynasty": "秦汉",
     "origin": {
@@ -1117,10 +1179,13 @@
     "spread": [
       "全国"
     ],
-    "desc": "东汉张仲景发明，面皮包馅煮食，春节必备",
-    "source": "https://en.wikipedia.org/wiki/Jiaozi"
+    "desc": "相传东汉张仲景制祛寒娇耳汤，面皮包馅，春节必备",
+    "source": "https://wapbaike.baidu.com/item/%E9%A5%BA%E5%AD%90",
+    "year": 200
   },
   {
+    "id": "food-069",
+    "slug": "food-069",
     "name": "豆腐",
     "dynasty": "秦汉",
     "origin": {
@@ -1131,10 +1196,13 @@
     "spread": [
       "全国"
     ],
-    "desc": "西汉淮南王刘安发明，豆浆凝固，素食之本",
-    "source": "https://en.wikipedia.org/wiki/Tofu"
+    "desc": "相传西汉淮南王刘安所创，豆浆凝固，素食之本",
+    "source": "https://m.baike.so.com/doc/5355294-5590760.html",
+    "year": -164
   },
   {
+    "id": "food-070",
+    "slug": "food-070",
     "name": "月饼",
     "dynasty": "隋唐",
     "origin": {
@@ -1145,24 +1213,30 @@
     "spread": [
       "全国"
     ],
-    "desc": "唐代中秋祭月糕点，宋代成为节日食品",
-    "source": "https://en.wikipedia.org/wiki/Mooncake"
+    "desc": "相传唐代已有祭月饼食，宋代成为中秋节日食品",
+    "source": "https://baike.so.com/doc/5568698-32333667.html",
+    "year": 700
   },
   {
+    "id": "food-071",
+    "slug": "food-071",
     "name": "烧饼",
     "dynasty": "秦汉",
     "origin": {
       "province": "山东",
-      "lng": 117.0,
+      "lng": 117,
       "lat": 36.7
     },
     "spread": [
       "全国"
     ],
-    "desc": "汉代胡饼演变，芝麻贴炉烤制，酥脆咸香",
-    "source": "https://en.wikipedia.org/wiki/Shaobing"
+    "desc": "相传汉代张骞通西域后胡饼传入演变，芝麻贴炉烤制",
+    "source": "https://wapbaike.baidu.com/item/%E7%83%A7%E9%A5%BC",
+    "year": -100
   },
   {
+    "id": "food-072",
+    "slug": "food-072",
     "name": "年糕",
     "dynasty": "先秦",
     "origin": {
@@ -1173,10 +1247,13 @@
     "spread": [
       "全国"
     ],
-    "desc": "春秋时期吴国纪念伍子胥，糯米蒸制，年年高升",
-    "source": "https://en.wikipedia.org/wiki/Nian_gao"
+    "desc": "相传春秋吴国伍子胥遗制，糯米蒸制，年年高升",
+    "source": "https://m.baike.so.com/doc/5699044-5911754.html",
+    "year": -484
   },
   {
+    "id": "food-073",
+    "slug": "food-073",
     "name": "腊肉",
     "dynasty": "先秦",
     "origin": {
@@ -1189,10 +1266,13 @@
       "四川",
       "贵州"
     ],
-    "desc": "先秦腌肉保存技法，烟熏风干，年节必备",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%85%8A%E8%82%89"
+    "desc": "先秦《周礼》已有腊人掌干肉，烟熏风干，年节必备",
+    "source": "https://baike.so.com/doc/7029779-7252684.html",
+    "year": -900
   },
   {
+    "id": "food-074",
+    "slug": "food-074",
     "name": "春卷",
     "dynasty": "魏晋南北朝",
     "origin": {
@@ -1204,23 +1284,12 @@
       "全国"
     ],
     "desc": "晋代春盘演变，薄饼卷蔬菜肉馅油炸，立春食俗",
-    "source": "https://en.wikipedia.org/wiki/Spring_roll"
+    "source": "https://m.baike.so.com/doc/5839663-6052494.html",
+    "year": 350
   },
   {
-    "name": "汤圆",
-    "dynasty": "宋元",
-    "origin": {
-      "province": "浙江",
-      "lng": 120.2,
-      "lat": 30.3
-    },
-    "spread": [
-      "全国"
-    ],
-    "desc": "宋代元宵节食品，糯米粉包馅，团圆象征",
-    "source": "https://en.wikipedia.org/wiki/Tangyuan"
-  },
-  {
+    "id": "food-075",
+    "slug": "food-075",
     "name": "油条",
     "dynasty": "宋元",
     "origin": {
@@ -1231,10 +1300,13 @@
     "spread": [
       "全国"
     ],
-    "desc": "南宋纪念岳飞，面团油炸膨胀，配豆浆食用",
-    "source": "https://en.wikipedia.org/wiki/Youtiao"
+    "desc": "相传南宋百姓愤秦桧而作油炸桧，面团油炸配豆浆",
+    "source": "https://baike.so.com/doc/5393744-32378418.html",
+    "year": 1142
   },
   {
+    "id": "food-076",
+    "slug": "food-076",
     "name": "豆浆",
     "dynasty": "秦汉",
     "origin": {
@@ -1245,10 +1317,13 @@
     "spread": [
       "全国"
     ],
-    "desc": "西汉豆腐副产品演变，黄豆磨浆煮沸，早餐必备",
-    "source": "https://en.wikipedia.org/wiki/Soy_milk"
+    "desc": "相传西汉淮南王刘安时期已有，黄豆磨浆煮沸",
+    "source": "https://m.baike.so.com/doc/5696589-5909294.html",
+    "year": -164
   },
   {
+    "id": "food-077",
+    "slug": "food-077",
     "name": "凉皮",
     "dynasty": "秦汉",
     "origin": {
@@ -1261,10 +1336,13 @@
       "甘肃",
       "全国"
     ],
-    "desc": "秦汉面食，面粉洗出淀粉蒸制，配辣椒油醋",
-    "source": "https://en.wikipedia.org/wiki/Liangpi"
+    "desc": "相传秦代关中纳贡面粉所制，蒸制配辣椒油醋",
+    "source": "https://baike.so.com/doc/30509090-32378111.html",
+    "year": -200
   },
   {
+    "id": "food-078",
+    "slug": "food-078",
     "name": "拉面",
     "dynasty": "明清",
     "origin": {
@@ -1276,10 +1354,13 @@
       "甘肃",
       "全国"
     ],
-    "desc": "手工拉伸面条技艺，兰州牛肉面为代表",
-    "source": "https://en.wikipedia.org/wiki/Lamian"
+    "desc": "清代西北手工拉面技艺成熟，兰州牛肉面为代表",
+    "source": "https://m.baike.so.com/doc/6299567-6513090.html",
+    "year": 1700
   },
   {
+    "id": "food-079",
+    "slug": "food-079",
     "name": "烤羊肉串",
     "dynasty": "先秦",
     "origin": {
@@ -1292,9 +1373,12 @@
       "全国"
     ],
     "desc": "游牧民族古老烹饪法，羊肉切块穿串炭烤",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%83%A4%E7%BE%8A%E8%82%89%E4%B8%B2"
+    "source": "https://baike.so.com/doc/54027-56590.html",
+    "year": -800
   },
   {
+    "id": "food-080",
+    "slug": "food-080",
     "name": "炒肝",
     "dynasty": "明清",
     "origin": {
@@ -1306,9 +1390,12 @@
       "北京"
     ],
     "desc": "清同治年间鲜鱼口名小吃，猪肝大肠勾芡",
-    "source": "https://en.wikipedia.org/wiki/Chaogan"
+    "source": "https://m.baike.so.com/doc/5701831-32336827.html",
+    "year": 1862
   },
   {
+    "id": "food-081",
+    "slug": "food-081",
     "name": "爆肚",
     "dynasty": "明清",
     "origin": {
@@ -1319,10 +1406,13 @@
     "spread": [
       "北京"
     ],
-    "desc": "清乾隆年间北京小吃，牛羊肚沸水汆烫蘸麻酱",
-    "source": "https://en.wikipedia.org/wiki/Baodu"
+    "desc": "清光绪年间北京小吃，牛羊肚沸水汆烫蘸麻酱",
+    "source": "https://baike.so.com/doc/5396640-32381687.html",
+    "year": 1880
   },
   {
+    "id": "food-082",
+    "slug": "food-082",
     "name": "煎饼果子",
     "dynasty": "明清",
     "origin": {
@@ -1334,10 +1424,13 @@
       "天津",
       "北京"
     ],
-    "desc": "天津早点，绿豆面摊饼卷果子油条，鸡蛋葱花",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%85%8E%E9%A5%BC%E6%9E%9C%E5%AD%90"
+    "desc": "清末山东煎饼与油条在天津结合而成，绿豆面摊饼",
+    "source": "https://m.baike.so.com/doc/5942361-32341802.html",
+    "year": 1900
   },
   {
+    "id": "food-083",
+    "slug": "food-083",
     "name": "羊蝎子",
     "dynasty": "明清",
     "origin": {
@@ -1349,10 +1442,13 @@
       "北京",
       "河北"
     ],
-    "desc": "清末北京炖菜，羊脊骨慢炖，骨髓鲜美",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BE%8A%E8%9D%8E%E5%AD%90"
+    "desc": "相传清康熙年间得名，羊脊骨慢炖，骨髓鲜美",
+    "source": "https://wapbaike.baidu.com/item/%E7%BE%8A%E8%9D%8E%E5%AD%90",
+    "year": 1700
   },
   {
+    "id": "food-084",
+    "slug": "food-084",
     "name": "糖火烧",
     "dynasty": "明清",
     "origin": {
@@ -1363,10 +1459,13 @@
     "spread": [
       "北京"
     ],
-    "desc": "清代北京小吃，面粉红糖芝麻酱烤制",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%B3%96%E7%81%AB%E7%83%A7"
+    "desc": "相传明末通州大顺斋创制，面粉红糖麻酱烤制",
+    "source": "https://wapbaike.baidu.com/item/%E7%B3%96%E7%81%AB%E7%83%A7",
+    "year": 1640
   },
   {
+    "id": "food-085",
+    "slug": "food-085",
     "name": "贴饽饽熬小鱼",
     "dynasty": "明清",
     "origin": {
@@ -1377,10 +1476,13 @@
     "spread": [
       "天津"
     ],
-    "desc": "天津家常菜，玉米面饽饽配熬制小鲫鱼",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%B4%B4%E9%A5%BD%E9%A5%BD%E7%86%AC%E5%B0%8F%E9%B1%BC"
+    "desc": "清代天津家常，玉米面饽饽配熬小鲫鱼",
+    "source": "https://wapbaike.baidu.com/item/%E8%B4%B4%E9%A5%BD%E9%A5%BD%E7%86%AC%E5%B0%8F%E9%B1%BC",
+    "year": 1800
   },
   {
+    "id": "food-086",
+    "slug": "food-086",
     "name": "正定八大碗",
     "dynasty": "明清",
     "origin": {
@@ -1392,23 +1494,29 @@
       "河北"
     ],
     "desc": "清代正定宴席，八碗蒸菜荤素搭配",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%AD%A3%E5%AE%9A%E5%85%AB%E5%A4%A7%E7%A2%97"
+    "source": "https://baike.sogou.com/m/v209006903.htm",
+    "year": 1700
   },
   {
+    "id": "food-087",
+    "slug": "food-087",
     "name": "金凤扒鸡",
     "dynasty": "明清",
     "origin": {
       "province": "河北",
       "lng": 114.5,
-      "lat": 38.0
+      "lat": 38
     },
     "spread": [
       "河北"
     ],
-    "desc": "清末石家庄名产，先炸后卤，色泽金黄脱骨",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%87%91%E5%87%A4%E6%89%92%E9%B8%A1"
+    "desc": "清末创制，先炸后卤，色泽金黄脱骨",
+    "source": "https://baike.sogou.com/m/v145565.htm",
+    "year": 1908
   },
   {
+    "id": "food-088",
+    "slug": "food-088",
     "name": "浑源凉粉",
     "dynasty": "明清",
     "origin": {
@@ -1419,10 +1527,13 @@
     "spread": [
       "山西"
     ],
-    "desc": "大同浑源名小吃，土豆淀粉制凉粉，配辣椒油",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B5%91%E6%BA%90%E5%87%89%E7%B2%89"
+    "desc": "明清浑源名小吃，土豆淀粉制凉粉，配辣椒油",
+    "source": "https://baike.so.com/doc/26031548-27205081.html",
+    "year": 1600
   },
   {
+    "id": "food-089",
+    "slug": "food-089",
     "name": "太谷饼",
     "dynasty": "明清",
     "origin": {
@@ -1434,9 +1545,12 @@
       "山西"
     ],
     "desc": "清代太谷县糕点，酥皮甜馅，慈禧太后喜食",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%A4%AA%E8%B0%B7%E9%A5%BC"
+    "source": "https://m.baike.so.com/doc/30507233-32302965.html",
+    "year": 1855
   },
   {
+    "id": "food-090",
+    "slug": "food-090",
     "name": "烧麦",
     "dynasty": "宋元",
     "origin": {
@@ -1449,9 +1563,12 @@
       "山西"
     ],
     "desc": "元代呼和浩特点心，羊肉馅薄皮，顶端蓬松如花",
-    "source": "https://en.wikipedia.org/wiki/Shumai"
+    "source": "https://baike.sogou.com/m/v77545.htm",
+    "year": 1300
   },
   {
+    "id": "food-091",
+    "slug": "food-091",
     "name": "铁锅炖",
     "dynasty": "明清",
     "origin": {
@@ -1463,10 +1580,13 @@
       "黑龙江",
       "吉林"
     ],
-    "desc": "东北农家菜，大铁锅炖鱼贴饼子，一锅出",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%93%81%E9%94%85%E7%82%96"
+    "desc": "清末闯关东农家传统，大铁锅炖鱼贴饼子，一锅出",
+    "source": "https://baike.sogou.com/m/v85466185.htm",
+    "year": 1880
   },
   {
+    "id": "food-092",
+    "slug": "food-092",
     "name": "杀猪菜",
     "dynasty": "明清",
     "origin": {
@@ -1478,10 +1598,13 @@
       "吉林",
       "黑龙江"
     ],
-    "desc": "东北年俗菜，新鲜猪血肠酸菜白肉同炖",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%9D%80%E7%8C%AA%E8%8F%9C"
+    "desc": "清代东北满族年俗菜，猪血肠酸菜白肉同炖",
+    "source": "https://baike.sogou.com/m/v181310.htm",
+    "year": 1700
   },
   {
+    "id": "food-093",
+    "slug": "food-093",
     "name": "白肉血肠",
     "dynasty": "明清",
     "origin": {
@@ -1493,9 +1616,12 @@
       "辽宁"
     ],
     "desc": "满族传统菜，白肉血肠酸菜同煮，沈阳名菜",
-    "source": "https://en.wikipedia.org/wiki/Chinese_sausage"
+    "source": "https://baike.so.com/doc/6682360-6896259.html",
+    "year": 1650
   },
   {
+    "id": "food-094",
+    "slug": "food-094",
     "name": "翡翠烧麦",
     "dynasty": "明清",
     "origin": {
@@ -1506,10 +1632,13 @@
     "spread": [
       "江苏"
     ],
-    "desc": "扬州点心，菠菜汁和面皮，翠绿如翡翠",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BF%A1%E7%BF%A0%E7%83%A7%E9%BA%A6"
+    "desc": "清代扬州点心，菠菜汁和面，翠绿如翡翠",
+    "source": "https://wapbaike.baidu.com/item/%E7%BF%A1%E7%BF%A0%E7%83%A7%E9%BA%A6",
+    "year": 1800
   },
   {
+    "id": "food-095",
+    "slug": "food-095",
     "name": "大煮干丝",
     "dynasty": "明清",
     "origin": {
@@ -1521,9 +1650,12 @@
       "江苏"
     ],
     "desc": "清代扬州名菜，豆腐干切细丝鸡汤煮",
-    "source": "https://en.wikipedia.org/wiki/Huaiyang_cuisine"
+    "source": "https://m.baike.so.com/doc/6699753-32349312.html",
+    "year": 1750
   },
   {
+    "id": "food-096",
+    "slug": "food-096",
     "name": "叫化鸡",
     "dynasty": "明清",
     "origin": {
@@ -1534,10 +1666,13 @@
     "spread": [
       "江苏"
     ],
-    "desc": "明末常熟乞丐创制，荷叶泥巴裹鸡烤制",
-    "source": "https://en.wikipedia.org/wiki/Beggar%27s_chicken"
+    "desc": "相传明末常熟乞丐所创，荷叶泥巴裹鸡烤制",
+    "source": "https://wapbaike.baidu.com/item/%E5%8F%AB%E5%8C%96%E9%B8%A1",
+    "year": 1650
   },
   {
+    "id": "food-097",
+    "slug": "food-097",
     "name": "片儿川",
     "dynasty": "明清",
     "origin": {
@@ -1549,9 +1684,12 @@
       "浙江"
     ],
     "desc": "清代杭州面食，笋片雪菜肉片煮面",
-    "source": "https://en.wikipedia.org/wiki/Hangzhou"
+    "source": "https://wapbaike.baidu.com/item/%E7%89%87%E5%84%BF%E5%B7%9D%E9%9D%A2",
+    "year": 1867
   },
   {
+    "id": "food-098",
+    "slug": "food-098",
     "name": "龙井虾仁",
     "dynasty": "明清",
     "origin": {
@@ -1562,38 +1700,47 @@
     "spread": [
       "浙江"
     ],
-    "desc": "杭州名菜，龙井茶配河虾仁，清鲜雅致",
-    "source": "https://en.wikipedia.org/wiki/List_of_Chinese_dishes"
+    "desc": "相传清乾隆下江南时成名，龙井茶配河虾仁清鲜",
+    "source": "https://baike.so.com/doc/5597463-32355690.html",
+    "year": 1750
   },
   {
+    "id": "food-099",
+    "slug": "food-099",
     "name": "温州鱼丸",
     "dynasty": "明清",
     "origin": {
       "province": "浙江",
       "lng": 120.7,
-      "lat": 28.0
+      "lat": 28
     },
     "spread": [
       "浙江"
     ],
-    "desc": "温州名小吃，鱼肉打成泥挤丸，弹牙鲜美",
-    "source": "https://en.wikipedia.org/wiki/Ou_cuisine"
+    "desc": "清代温州名小吃，鮸鱼肉打泥挤丸，弹牙鲜美",
+    "source": "https://baike.sogou.com/m/v69007017.htm",
+    "year": 1800
   },
   {
+    "id": "food-100",
+    "slug": "food-100",
     "name": "淮南牛肉汤",
     "dynasty": "明清",
     "origin": {
       "province": "安徽",
-      "lng": 117.0,
+      "lng": 117,
       "lat": 32.6
     },
     "spread": [
       "安徽"
     ],
-    "desc": "淮南早餐，牛肉粉丝千张，汤清味鲜",
-    "source": "https://en.wikipedia.org/wiki/Luoyang"
+    "desc": "清代淮南传统早餐，牛肉粉丝千张，汤清味鲜",
+    "source": "https://m.baike.so.com/doc/5408853-32350602.html",
+    "year": 1750
   },
   {
+    "id": "food-101",
+    "slug": "food-101",
     "name": "黄山烧饼",
     "dynasty": "明清",
     "origin": {
@@ -1604,10 +1751,13 @@
     "spread": [
       "安徽"
     ],
-    "desc": "徽州传统点心，梅干菜猪肉馅，酥脆咸香",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%BB%84%E5%B1%B1%E7%83%A7%E9%A5%BC"
+    "desc": "明清徽州传统点心，梅干菜猪肉馅，酥脆咸香",
+    "source": "https://wapbaike.baidu.com/item/%E9%BB%84%E5%B1%B1%E7%83%A7%E9%A5%BC",
+    "year": 1700
   },
   {
+    "id": "food-102",
+    "slug": "food-102",
     "name": "土笋冻",
     "dynasty": "明清",
     "origin": {
@@ -1618,24 +1768,13 @@
     "spread": [
       "福建"
     ],
-    "desc": "泉州名小吃，沙虫熬煮凝冻，蘸酱醋食用",
-    "source": "https://en.wikipedia.org/wiki/Xiamen"
+    "desc": "相传戚继光抗倭时创于泉州，沙虫熬煮凝冻",
+    "source": "https://baike.sogou.com/m/v465707.htm",
+    "year": 1560
   },
   {
-    "name": "厦门沙茶面",
-    "dynasty": "明清",
-    "origin": {
-      "province": "福建",
-      "lng": 118.1,
-      "lat": 24.5
-    },
-    "spread": [
-      "福建"
-    ],
-    "desc": "厦门名小吃，沙茶酱汤底煮面配海鲜内脏",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8E%A6%E9%97%A8%E6%B2%99%E8%8C%B6%E9%9D%A2"
-  },
-  {
+    "id": "food-103",
+    "slug": "food-103",
     "name": "藜蒿炒腊肉",
     "dynasty": "明清",
     "origin": {
@@ -1646,10 +1785,13 @@
     "spread": [
       "江西"
     ],
-    "desc": "南昌名菜，藜蒿配腊肉翻炒，清香扑鼻",
-    "source": "https://en.wikipedia.org/wiki/Nanchang"
+    "desc": "明清鄱阳湖沿岸名菜，藜蒿配腊肉翻炒",
+    "source": "https://baike.sogou.com/m/v682986.htm",
+    "year": 1600
   },
   {
+    "id": "food-104",
+    "slug": "food-104",
     "name": "兴国米粉鱼",
     "dynasty": "明清",
     "origin": {
@@ -1660,10 +1802,13 @@
     "spread": [
       "江西"
     ],
-    "desc": "赣南客家菜，米粉裹鱼块蒸制，鲜辣可口",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%85%B4%E5%9B%BD%E7%B1%B3%E7%B2%89%E9%B1%BC"
+    "desc": "清代赣南客家菜，米粉裹鱼块蒸制，鲜辣可口",
+    "source": "https://wapbaike.baidu.com/item/%E5%85%B4%E5%9B%BD%E7%B1%B3%E7%B2%89%E9%B1%BC",
+    "year": 1800
   },
   {
+    "id": "food-105",
+    "slug": "food-105",
     "name": "周村烧饼",
     "dynasty": "明清",
     "origin": {
@@ -1675,23 +1820,12 @@
       "山东"
     ],
     "desc": "清代淄博特产，薄如纸片芝麻满布，酥脆香甜",
-    "source": "https://en.wikipedia.org/wiki/Shaobing"
+    "source": "https://baike.sogou.com/m/v1794604.htm",
+    "year": 1880
   },
   {
-    "name": "青岛啤酒配海鲜",
-    "dynasty": "明清",
-    "origin": {
-      "province": "山东",
-      "lng": 120.4,
-      "lat": 36.1
-    },
-    "spread": [
-      "山东"
-    ],
-    "desc": "德占时期啤酒传入，配蛤蜊烤鱿鱼，夏日标配",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E9%85%8D%E6%B5%B7%E9%B2%9C"
-  },
-  {
+    "id": "food-106",
+    "slug": "food-106",
     "name": "开封灌汤包",
     "dynasty": "宋元",
     "origin": {
@@ -1703,9 +1837,12 @@
       "河南"
     ],
     "desc": "北宋东京名点，皮薄汤浓，提起像灯笼",
-    "source": "https://en.wikipedia.org/wiki/A_Bite_of_China"
+    "source": "https://wapbaike.baidu.com/item/%E5%BC%80%E5%B0%81%E7%81%8C%E6%B1%A4%E5%8C%85",
+    "year": 1100
   },
   {
+    "id": "food-107",
+    "slug": "food-107",
     "name": "道口烧鸡",
     "dynasty": "明清",
     "origin": {
@@ -1716,38 +1853,13 @@
     "spread": [
       "河南"
     ],
-    "desc": "清乾隆年间义兴张创制，八料老汤卤制脱骨",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%81%93%E5%8F%A3%E7%83%A7%E9%B8%A1"
+    "desc": "清顺治年间创制，乾隆时得御膳秘方，八料老汤卤制",
+    "source": "https://baike.sogou.com/m/v329399.htm",
+    "year": 1661
   },
   {
-    "name": "三鲜豆皮",
-    "dynasty": "明清",
-    "origin": {
-      "province": "湖北",
-      "lng": 114.3,
-      "lat": 30.6
-    },
-    "spread": [
-      "湖北"
-    ],
-    "desc": "武汉早点，绿豆米浆皮包糯米肉丁，煎至金黄",
-    "source": "https://en.wikipedia.org/wiki/Doupi"
-  },
-  {
-    "name": "潜江小龙虾",
-    "dynasty": "明清",
-    "origin": {
-      "province": "湖北",
-      "lng": 112.9,
-      "lat": 30.4
-    },
-    "spread": [
-      "湖北"
-    ],
-    "desc": "潜江油焖大虾，麻辣鲜香，夏夜宵夜代表",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%BD%9C%E6%B1%9F%E5%B0%8F%E9%BE%99%E8%99%BE"
-  },
-  {
+    "id": "food-108",
+    "slug": "food-108",
     "name": "长沙米粉",
     "dynasty": "明清",
     "origin": {
@@ -1758,10 +1870,13 @@
     "spread": [
       "湖南"
     ],
-    "desc": "长沙早餐，扁粉配盖码，肉丝酸豆角常见",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%95%BF%E6%B2%99%E7%B1%B3%E7%B2%89"
+    "desc": "清代长沙早餐定型，扁粉配盖码，肉丝酸豆角",
+    "source": "https://wapbaike.baidu.com/item/%E9%95%BF%E6%B2%99%E7%B1%B3%E7%B2%89",
+    "year": 1800
   },
   {
+    "id": "food-109",
+    "slug": "food-109",
     "name": "糖油粑粑",
     "dynasty": "明清",
     "origin": {
@@ -1772,10 +1887,13 @@
     "spread": [
       "湖南"
     ],
-    "desc": "长沙街头小吃，糯米团糖油煎炸，外脆内软",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%B3%96%E6%B2%B9%E7%B2%91%E7%B2%91"
+    "desc": "清代长沙街头小吃，糯米团糖油煎炸，外脆内软",
+    "source": "https://baike.so.com/doc/5691986-32358783.html",
+    "year": 1800
   },
   {
+    "id": "food-110",
+    "slug": "food-110",
     "name": "广式早茶",
     "dynasty": "明清",
     "origin": {
@@ -1787,9 +1905,12 @@
       "广东"
     ],
     "desc": "清代广州茶楼文化，虾饺烧麦凤爪叉烧包",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%B9%BF%E5%BC%8F%E6%97%A9%E8%8C%B6"
+    "source": "https://m.baike.so.com/doc/2940555-25777309.html",
+    "year": 1850
   },
   {
+    "id": "food-111",
+    "slug": "food-111",
     "name": "双皮奶",
     "dynasty": "明清",
     "origin": {
@@ -1800,10 +1921,13 @@
     "spread": [
       "广东"
     ],
-    "desc": "清末顺德创制，水牛奶凝结两层奶皮，甘香嫩滑",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%8F%8C%E7%9A%AE%E5%A5%B6"
+    "desc": "相传清咸丰年间顺德董孝华创制，水牛奶双皮甘香",
+    "source": "https://baike.so.com/doc/3542433-32345076.html",
+    "year": 1850
   },
   {
+    "id": "food-112",
+    "slug": "food-112",
     "name": "潮汕牛肉丸",
     "dynasty": "明清",
     "origin": {
@@ -1814,24 +1938,13 @@
     "spread": [
       "广东"
     ],
-    "desc": "潮汕名小吃，手捶牛肉成丸，弹牙鲜美",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%BD%AE%E6%B1%95%E7%89%9B%E8%82%89%E4%B8%B8"
+    "desc": "清末客家牛肉丸传入潮汕后改良，手捶成丸弹牙",
+    "source": "https://baike.sogou.com/m/v4999842.htm",
+    "year": 1900
   },
   {
-    "name": "螺蛳粉",
-    "dynasty": "明清",
-    "origin": {
-      "province": "广西",
-      "lng": 109.4,
-      "lat": 24.3
-    },
-    "spread": [
-      "广西"
-    ],
-    "desc": "柳州名粉，螺蛳汤底酸笋配米粉，酸辣臭鲜",
-    "source": "https://en.wikipedia.org/wiki/Luosifen"
-  },
-  {
+    "id": "food-113",
+    "slug": "food-113",
     "name": "梧州龟苓膏",
     "dynasty": "明清",
     "origin": {
@@ -1842,52 +1955,13 @@
     "spread": [
       "广西"
     ],
-    "desc": "明代梧州药膳，龟板土茯苓熬制，清热解毒",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%A2%A7%E5%B7%9E%E9%BE%9F%E8%8B%93%E8%86%8F"
+    "desc": "明清梧州药膳，龟板土茯苓熬制，清热解毒",
+    "source": "https://m.baike.so.com/doc/6753502-32391288.html",
+    "year": 1500
   },
   {
-    "name": "椰子鸡",
-    "dynasty": "明清",
-    "origin": {
-      "province": "海南",
-      "lng": 110.3,
-      "lat": 20.0
-    },
-    "spread": [
-      "海南"
-    ],
-    "desc": "海南特色火锅，椰子水煮文昌鸡，清甜鲜美",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%A4%B0%E5%AD%90%E9%B8%A1"
-  },
-  {
-    "name": "清补凉",
-    "dynasty": "明清",
-    "origin": {
-      "province": "海南",
-      "lng": 110.3,
-      "lat": 20.0
-    },
-    "spread": [
-      "海南"
-    ],
-    "desc": "海南甜品，椰奶配红豆薏米，消暑解渴",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B8%85%E8%A1%A5%E5%87%89"
-  },
-  {
-    "name": "夫妻肺片",
-    "dynasty": "明清",
-    "origin": {
-      "province": "四川",
-      "lng": 104.1,
-      "lat": 30.7
-    },
-    "spread": [
-      "四川"
-    ],
-    "desc": "清末郭朝华夫妇创制，牛杂切片拌红油",
-    "source": "https://en.wikipedia.org/wiki/Fuqi_feipian"
-  },
-  {
+    "id": "food-114",
+    "slug": "food-114",
     "name": "钟水饺",
     "dynasty": "明清",
     "origin": {
@@ -1899,9 +1973,12 @@
       "四川"
     ],
     "desc": "清末成都名小吃，红油蒜泥拌饺子，微甜鲜辣",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%92%9F%E6%B0%B4%E9%A5%BA"
+    "source": "https://baike.so.com/doc/28142766-29556104.html",
+    "year": 1893
   },
   {
+    "id": "food-115",
+    "slug": "food-115",
     "name": "赖汤圆",
     "dynasty": "明清",
     "origin": {
@@ -1913,23 +1990,12 @@
       "四川"
     ],
     "desc": "清末成都赖源鑫创制，黑芝麻馅，皮薄馅大",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%B5%96%E6%B1%A4%E5%9C%86"
+    "source": "https://m.baike.so.com/doc/2223441-2352609.html",
+    "year": 1894
   },
   {
-    "name": "重庆小面",
-    "dynasty": "明清",
-    "origin": {
-      "province": "重庆",
-      "lng": 106.5,
-      "lat": 29.6
-    },
-    "spread": [
-      "重庆"
-    ],
-    "desc": "重庆早餐，碱面配辣椒花椒，麻辣鲜香",
-    "source": "https://www.wikidata.org/wiki/Q43375377"
-  },
-  {
+    "id": "food-116",
+    "slug": "food-116",
     "name": "遵义羊肉粉",
     "dynasty": "明清",
     "origin": {
@@ -1940,10 +2006,13 @@
     "spread": [
       "贵州"
     ],
-    "desc": "遵义名粉，羊骨汤底配米粉，香菜蒜苗",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%81%B5%E4%B9%89%E7%BE%8A%E8%82%89%E7%B2%89"
+    "desc": "清代遵义名粉，羊骨汤底配米粉，香菜蒜苗",
+    "source": "https://baike.sogou.com/m/v102536.htm",
+    "year": 1800
   },
   {
+    "id": "food-117",
+    "slug": "food-117",
     "name": "肠旺面",
     "dynasty": "明清",
     "origin": {
@@ -1954,38 +2023,47 @@
     "spread": [
       "贵州"
     ],
-    "desc": "贵阳名面，猪大肠血旺配鸡蛋面，红油满碗",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%82%A0%E6%97%BA%E9%9D%A2"
+    "desc": "清末贵阳名面，大肠血旺配鸡蛋面，红油满碗",
+    "source": "https://baike.so.com/doc/5970776-32339514.html",
+    "year": 1880
   },
   {
+    "id": "food-118",
+    "slug": "food-118",
     "name": "鲜花饼",
     "dynasty": "明清",
     "origin": {
       "province": "云南",
       "lng": 102.7,
-      "lat": 25.0
+      "lat": 25
     },
     "spread": [
       "云南"
     ],
     "desc": "清代云南糕点，玫瑰花瓣做馅，酥皮花香",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%B2%9C%E8%8A%B1%E9%A5%BC"
+    "source": "https://m.baike.so.com/doc/6236394-32349226.html",
+    "year": 1700
   },
   {
+    "id": "food-119",
+    "slug": "food-119",
     "name": "饵块",
-    "dynasty": "先秦",
+    "dynasty": "明清",
     "origin": {
       "province": "云南",
       "lng": 102.7,
-      "lat": 25.0
+      "lat": 25
     },
     "spread": [
       "云南"
     ],
-    "desc": "云南传统米制品，大米蒸制舂打，烤食炒食皆可",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%A5%B5%E5%9D%97"
+    "desc": "云南传统米制品，明代《滇略》已有记载，烤炒皆可",
+    "source": "https://baike.so.com/doc/7049050-7271956.html",
+    "year": 1500
   },
   {
+    "id": "food-120",
+    "slug": "food-120",
     "name": "藏面",
     "dynasty": "明清",
     "origin": {
@@ -1996,10 +2074,13 @@
     "spread": [
       "西藏"
     ],
-    "desc": "藏族面食，青稞面配牦牛肉汤，简单朴实",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%97%8F%E9%9D%A2"
+    "desc": "明清藏族日常面食，青稞面配牦牛肉汤",
+    "source": "https://m.baike.so.com/doc/9422789-9763077.html",
+    "year": 1600
   },
   {
+    "id": "food-121",
+    "slug": "food-121",
     "name": "油泼面",
     "dynasty": "明清",
     "origin": {
@@ -2010,12 +2091,15 @@
     "spread": [
       "陕西"
     ],
-    "desc": "关中面食，宽面配葱花辣椒，热油泼上",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B2%B9%E6%B3%BC%E9%9D%A2"
+    "desc": "明代关中面食，宽面配葱花辣椒，热油泼香",
+    "source": "https://baike.so.com/doc/5408933-32339748.html",
+    "year": 1500
   },
   {
+    "id": "food-122",
+    "slug": "food-122",
     "name": "浆水面",
-    "dynasty": "明清",
+    "dynasty": "魏晋南北朝",
     "origin": {
       "province": "甘肃",
       "lng": 103.8,
@@ -2025,10 +2109,13 @@
       "甘肃",
       "陕西"
     ],
-    "desc": "西北家常面，浆水酸汤配面条，消暑开胃",
-    "source": "https://en.wikipedia.org/wiki/Jiangshui_noodles"
+    "desc": "西北家常面，北魏《齐民要术》已载浆水制法，消暑开胃",
+    "source": "https://baike.sogou.com/m/v531863.htm",
+    "year": 500
   },
   {
+    "id": "food-123",
+    "slug": "food-123",
     "name": "甜醅",
     "dynasty": "明清",
     "origin": {
@@ -2039,10 +2126,13 @@
     "spread": [
       "甘肃"
     ],
-    "desc": "兰州甜品，莜麦发酵，酸甜解暑",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%94%9C%E9%86%85"
+    "desc": "明清西北甜品，莜麦青稞发酵，酸甜解暑",
+    "source": "https://m.baike.so.com/doc/2676207-2826013.html",
+    "year": 1600
   },
   {
+    "id": "food-124",
+    "slug": "food-124",
     "name": "狗浇尿饼",
     "dynasty": "明清",
     "origin": {
@@ -2053,10 +2143,13 @@
     "spread": [
       "青海"
     ],
-    "desc": "青海油饼，边浇油边烙制，酥脆咸香",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%8B%97%E6%B5%87%E5%B0%BF%E9%A5%BC"
+    "desc": "清末青海油饼，边浇油边烙制，酥脆咸香",
+    "source": "https://baike.so.com/doc/25899994-27053496.html",
+    "year": 1850
   },
   {
+    "id": "food-125",
+    "slug": "food-125",
     "name": "尕面片",
     "dynasty": "明清",
     "origin": {
@@ -2067,10 +2160,13 @@
     "spread": [
       "青海"
     ],
-    "desc": "青海家常面，手揪面片配羊肉汤",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%B0%95%E9%9D%A2%E7%89%87"
+    "desc": "清代青海家常面，手揪面片配羊肉汤",
+    "source": "https://m.baike.so.com/doc/968232-1023426.html",
+    "year": 1800
   },
   {
+    "id": "food-126",
+    "slug": "food-126",
     "name": "羊肉搓面",
     "dynasty": "明清",
     "origin": {
@@ -2081,24 +2177,13 @@
     "spread": [
       "宁夏"
     ],
-    "desc": "银川面食，手工搓制面条配羊肉臊子",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%BE%8A%E8%82%89%E6%90%93%E9%9D%A2"
+    "desc": "清代银川面食，手工搓条配羊肉臊子",
+    "source": "https://baike.so.com/doc/4938543-5159245.html",
+    "year": 1800
   },
   {
-    "name": "辣糊糊",
-    "dynasty": "明清",
-    "origin": {
-      "province": "宁夏",
-      "lng": 106.3,
-      "lat": 38.5
-    },
-    "spread": [
-      "宁夏"
-    ],
-    "desc": "宁夏小吃，淀粉糊配辣椒油醋，酸辣爽滑",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%BE%A3%E7%B3%8A%E7%B3%8A"
-  },
-  {
+    "id": "food-127",
+    "slug": "food-127",
     "name": "烤包子",
     "dynasty": "明清",
     "origin": {
@@ -2109,10 +2194,13 @@
     "spread": [
       "新疆"
     ],
-    "desc": "维吾尔族点心，羊肉馅包子贴馕坑烤制",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%83%A4%E5%8C%85%E5%AD%90"
+    "desc": "明清维吾尔族点心，羊肉馅贴馕坑烤制",
+    "source": "https://m.baike.so.com/doc/5812751-32348388.html",
+    "year": 1600
   },
   {
+    "id": "food-128",
+    "slug": "food-128",
     "name": "拌面",
     "dynasty": "明清",
     "origin": {
@@ -2123,38 +2211,13 @@
     "spread": [
       "新疆"
     ],
-    "desc": "新疆拉条子，手工拉面配过油肉拌炒",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%8B%8C%E9%9D%A2"
+    "desc": "清代新疆拉条子，手工拉面配过油肉",
+    "source": "https://baike.so.com/doc/5875972-6088839.html",
+    "year": 1750
   },
   {
-    "name": "大肠包小肠",
-    "dynasty": "明清",
-    "origin": {
-      "province": "台湾",
-      "lng": 121.5,
-      "lat": 25.0
-    },
-    "spread": [
-      "台湾"
-    ],
-    "desc": "台湾夜市小吃，糯米肠包台式香肠",
-    "source": "https://en.wikipedia.org/w/index.php?search=%E5%A4%A7%E8%82%A0%E5%8C%85%E5%B0%8F%E8%82%A0"
-  },
-  {
-    "name": "牛肉面",
-    "dynasty": "明清",
-    "origin": {
-      "province": "台湾",
-      "lng": 121.5,
-      "lat": 25.0
-    },
-    "spread": [
-      "台湾"
-    ],
-    "desc": "台湾国民美食，红烧牛肉面，川味演变",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E7%89%9B%E8%82%89%E9%9D%A2"
-  },
-  {
+    "id": "food-129",
+    "slug": "food-129",
     "name": "葡国鸡",
     "dynasty": "明清",
     "origin": {
@@ -2165,52 +2228,13 @@
     "spread": [
       "澳门"
     ],
-    "desc": "澳门土生葡菜，椰汁咖喱焗鸡，中西融合",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%91%A1%E5%9B%BD%E9%B8%A1"
+    "desc": "16世纪居澳葡人创制的土生葡菜，椰汁咖喱焗鸡",
+    "source": "https://m.baike.so.com/doc/404845-428703.html",
+    "year": 1550
   },
   {
-    "name": "免治牛肉饭",
-    "dynasty": "明清",
-    "origin": {
-      "province": "澳门",
-      "lng": 113.5,
-      "lat": 22.2
-    },
-    "spread": [
-      "澳门"
-    ],
-    "desc": "澳门茶餐厅经典，碎牛肉浇饭配太阳蛋",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%85%8D%E6%B2%BB%E7%89%9B%E8%82%89%E9%A5%AD"
-  },
-  {
-    "name": "车仔面",
-    "dynasty": "明清",
-    "origin": {
-      "province": "香港",
-      "lng": 114.2,
-      "lat": 22.3
-    },
-    "spread": [
-      "香港"
-    ],
-    "desc": "香港街头面食，自选配料汤底，推车叫卖起源",
-    "source": "https://en.wikipedia.org/wiki/Cart_noodles"
-  },
-  {
-    "name": "鸡蛋仔",
-    "dynasty": "明清",
-    "origin": {
-      "province": "香港",
-      "lng": 114.2,
-      "lat": 22.3
-    },
-    "spread": [
-      "香港"
-    ],
-    "desc": "港式街头小吃，鸡蛋面糊烤成格子状，外脆内软",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%B8%A1%E8%9B%8B%E4%BB%94"
-  },
-  {
+    "id": "food-130",
+    "slug": "food-130",
     "name": "桂林辣椒酱",
     "dynasty": "明清",
     "origin": {
@@ -2221,12 +2245,15 @@
     "spread": [
       "广西"
     ],
-    "desc": "桂林三宝之一，辣椒蒜蓉豆豉制成",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%A1%82%E6%9E%97%E8%BE%A3%E6%A4%92%E9%85%B1"
+    "desc": "清代桂林三宝之一，辣椒蒜蓉豆豉制成",
+    "source": "https://baike.so.com/doc/6068595-6281663.html",
+    "year": 1750
   },
   {
+    "id": "food-131",
+    "slug": "food-131",
     "name": "东山羊",
-    "dynasty": "明清",
+    "dynasty": "宋元",
     "origin": {
       "province": "海南",
       "lng": 110.5,
@@ -2235,10 +2262,13 @@
     "spread": [
       "海南"
     ],
-    "desc": "海南四大名菜，万宁东山羊，肉质鲜嫩无膻",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E4%B8%9C%E5%B1%B1%E7%BE%8A"
+    "desc": "相传宋代已为贡品，万宁东山羊肉质鲜嫩无膻",
+    "source": "https://m.baike.so.com/doc/6546027-6759772.html",
+    "year": 1100
   },
   {
+    "id": "food-132",
+    "slug": "food-132",
     "name": "和乐蟹",
     "dynasty": "明清",
     "origin": {
@@ -2249,24 +2279,13 @@
     "spread": [
       "海南"
     ],
-    "desc": "海南四大名菜，万宁和乐蟹膏满肉肥",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%92%8C%E4%B9%90%E8%9F%B9"
+    "desc": "清代已负盛名，万宁和乐蟹膏满肉肥",
+    "source": "https://baike.so.com/doc/1770151-1871943.html",
+    "year": 1700
   },
   {
-    "name": "龙抄手",
-    "dynasty": "明清",
-    "origin": {
-      "province": "四川",
-      "lng": 104.1,
-      "lat": 30.7
-    },
-    "spread": [
-      "四川"
-    ],
-    "desc": "成都名小吃，薄皮馄饨配红油汤底",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%BE%99%E6%8A%84%E6%89%8B"
-  },
-  {
+    "id": "food-133",
+    "slug": "food-133",
     "name": "宜宾燃面",
     "dynasty": "明清",
     "origin": {
@@ -2277,10 +2296,13 @@
     "spread": [
       "四川"
     ],
-    "desc": "宜宾名面，干拌无汤，油重无水点火可燃",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%AE%9C%E5%AE%BE%E7%87%83%E9%9D%A2"
+    "desc": "清末宜宾名面，干拌油重无水，点火可燃",
+    "source": "https://m.baike.so.com/doc/23850927-24407652.html",
+    "year": 1880
   },
   {
+    "id": "food-134",
+    "slug": "food-134",
     "name": "江津米花糖",
     "dynasty": "明清",
     "origin": {
@@ -2291,10 +2313,13 @@
     "spread": [
       "重庆"
     ],
-    "desc": "江津特产，糯米爆米花糖压制，酥脆香甜",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E6%B1%9F%E6%B4%A5%E7%B1%B3%E8%8A%B1%E7%B3%96"
+    "desc": "清末江津特产，糯米爆米花糖压制，酥脆香甜",
+    "source": "https://baike.so.com/doc/332580-352242.html",
+    "year": 1890
   },
   {
+    "id": "food-135",
+    "slug": "food-135",
     "name": "合川桃片",
     "dynasty": "明清",
     "origin": {
@@ -2305,10 +2330,13 @@
     "spread": [
       "重庆"
     ],
-    "desc": "合川特产，糯米核桃仁切片，甜糯可口",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E5%90%88%E5%B7%9D%E6%A1%83%E7%89%87"
+    "desc": "清道光年间合川创制，糯米核桃仁切片，甜糯",
+    "source": "https://m.baike.so.com/doc/11528160-12065571.html",
+    "year": 1840
   },
   {
+    "id": "food-136",
+    "slug": "food-136",
     "name": "遵义鸡蛋糕",
     "dynasty": "明清",
     "origin": {
@@ -2319,10 +2347,13 @@
     "spread": [
       "贵州"
     ],
-    "desc": "遵义传统糕点，鸡蛋面粉烤制，绵软香甜",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E9%81%B5%E4%B9%89%E9%B8%A1%E8%9B%8B%E7%B3%95"
+    "desc": "清末遵义传统糕点，鸡蛋面粉烤制，绵软香甜",
+    "source": "https://baike.so.com/doc/5742079-5954832.html",
+    "year": 1900
   },
   {
+    "id": "food-137",
+    "slug": "food-137",
     "name": "豆花面",
     "dynasty": "明清",
     "origin": {
@@ -2333,10 +2364,13 @@
     "spread": [
       "贵州"
     ],
-    "desc": "遵义名面，面条配豆花蘸辣椒水",
-    "source": "https://zh.wikipedia.org/w/index.php?search=%E8%B1%86%E8%8A%B1%E9%9D%A2"
+    "desc": "清代遵义名面，面条配豆花蘸辣椒水",
+    "source": "https://m.baike.so.com/doc/5698470-5911177.html",
+    "year": 1850
   },
   {
+    "id": "food-138",
+    "slug": "food-138",
     "name": "乳扇",
     "dynasty": "明清",
     "origin": {
@@ -2347,21 +2381,216 @@
     "spread": [
       "云南"
     ],
-    "desc": "大理白族特产，牛奶凝固拉丝烤制，酥脆奶香",
-    "source": "https://www.wikidata.org/wiki/Q3183441"
+    "desc": "明代已有记载，大理白族牛奶制品，烤食酥脆奶香",
+    "source": "https://baike.so.com/doc/30509433-32306100.html",
+    "year": 1500
   },
   {
+    "id": "food-139",
+    "slug": "food-139",
     "name": "菠萝饭",
     "dynasty": "明清",
     "origin": {
       "province": "云南",
       "lng": 100.8,
-      "lat": 22.0
+      "lat": 22
     },
     "spread": [
       "云南"
     ],
-    "desc": "傣族特色，菠萝挖空填糯米蒸制，酸甜软糯",
-    "source": "https://www.wikidata.org/wiki/Q16259029"
+    "desc": "明清傣族特色，菠萝挖空填糯米蒸制，酸甜软糯",
+    "source": "https://m.baike.so.com/doc/5901348-6114247.html",
+    "year": 1600
+  },
+  {
+    "id": "food-140",
+    "slug": "food-140",
+    "name": "盆菜",
+    "dynasty": "宋元",
+    "year": 1278,
+    "origin": {
+      "province": "香港",
+      "lng": 114.06,
+      "lat": 22.44
+    },
+    "spread": [
+      "香港",
+      "广东"
+    ],
+    "desc": "相传南宋末帝昺逃至新界，村民以木盆盛菜款待，围村传承",
+    "source": "https://baike.so.com/doc/6024648-6237645.html"
+  },
+  {
+    "id": "food-141",
+    "slug": "food-141",
+    "name": "茶粿",
+    "dynasty": "明清",
+    "year": 1700,
+    "origin": {
+      "province": "香港",
+      "lng": 114.1,
+      "lat": 22.4
+    },
+    "spread": [
+      "香港",
+      "广东"
+    ],
+    "desc": "相传清初客家移民传入新界，围村岁时节令传统糕点",
+    "source": "https://wapbaike.baidu.com/item/%E8%8C%B6%E7%B2%BF"
+  },
+  {
+    "id": "food-142",
+    "slug": "food-142",
+    "name": "马介休",
+    "dynasty": "明清",
+    "year": 1550,
+    "origin": {
+      "province": "澳门",
+      "lng": 113.55,
+      "lat": 22.19
+    },
+    "spread": [
+      "澳门"
+    ],
+    "desc": "16世纪葡人据澳后引入盐腌鳕鱼，澳门土生葡菜代表",
+    "source": "https://wapbaike.baidu.com/item/%E9%A9%AC%E4%BB%8B%E4%BC%91"
+  },
+  {
+    "id": "food-143",
+    "slug": "food-143",
+    "name": "梨膏糖",
+    "dynasty": "明清",
+    "year": 1855,
+    "origin": {
+      "province": "上海",
+      "lng": 121.49,
+      "lat": 31.23
+    },
+    "spread": [
+      "上海"
+    ],
+    "desc": "清咸丰五年朱品斋于老城隍庙首创，梨汁药膏熬糖",
+    "source": "https://m.baike.so.com/doc/6352787-32330781.html"
+  },
+  {
+    "id": "food-144",
+    "slug": "food-144",
+    "name": "耳朵眼炸糕",
+    "dynasty": "明清",
+    "year": 1892,
+    "origin": {
+      "province": "天津",
+      "lng": 117.19,
+      "lat": 39.13
+    },
+    "spread": [
+      "天津"
+    ],
+    "desc": "清光绪十八年刘万春创制，因临耳朵眼胡同得名",
+    "source": "https://baike.sogou.com/m/v109951.htm"
+  },
+  {
+    "id": "food-145",
+    "slug": "food-145",
+    "name": "担仔面",
+    "dynasty": "明清",
+    "year": 1895,
+    "origin": {
+      "province": "台湾",
+      "lng": 120.2,
+      "lat": 23
+    },
+    "spread": [
+      "台湾"
+    ],
+    "desc": "清光绪年间台南洪芋头挑担叫卖，肉臊虾汤油面",
+    "source": "https://wapbaike.baidu.com/item/%E6%8B%85%E4%BB%94%E9%9D%A2"
+  },
+  {
+    "id": "food-146",
+    "slug": "food-146",
+    "name": "杏仁饼",
+    "dynasty": "明清",
+    "year": 1905,
+    "origin": {
+      "province": "广东",
+      "lng": 113.39,
+      "lat": 22.52
+    },
+    "spread": [
+      "广东",
+      "澳门"
+    ],
+    "desc": "清光绪末年香山石岐创制，绿豆粉拌杏仁糖霜印饼",
+    "source": "https://baike.so.com/doc/6108701-6321815.html"
+  },
+  {
+    "id": "food-147",
+    "slug": "food-147",
+    "name": "驴打滚",
+    "dynasty": "明清",
+    "year": 1800,
+    "origin": {
+      "province": "北京",
+      "lng": 116.4,
+      "lat": 39.9
+    },
+    "spread": [
+      "北京",
+      "天津"
+    ],
+    "desc": "清代满族豆面卷子演变，黄米面卷豆沙滚豆面",
+    "source": "https://m.baike.so.com/doc/6169217-32335359.html"
+  },
+  {
+    "id": "food-148",
+    "slug": "food-148",
+    "name": "豌豆黄",
+    "dynasty": "明清",
+    "year": 1750,
+    "origin": {
+      "province": "北京",
+      "lng": 116.41,
+      "lat": 39.91
+    },
+    "spread": [
+      "北京"
+    ],
+    "desc": "清代北京宫廷点心，豌豆磨沙凝糕，细腻清甜",
+    "source": "https://baike.sogou.com/m/v143255.htm"
+  },
+  {
+    "id": "food-149",
+    "slug": "food-149",
+    "name": "艾窝窝",
+    "dynasty": "明清",
+    "year": 1500,
+    "origin": {
+      "province": "北京",
+      "lng": 116.39,
+      "lat": 39.9
+    },
+    "spread": [
+      "北京"
+    ],
+    "desc": "相传明代宫廷传入民间，糯米包芝麻桃仁馅",
+    "source": "https://baike.sogou.com/m/v102426.htm"
+  },
+  {
+    "id": "food-150",
+    "slug": "food-150",
+    "name": "茶馓",
+    "dynasty": "明清",
+    "year": 1850,
+    "origin": {
+      "province": "江苏",
+      "lng": 119.02,
+      "lat": 33.5
+    },
+    "spread": [
+      "江苏"
+    ],
+    "desc": "清末淮安名点，麻油馓子细如金丝，酥脆咸香",
+    "source": "https://wapbaike.baidu.com/item/%E8%8C%B6%E9%A6%93"
   }
 ]

@@ -1,0 +1,17 @@
+{
+  "fallback": "./images/foods/fallback-map.svg",
+  "items": {
+    "food-001": { "src": "./images/foods/food-001.webp", "alt": "北京烤鸭统一风格插画" },
+    "food-004": { "src": "./images/foods/food-004.webp", "alt": "狗不理包子统一风格插画" },
+    "food-007": { "src": "./images/foods/food-007.webp", "alt": "刀削面统一风格插画" },
+    "food-017": { "src": "./images/foods/food-017.webp", "alt": "小笼包统一风格插画" },
+    "food-018": { "src": "./images/foods/food-018.webp", "alt": "盐水鸭统一风格插画" },
+    "food-021": { "src": "./images/foods/food-021.webp", "alt": "西湖醋鱼统一风格插画" },
+    "food-022": { "src": "./images/foods/food-022.webp", "alt": "东坡肉统一风格插画" },
+    "food-026": { "src": "./images/foods/food-026.webp", "alt": "佛跳墙统一风格插画" },
+    "food-038": { "src": "./images/foods/food-038.webp", "alt": "臭豆腐统一风格插画" },
+    "food-046": { "src": "./images/foods/food-046.webp", "alt": "麻婆豆腐统一风格插画" },
+    "food-049": { "src": "./images/foods/food-049.webp", "alt": "重庆火锅统一风格插画" },
+    "food-052": { "src": "./images/foods/food-052.webp", "alt": "过桥米线统一风格插画" }
+  }
+}

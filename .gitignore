@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+.ua/
+scripts/__pycache__/
+.tmp/audit-*.png
+.tmp/audit-final-*.json
+.tmp/audit-final-*.pid

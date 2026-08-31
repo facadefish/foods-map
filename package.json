@@ -7,14 +7,14 @@
     "doc": "docs"
   },
   "scripts": {
-    "sync:data": "node -e \"require('node:fs').copyFileSync('data/foods.json','public/data/foods.json')\"",
+    "sync:data": "node -e \"const fs=require('node:fs'); fs.copyFileSync('data/foods.json','public/data/foods.json'); fs.copyFileSync('data/food-images.json','public/data/food-images.json')\"",
     "check": "node scripts/check_app.mjs",
     "check:dist": "node scripts/check_app.mjs --dist",
     "predev": "npm run sync:data && npm run check",
     "prebuild": "npm run sync:data && npm run check",
     "dev": "vite",
     "build": "vite build",
-    "postbuild": "npm run check:dist",
+    "postbuild": "node scripts/copy_404.mjs && npm run check:dist",
     "preview": "vite preview"
   },
   "keywords": [],
