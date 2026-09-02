@@ -20,10 +20,20 @@ assert.ok(canonical.every(({ source }) => !/search=|Special:Search|index\.php/.t
 const assetRoot = process.argv.includes('--dist') ? 'dist' : 'public';
 const mediaPaths = [media.fallback, ...Object.values(media.items).map(item => item.src)];
 for (const mediaPath of mediaPaths) await access(resolve(assetRoot, mediaPath));
+const atlas = JSON.parse(await readFile(resolve(assetRoot, 'map/china-atlas-lines.geojson'), 'utf8'));
+const atlasFeatures = Array.isArray(atlas.features) ? atlas.features : [];
+assert.equal(atlas.type, 'FeatureCollection', 'the map atlas must be a GeoJSON FeatureCollection');
+assert.equal(atlasFeatures.filter(({ properties }) => properties?.kind === 'boundary').length, 34, 'the atlas must ship 34 real province boundary features');
+assert.ok(atlasFeatures.filter(({ properties }) => properties?.kind === 'river').length >= 10, 'the atlas must ship real river features');
+assert.match((atlas.source || []).join(' '), /geoBoundaries|Natural Earth/, 'the atlas must record its verifiable data sources');
+
+const brandAssets = ['images/brand/brand-seal.png', 'images/brand/share-card-map-texture.webp', 'images/brand/discovery-flatlay.webp'];
+for (const brandAsset of brandAssets) await access(resolve(assetRoot, brandAsset));
+assert.equal(brandAssets.length, 3, 'the app must ship all 3 brand assets');
 
 if (process.argv.includes('--dist')) {
   const built = JSON.parse(await readFile('dist/data/foods.json', 'utf8'));
   assert.deepEqual(built, canonical, 'dist/data/foods.json must match data/foods.json');
 }
 
-console.log('App data checks passed: 150 reviewed records, 34 provinces, runtime copy in sync.');
+console.log(`App data checks passed: 150 reviewed records, 34 provinces, atlas ${atlasFeatures.length} features, runtime copy in sync.`);

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "description": "古今美食叙事试点：只把可追溯的文本见证写成事实，来源不足的内容留在待考状态。",
+  "stories": [
+    {
+      "foodId": "food-022",
+      "timeline": [
+        { "year": 1080, "label": "北宋黄州时期", "period": "约 1080", "detail": "苏轼《猪肉颂》写黄州猪肉的火候与用水。" },
+        { "year": 2026, "label": "今日", "period": "现代观察", "detail": "后世菜名与地方菜谱仍需分别核对，不能把诗句直接当成今日菜谱。" }
+      ],
+      "period": "北宋黄州时期（约 1080）至今",
+      "region": "黄州（今湖北黄冈；不等同于浙江东坡肉的现代品牌叙事）",
+      "claimType": "original-text-cooking-record",
+      "statement": "苏轼《猪肉颂》直接写黄州猪肉的价格、火候和水量；这是北宋黄州猪肉烹煮文字，不是“东坡肉”这一菜名的直接证据，也不证明杭州现代菜谱沿袭该方。",
+      "ancientMethod": "原典直接写“慢着火，少着水，火候足时他自美”；这里只概述诗中做法，不把它复原成今日东坡肉配方。",
+      "modernMethod": "现代东坡肉的具体选料、调味和工艺应以当代菜谱或地方档案另行核对，本试点不倒推。",
+      "evidenceGrade": "A",
+      "defaultDisplay": true,
+      "sourceTitle": "《苏轼集》卷九十八《猪肉颂》",
+      "sourceUrl": "https://ctext.org/wiki.pl?chapter=968967&if=en&remap=gb",
+      "edition": "中国哲学书电子化计划所载《苏轼集》电子转录本",
+      "chapterOrPage": "卷九十八〈猪肉颂〉",
+      "quote": "黄州好猪肉，价贱如粪土。慢着火，少着水，火候足时他自美。",
+      "license": "原典公版；仅合理引用 CTP 转录，保留链接，不复制整章或翻译。",
+      "reviewStatus": "reviewed-textual-record"
+    },
+    {
+      "foodId": "food-067",
+      "timeline": [
+        { "year": 280, "label": "早期文本见证", "period": "西晋时期，约 3 世纪", "detail": "《太平御览》引《风土记》保存了粽/角黍的包裹与煮制记载。" },
+        { "year": 983, "label": "编纂留存", "period": "北宋太平兴国年间", "detail": "《太平御览》把这条早期材料编入饮食部。" },
+        { "year": 2026, "label": "今日", "period": "现代观察", "detail": "地域口味与节俗继续变化，不能据此认定湖北是唯一源头。" }
+      ],
+      "period": "早期文本见证至今",
+      "region": "华南及江南节俗语境；与今湖北坐标不作唯一源头等同",
+      "claimType": "compiled-textual-record",
+      "statement": "《太平御览》明确标出引文出处为《风土记》，记录以菰叶裹黍米、灰汁煮熟的粽/角黍；它是早期粽类做法的文本见证，不是今湖北坐标的唯一源头证明。",
+      "ancientMethod": "原典引文记载：菰叶包黍米，用浓灰汁煮到烂熟；这是文本所见做法，未据此复原现代粽子。",
+      "modernMethod": "现代粽子按米种、馅料、包裹和蒸煮方式形成多地版本；具体地方传承需要地方志或档案继续补证。",
+      "evidenceGrade": "B",
+      "defaultDisplay": true,
+      "sourceTitle": "《太平御览》饮食部九〈粽〉",
+      "sourceUrl": "https://ctext.org/taiping-yulan/851#n1205",
+      "edition": "《四部丛刊三编》本《太平御览》（CTP 页面所列底本）",
+      "chapterOrPage": "饮食部九〈粽〉第 5 条",
+      "quote": "《风土记》曰：俗以菰叶裹黍米，以淳浓灰汁煮之，令烂熟，于五月五日及夏至啖之。",
+      "license": "原典公版；仅合理引用 CTP 转录，保留链接，不复制整章或翻译。",
+      "reviewStatus": "reviewed-source-attribution"
+    },
+    {
+      "foodId": "food-068",
+      "timeline": [
+        { "year": 1909, "label": "晚清成都记录", "period": "宣统元年（1909）", "detail": "《成都通览》在饮食分类中列出多种饺子名目。" },
+        { "year": 2026, "label": "今日", "period": "现代观察", "detail": "饺子在各地形成不同形制；本条不把成都记录倒推为河南起源。" }
+      ],
+      "period": "晚清成都记录至今",
+      "region": "成都地方饮食记录；与今河南坐标不作起源等同",
+      "claimType": "local-record-food-list",
+      "statement": "傅崇矩 1909 年《成都通览》列出“汤面饺、小粉饺、南瓜饺、羊肉饺”等名目，说明晚清成都饮食分类中已有多种饺子；它不能单独证明现代河南起源。",
+      "ancientMethod": "地方记录只列名目，没有逐项配方；本试点不把目录补写成古法。",
+      "modernMethod": "现代饺子可按面皮、馅料和蒸煮方式区分地方版本，具体谱系应回到各地志书与档案核对。",
+      "evidenceGrade": "B",
+      "defaultDisplay": true,
+      "sourceTitle": "傅崇矩《成都通览》",
+      "sourceUrl": "https://ctext.org/wiki.pl?chapter=79049&if=en",
+      "edition": "宣统元年（1909）傅崇矩《成都通览》八卷",
+      "chapterOrPage": "饮食分类〈各样饺子〉第 353—354 条",
+      "quote": "各样饺子：汤面饺、小粉饺、南瓜饺、鹅掌饺、芙蓉饺、羊肉饺。",
+      "license": "原典公版；仅合理引用 CTP 转录，保留链接，不复制整章或翻译。",
+      "reviewStatus": "reviewed-local-record"
+    },
+    {
+      "foodId": "food-070",
+      "timeline": [
+        { "year": 1906, "label": "清末北京记录", "period": "光绪三十二年（1906）初刊", "detail": "《燕京岁时记》记录中秋月饼的店铺、尺寸与团圆习俗。" },
+        { "year": 2026, "label": "今日", "period": "现代观察", "detail": "月饼的地域口味和商业形态继续变化，今河南坐标不是本条文本的证明对象。" }
+      ],
+      "period": "清末北京岁时记录至今",
+      "region": "北京",
+      "claimType": "local-custom-record",
+      "statement": "《燕京岁时记》作为清末北京岁时风俗记录，记载中秋月饼的店铺、形制和“团圆饼”称呼；它证明北京清末的月饼习俗，不证明月饼起源于今河南。",
+      "ancientMethod": "原典记录的是节俗与形制，不提供可复原的统一古法；不把店铺描述改写成配方。",
+      "modernMethod": "现代月饼按地区、饼皮和馅料形成多种体系，需使用相应地方资料说明，不能由一条北京风俗记录概括全国。",
+      "evidenceGrade": "B",
+      "defaultDisplay": true,
+      "sourceTitle": "富察敦崇《燕京岁时记》〈月饼〉",
+      "sourceUrl": "https://ctext.org/wiki.pl?chapter=233902&if=en",
+      "edition": "清末富察敦崇《燕京岁时记》；光绪三十二年（1906）初刊信息据版本目录核对",
+      "chapterOrPage": "〈月饼〉第 226—228 条",
+      "quote": "中秋月饼以前门致美斋者为京都第一，他处不足食也。大者尺余……谓之团圆饼。",
+      "license": "原典公版；仅合理引用 CTP 转录，保留链接，不复制整章或翻译。",
+      "reviewStatus": "reviewed-local-custom"
+    },
+    {
+      "foodId": "food-072",
+      "timeline": [
+        { "year": 1895, "label": "清末安平记录", "period": "约 1895，年份按地方文献说明取近似值", "detail": "《安平县杂记》在岁时条目中记录蒸米粉为糕并称年糕。" },
+        { "year": 2026, "label": "今日", "period": "现代观察", "detail": "年糕的材料与节俗因地而异，本条不把安平记录外推为浙江唯一源流。" }
+      ],
+      "period": "清末地方记录至今",
+      "region": "台湾安平（今台南）地方记录；与今浙江坐标不作唯一源头等同",
+      "claimType": "local-gazetteer-food-record",
+      "statement": "《安平县杂记》岁时条目记载“蒸米粉为糕，谓之年糕”，这是清末安平地方生活的直接记录；它支持年糕名称与蒸制形态的地方见证，不证明浙江起源。",
+      "ancientMethod": "地方记录仅给出蒸米粉成糕的简要方法；因缺少比例、器具和版本校勘，本条不做现代复原。",
+      "modernMethod": "现代年糕有米粉、糯米和地域节俗差异，需按具体地方资料分别叙述。",
+      "evidenceGrade": "B",
+      "defaultDisplay": true,
+      "sourceTitle": "《安平县杂记》",
+      "sourceUrl": "https://ctext.org/wiki.pl?chapter=428358&if=en&remap=gb",
+      "edition": "清代《安平县杂记》电子转录本（CTP 页面；底本信息暂缺）",
+      "chapterOrPage": "卷二十四岁时条",
+      "quote": "蒸米粉为糕，谓之年糕。",
+      "license": "原典公版；仅合理引用 CTP 转录，保留链接，不复制整章或翻译。",
+      "reviewStatus": "reviewed-with-edition-note"
+    },
+    {
+      "foodId": "food-073",
+      "timeline": [
+        { "year": 544, "label": "北魏农书", "period": "东魏武定二年（约 544）", "detail": "《齐民要术》卷八〈脯腊〉记载肉类盐腌、浸渍和阴干方法。" },
+        { "year": 2026, "label": "今日", "period": "现代观察", "detail": "各地腊肉仍有不同工艺；本条不把北魏脯腊方说成今日湖南腊肉的直接祖方。" }
+      ],
+      "period": "北魏肉类腌藏记录至今",
+      "region": "北魏黄河流域下游（与今湖南腊肉的地域谱系分开）",
+      "claimType": "original-text-preservation-method",
+      "statement": "《齐民要术》卷八〈脯腊第七十五〉直接记载肉类切条/片、盐和香辛料浸渍、阴干与贮藏方法；这证明北魏已有成熟肉类腌藏技术，不证明现代湖南腊肉源自该方。",
+      "ancientMethod": "原典记载肉切条或片，以盐、葱白、椒、姜、橘皮浸渍，穿绳在屋北檐下阴干；这是古法原文的概括，不是现代复原配方。",
+      "modernMethod": "现代腊肉的盐量、烟熏、风干和安全控制需按地方工艺另证；本试点只展示可核验的古代技术记录。",
+      "evidenceGrade": "A",
+      "defaultDisplay": true,
+      "sourceTitle": "《齐民要术》卷八〈脯腊第七十五〉",
+      "sourceUrl": "https://ctext.org/wiki.pl?chapter=388804&if=en",
+      "edition": "《乾隆御览四库全书荟要》本《齐民要术》（CTP 页面所列版本）",
+      "chapterOrPage": "卷八〈脯腊第七十五〉第 1 条",
+      "quote": "作五味脯法……以浸脯，手揉令彻……皆细绳穿，于屋北檐下阴干。",
+      "license": "原典公版；仅合理引用 CTP 转录，保留链接，不复制整章或翻译。",
+      "reviewStatus": "reviewed-original-method"
+    },
+    {
+      "foodId": "food-069",
+      "timeline": [
+        { "year": 1596, "label": "后世成书记录", "period": "明万历二十四年（1596）前后", "detail": "《本草纲目》收录“豆腐之法始于淮南王刘安”的后世说法。" },
+        { "year": 2026, "label": "今日", "period": "现代观察", "detail": "刘安起源说仍需与更早文本和考古材料交叉核对，不能当作汉代现场记录。" }
+      ],
+      "period": "明代后世追述至今",
+      "region": "淮南王刘安说所指的淮南语境；不等同于今安徽豆腐唯一源头",
+      "claimType": "later-attribution",
+      "statement": "《本草纲目》记有“豆腐之法，始于汉淮南王刘安”，但这是明代成书时保存的后世起源说；属于后世综合推断，不是汉代直接见证，不能据此写成确定史实。",
+      "ancientMethod": "该条没有可核验的汉代制作步骤；只展示后世记载，不把它复原为汉代豆腐做法。",
+      "modernMethod": "现代豆腐工艺需依据当代食品工艺或地方史料说明，本条不从起源传说倒推。",
+      "evidenceGrade": "C",
+      "defaultDisplay": true,
+      "sourceTitle": "李时珍《本草纲目》〈豆腐〉",
+      "sourceUrl": "https://ctext.org/wiki.pl?chapter=340&if=en",
+      "edition": "《本草纲目》电子转录本（CTP 页面）",
+      "chapterOrPage": "穀之四〈豆腐〉",
+      "quote": "时珍曰：豆腐之法，始于汉淮南王刘安。",
+      "license": "原典公版；仅合理引用 CTP 转录，保留链接，不复制整章或翻译。",
+      "reviewStatus": "reviewed-inference-only"
+    }
+  ]
+}

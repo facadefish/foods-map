@@ -5,3 +5,13 @@ scripts/__pycache__/
 .tmp/audit-*.png
 .tmp/audit-final-*.json
 .tmp/audit-final-*.pid
+
+# Local-only visual audit evidence and source-download intermediates.
+.tmp/design-audit-*
+.tmp/visual-acceptance/
+.tmp/food-image-review/
+.tmp/historical-layer-acceptance/
+.tmp/uv-cache/
+.tmp/uv-python/
+.tmp/geoboundaries-*.geojson
+.tmp/ne-rivers*.geojson

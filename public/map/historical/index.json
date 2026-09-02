@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "dataStatus": "pilot",
+  "globalNote": "两张历史图均为有许可的历史行政图像参考层；原图不是现代 GIS 配准边界，应用中以低透明度显示并明确标注约略范围。",
+  "layerNotes": [
+    "固定方向底图：现有地形栅格与河流，仅作方位参考。",
+    "历史行政边界：当前切片的历史行政图像参考层，不使用 2019 现代 ADM1 作为历史边界。",
+    "都城/治所：来自切片所示历史城市的约略经纬度点位。",
+    "食物标记：沿用现有食物起源/代表性坐标，和历史边界分层显示。"
+  ],
+  "slices": [
+    {
+      "id": "qing-1820",
+      "label": "清代 · 1820 行政图",
+      "period": "1820",
+      "dynasty": "明清",
+      "timeRange": "1820 年（清代嘉庆、道光之际）",
+      "asset": "map/historical/qing-1820.png",
+      "coordinates": [[73, 54], [135, 54], [135, 18], [73, 18]],
+      "boundaryDataKind": "historical-cartographic-image",
+      "georeferencing": "approximate",
+      "boundaryStatus": "约略范围 · 原图为位置图，未作为精确 GIS 边界使用。",
+      "sourceTitle": "China, administrative divisions - en - colored (1820).svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:China,_administrative_divisions_-_en_-_colored_(1820).svg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Milenioscuro；基于该文件页面列出的历史地图资料制作。",
+      "layerDescription": "清代 1820 年行政区划图像参考层；当代线稿降为方位参考，历史图像低透明度置于其上。",
+      "capitals": [
+        { "name": "北京", "role": "清代都城", "lng": 116.4074, "lat": 39.9042, "note": "点位按现今经纬度约略定位" },
+        { "name": "盛京", "role": "清代陪都", "lng": 123.4315, "lat": 41.8057, "note": "点位按现今沈阳经纬度约略定位" }
+      ]
+    },
+    {
+      "id": "qing-1911",
+      "label": "清末 · 1911 行政图",
+      "period": "1911",
+      "dynasty": "明清",
+      "timeRange": "1911 年（清宣统三年）",
+      "asset": "map/historical/qing-1911.png",
+      "coordinates": [[73, 54], [135, 54], [135, 18], [73, 18]],
+      "boundaryDataKind": "historical-cartographic-image",
+      "georeferencing": "approximate",
+      "boundaryStatus": "约略范围 · 原图为位置图，未作为精确 GIS 边界使用。",
+      "sourceTitle": "China, administrative divisions - en - colored (1911).svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:China,_administrative_divisions_-_en_-_colored_(1911).svg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Milenioscuro；基于该文件页面列出的历史地图资料制作。",
+      "layerDescription": "清末 1911 年行政区划图像参考层；它与 1820 切片是两个不同时间切片，不把朝代名称直接当边界。",
+      "capitals": [
+        { "name": "北京", "role": "清末都城", "lng": 116.4074, "lat": 39.9042, "note": "点位按现今经纬度约略定位" },
+        { "name": "奉天", "role": "省级治所", "lng": 123.4315, "lat": 41.8057, "note": "点位按现今沈阳经纬度约略定位" }
+      ]
+    }
+  ]
+}
