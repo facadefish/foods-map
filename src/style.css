@@ -199,8 +199,6 @@ button:focus-visible, input:focus-visible, a:focus-visible {
 .historical-layer-panel.is-pending { grid-template-columns: 1fr; }
 .map-stage { position: relative; min-height: 620px; overflow: hidden; border: 1px solid var(--gold); border-radius: var(--radius-card); background: #dfe7e5; box-shadow: var(--shadow-md); }
 .map-stage .maplibregl-canvas-container, .map-stage .maplibregl-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-.map-stage .maplibregl-canvas { filter: sepia(.14) saturate(.3) brightness(1.47) contrast(.7); }
-.map-stage::after { position: absolute; inset: 0; z-index: 1; background: rgba(244, 238, 228, .42); content: ''; pointer-events: none; }
 .map-stage .maplibregl-marker { z-index: 2; }
 .province-label { color: rgba(82, 74, 65, 0.85); font: 11px var(--sans); letter-spacing: 0.15em; pointer-events: none; text-shadow: 0 0 5px #f4eee4, 0 0 2px #f4eee4; white-space: nowrap; }
 .hide-province-labels .province-label { display: none; }

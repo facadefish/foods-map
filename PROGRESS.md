@@ -1,5 +1,29 @@
 # 进度 v5
 
+## 白板热修与项目收尾（2026-09-02）
+
+- 白板热修：用户反馈产物地图白板。排查根因=构建产物缺 `maplibre-gl-worker.mjs`/`maplibre-gl-shared.mjs`（按 import.meta.url 推导路径 404→SPA 回退 text/html→module worker MIME 校验失败→style 永不加载）；旧构建同样缺文件，线上 2026-08-22 版本疑似一直白板。修复：`public/vendor/` 补两文件、`main.js` 加 `setWorkerUrl()`、`check_app.mjs` 加 workerAssets 存在性断言（反向验证红→绿）。有头 Chrome 验证 labels=34、atlas 请求=1、console 全零；产物 preview 三视口回归全绿。
+- 交互补做：地图卡片点击空白处收起（`map.on('click')` 判定 + `closeMapCard({restoreFocus})` 不抢焦点），真实浏览器桌面/移动仿真全路径实测。
+- 收尾门禁（全绿）：`node scripts/check_tiles.py` exit=0；`npm run check` exit=0；`npm run build`+`check:dist` exit=0；`git diff --check` exit=0。
+- 文档同步：AGENTS.md/README.md 当前状态更新到当日四轮迭代；AGENTS.md 约定补三条（maplibre 升级同步 vendor、uv 必须 UV_INDEX_URL 前缀、产物验收必须真实浏览器）；BLOCKED.md 白板条目+瓦片轮两条待裁决收口；`.gitignore` 补 `.tmp/dem-cache/`。
+- 发布状态：本地单次提交，未推送、未部署；线上旧构建疑似白板，推送后需验证。
+- 遗留（不阻断）：834/1440 marker 密集重叠；maplibre chunk >500 kB（预期）；glyphs 管线未做；约 118 道菜插画走 fallback（生图提示词在 docs/food-image-prompts.md，领导暂不续生图）；分朝代地图氛围为第三批待启动。
+
+- 理解的目标：578 张地形瓦片（z3–z7）按「纸色 #F4EEE4 底 + hillshade 淡墨（#2F2A28 至多 28%）+ 海面 #DDE2DD 平色」水墨规格重烘，无文字残影；随后撤掉运行时三层洗白补偿（mapStyle paint、style.css:202 canvas filter、:203 米色蒙版），地图直接呈现手卷感。
+- 顺序：任务0 基线（已过：uv sync 正常、瓦片 578、npm run check 绿）→ 任务1 管线拆雷（磁盘缓存+并发+断点续跑）→ 任务2 水墨着色（先 z4 出样再 --force 全量）→ 任务3 check_tiles 校验含反向验证 → 任务4 运行时去补偿+三视口截图。
+- 最大风险：①2026-08-13 三轮重烘超时/OSError 的历史雷，必须靠磁盘缓存+并发拆掉；②水墨参数是领导半托拍板，观感可能返工一轮；③任务书要求 .tmp/dem-cache/ gitignore 掉，但 .gitignore 不在白名单，拟记 BLOCKED.md 待裁决。
+- 让步顺序：视觉贴近设计稿 > 578 张全完成 > 速度。
+
+## 水墨瓦片重烘任务书进度（2026-09-02）
+
+- 任务1 已完成：bake_tiles.py 重写为磁盘缓存（.tmp/dem-cache/，原子 tmp+replace）+ ThreadPoolExecutor workers=6 + 断点续跑（有效瓦片跳过、--force 强制）；踩到 Windows WinError 5（多线程同 key 并发 replace），按 key 加锁修复。验收：z3 首跑 8s 中断缓存 17 张 DEM；续跑 6/6 完成、downloaded=0；--force 重跑 downloaded=0/cache_hit=42、3.1s 完成——中断重跑零重复下载。
+- 任务2 已完成：colorize 替换为 inkwash——陆地 #F4EEE4 平铺，墨 #2F2A28 仅由 hillshade 阴影混入（darkness=(sin48°×255−shade) 归一，上限 28%），>3000m 墨减半，海面 #DDE2DD 平色；hillshade 3×3 邻域算法未动。z4 出样 12/12，人工看图通过（z4/11/6 喜马拉雅淡墨山形、z4/13/6 平原+平色海，无文字）。全量 --force：「计划: 578 张 / 实际: 578 张」，DEM downloaded=722 cache_hit=970，全程约 177 秒，无 ERROR/FAIL。mtime 证据：578/578 张均新于 2026-09-02 11:00。
+- 任务3 已完成：新增 scripts/check_tiles.py（PIL，无新依赖）：断言 578 张、全 WEBP、全 256×256、全可解码；z5 三张抽查中心区均值 RGB≈(225,220,211) 极差<15，非旧绿 (180,200,150)。反向验证：z5/26/12 换坏文件 → exit=1 且两条 [FAIL]（首版抽查段 traceback 已修为优雅报红）；还原后 exit=0 全绿。
+- 任务4 已完成：main.js terrain paint 改 raster-opacity 1.0 并删 saturation/brightness-min（git diff 仅此一行，diff 中其余 main.js 改动为开工前既有 dirty，未触碰）；style.css 删 canvas filter 行与 .map-stage::after 米色蒙版（拍板允许「删除或≤0.15」，取删除）。`npm run build`+`check:dist` 绿；verify_visual_cdp.mjs 三视口首页 A(390×844)/B2(834×900)/B(1440×900) 截图齐，console warn/error=[]、404 资源=[]、overflowX=0。截图：.tmp/visual-acceptance/{A-mobile-390-home,B2-tablet-834-home,B-desktop-1440-home}.png。
+- 重要发现：三视口截图中残留英文地名（Kansu/Tsinghai 等）来源不是 relief 瓦片，而是默认开启的 1820 历史底图 qing-1820.png（opacity 0.22）；对照截图 .tmp/visual-acceptance/B-desktop-1440-home-no-historical.png（屏蔽该 PNG）显示新底图纯纸色+淡墨山脉+可读省界虚线/河流，无英文。已记 BLOCKED.md 待裁决。
+- 收尾门禁（全绿，2026-09-02 复核）：瓦片 578 张；check_tiles exit=0（578/WEBP/256×256/可解码/z5 三张 RGB≈(225,220,211)）；npm run check 绿；npm run build+check:dist 绿。git status 白名单：M=BLOCKED.md/PROGRESS.md/scripts/bake_tiles.py/src/main.js(仅 paint 行)/src/style.css(仅两条规则)，??=scripts/check_tiles.py/.tmp/*；public+tiles 与 dist/tiles 共 578×2 张为本次重烘及 build 复制产物；uv.lock 被 uv sync 改写镜像源后已用 git show 还原 0 diff。未执行任何 git 写操作。
+- 防作弊证据：578/578 张瓦片 mtime 新于 2026-09-02 11:00；反向验证红（exit=1 两条 [FAIL]）→绿（exit=0）输出在上文对话；校验阈值未降、无 skip/|| true。
+
 ## 项目收尾（2026-09-02，文档同步/空间整理/单次提交）
 
 - 文档同步：AGENTS.md 与 README.md 的「当前状态」更新到视觉改版后（自托管字体、中文省名、墨色 marker、分享卡 v2、32 张插画、favicon、brand 素材校验）；BLOCKED.md 的 favicon 条目标记已解决。
@@ -212,3 +236,25 @@
 - 反爬教训：三站点均按速率封 IP（百度验证码、360「访问异常页面」、搜狗403）；并行/高频必挂
 - validator 对策：串行 + 每域名最小间隔 10s + 失败退避重试 2 次（判定规则不变，反爬页标记「验证_百度百科/访问异常页面」也判失败）
 - 分配比例向搜狗倾斜（baidu≤25、360≤25、其余搜狗），迁移动作进行中
+
+## 本轮性能与历史图层任务（2026-09-02）
+- 任务0基线已核对：`npm run check` exit=0；`npm run build` exit=0；构建前后 `dist/assets=40074801 B`、字体=1176、CSS=841767 B、入口 JS=1022658 B，均与任务书一致；`dist/tiles/relief` 578 个且聚合 SHA-256 未变。
+- 理解的目标：只裁剪实际命中字形并仅保留 woff2，拆出 maplibre/qrcode，四类数据并行加载，所有路由历史图层默认关闭且按钮可 toggle，主要功能不变。
+- 顺序：任务1字体裁剪 → 任务2代码分割与数据并行 → 任务3历史图层默认关闭/toggle → 任务4静态与真实浏览器回归。
+- 最大风险：字符集/Unicode range 解析漏字导致字体回退；Vite 8 rolldown 分包配置不生效；历史图层关闭逻辑漏掉明清路由或按钮状态。
+- 任务1已完成：`scripts/prune_fonts.mjs` 读取三份数据、GeoJSON 中文省名、`main.js`/`index.html` 文案及 ASCII/中文标点，解析 400/500/700 CSS 后以实际字符集与 Unicode range 求交，只输出命中切片和 woff2；首次仅筛切片时 CSS=475.78 kB，补上范围交集后通过体积门槛。
+- 任务1验收：`node scripts/prune_fonts.mjs` 输出 `FONT_CHARSET_CODEPOINTS=1245`、`FONT_SLICES_SELECTED=336/606`、`FONT_WOFF2_ONLY=true`，拍板字符串 12 字各为 `:6`；`npm run build` exit=0，`dist/assets=12063022 B`、CSS=224208 B、woff=0、woff2=336，relief 578 个且哈希未变；dist CSS 覆盖断言 12 字全为 `true`。
+- 任务2已完成：qrcode 改为 `downloadShareCard` 内动态 import；foods/media/stories/historical 四个 fetch 在 `Promise.all` 中并行启动，三类可选数据仍可降级；Vite 8 `rolldownOptions.output.codeSplitting.groups` 输出独立 `maplibre-BarM-wOw.js`。
+- 任务2验收：构建 exit=0，JS=4 个 chunk（maplibre=948399 B、入口 `index-B-ulmJA6.js`=51337 B、qrcode 实体 `browser-DRfDIH-w.js`=23478 B、runtime=658 B），入口低于 500 kB；静态断言无入口 qrcode import 且动态 import 存在；assets=12064336 B、CSS=224208 B。
+- 任务3已完成：所有路由 render 时将 `activeHistoricalSlice` 重置为 `null`，移除 dynasty 自动选 1820 和关闭态 `slices[0]` 回退；关闭态显示「历史底图已关闭 / 选择 1820 或 1911 查看约略范围」，按钮仍可用；当前激活切片再次点击会置 null 并走 `removeHistoricalLayers`。
+- 任务3验收：真实浏览器 390×844 初始按钮 `1820=false, 1911=false`、英文残留 `[]`、历史资源未启用、字体 `document.fonts.status=loaded`/Noto Serif+Sans `check=true`、console `[]`；1820 开启后 active/source 可见，再点关闭后 active=false/source hidden；开关截图差异 102913 B。
+- 任务4浏览器部分已完成：`scripts/verify_visual_cdp.mjs` exit=0，A=390、B2=834、B=1440 三视口截图已生成；A/B/B2 404=`[]`，B marker=150 且颜色 `#2f2a28`，各 overflow=0；详情分享卡实际 1200×1600，fonts=336，console warn/error=`[]`。
+
+### 本轮最终收口
+- 最终产物：`dist/assets=12064311 B`（基线 40074801 B），CSS=`224208 B`（基线 841767 B），字体 `336` 个且全为 woff2、woff=`0`；JS=4 chunks，入口 `index-D7hDHNTw.js=51312 B`，`maplibre-BarM-wOw.js=948399 B` 独立，qrcode 实体 `browser-DRfDIH-w.js=23478 B`，runtime=658 B。
+- 字符集终检：`node scripts/prune_fonts.mjs` exit=0，`1245` code points、`336/606` slices、拍板字符串 12 字全覆盖；dist CSS 覆盖断言 12 个 `true`、woff references=`336`。
+- 静态终检：`npm run check` exit=0；`npm run build` exit=0（内含 check/check:dist，输出见本轮对话）；`npm run check:dist` exit=0；`git diff --check` exit=0（仅 LF→CRLF warning，无 whitespace error）。
+- 浏览器终检：最终 `scripts/verify_visual_cdp.mjs` exit=0，A/B2/B 三视口截图已存 `.tmp/visual-acceptance/`；404=`[]`、marker=150、overflow=0、分享卡=1200×1600、fonts=336、console warn/error=`[]`。
+- 最终代码页 toggle：默认 `1820=false,1911=false`、英文残留=`[]`、fonts status=`loaded`、Noto Serif/Sans check=`true`；点击 1820 为 active/source visible，再点为 inactive/source hidden，console=`[]`。
+- 明清页边界复核：最终浏览器访问 `/foods-map/dynasty/ming-qing`，1820/1911 均 `pressed=false`、英文残留=`[]`、关闭态文案正确、console=`[]`。
+- 保护核对：`dist/tiles/relief` 仍 578 个，构建前后聚合 SHA-256=`ab41dd9ac258a03dc039274457be5d6ab4af42f46cd830e95830aee5ebf2ede0`；未修改 protected path、未执行 Git 写操作。

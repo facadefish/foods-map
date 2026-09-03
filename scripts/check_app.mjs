@@ -31,6 +31,10 @@ const brandAssets = ['images/brand/brand-seal.png', 'images/brand/share-card-map
 for (const brandAsset of brandAssets) await access(resolve(assetRoot, brandAsset));
 assert.equal(brandAssets.length, 3, 'the app must ship all 3 brand assets');
 
+// maplibre worker：构建工具不会自动复制，缺了它产物地图整图不渲染（白板）。
+const workerAssets = ['vendor/maplibre-gl-worker.mjs', 'vendor/maplibre-gl-shared.mjs'];
+for (const workerAsset of workerAssets) await access(resolve(assetRoot, workerAsset));
+
 if (process.argv.includes('--dist')) {
   const built = JSON.parse(await readFile('dist/data/foods.json', 'utf8'));
   assert.deepEqual(built, canonical, 'dist/data/foods.json must match data/foods.json');

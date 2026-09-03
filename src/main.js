@@ -1,14 +1,12 @@
 import * as maplibregl from 'maplibre-gl';
-import QRCode from 'qrcode';
-import '@fontsource/noto-serif-sc/400.css';
-import '@fontsource/noto-serif-sc/500.css';
-import '@fontsource/noto-serif-sc/700.css';
-import '@fontsource/noto-sans-sc/400.css';
-import '@fontsource/noto-sans-sc/500.css';
-import '@fontsource/noto-sans-sc/700.css';
+import './fonts.css';
 import './style.css';
 
 const BASE_PATH = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// 构建后 maplibre 按 import.meta.url 推导的 worker 路径不存在（rolldown 不复制该文件），
+// 统一指向 public/vendor 下的显式副本，dev 与产物同路径。升级 maplibre-gl 后需同步这两个文件。
+maplibregl.setWorkerUrl(`${BASE_PATH}/vendor/maplibre-gl-worker.mjs`);
 const FAVORITES_KEY = 'foods-map-favorites';
 const TODAY_TASTE_IDS = ['food-001', 'food-004', 'food-018', 'food-021', 'food-026', 'food-038', 'food-052', 'food-079'];
 const MOBILE_DIRECT_FOOD_IDS = new Set(['food-001', 'food-046', 'food-056', 'food-063', 'food-121']);
@@ -125,11 +123,6 @@ function getFood(id) {
 
 function getHistoricalSlice(id) {
   return state.historicalManifest.slices.find(slice => slice.id === id) || null;
-}
-
-function historicalSliceForDynasty(dynasty = 'all') {
-  const id = dynasty === 'all' || dynasty === '明清' ? 'qing-1820' : null;
-  return id ? getHistoricalSlice(id) : null;
 }
 
 function getFoodStories(food) {
@@ -281,14 +274,11 @@ function mapLegend() {
 
 function renderHistoricalPanel() {
   const slices = state.historicalManifest.slices;
-  const active = getHistoricalSlice(mapState.activeHistoricalSlice) || slices[0] || null;
-  if (!active) {
-    return `<div class="historical-layer-panel is-pending" data-historical-panel><div><p class="eyebrow">HISTORICAL LAYER / 待考</p><strong>当前时期暂无可公开分发的边界数据</strong><small>不画假线；请从资料入口继续核对。</small></div></div>`;
-  }
+  const active = getHistoricalSlice(mapState.activeHistoricalSlice);
   return `<div class="historical-layer-panel" data-historical-panel>
-    <div class="historical-layer-copy"><p class="eyebrow">HISTORICAL LAYER / 历史底图试点</p><strong data-historical-label>${escapeHtml(active.label)}</strong><small data-historical-status>${escapeHtml(active.boundaryStatus)}</small></div>
-    <div class="historical-layer-actions" role="group" aria-label="切换历史时间切片">${slices.map(slice => `<button class="historical-slice-button ${slice.id === active.id ? 'is-active' : ''}" data-action="historical-slice" data-slice-id="${escapeHtml(slice.id)}" type="button" aria-pressed="${slice.id === active.id}">${escapeHtml(slice.period)}</button>`).join('')}</div>
-    <a class="historical-source-link" data-historical-source href="${escapeHtml(active.sourceUrl)}" target="_blank" rel="noopener">${escapeHtml(active.sourceTitle)} ↗</a>
+    <div class="historical-layer-copy"><p class="eyebrow">HISTORICAL LAYER / 历史底图试点</p><strong data-historical-label>${escapeHtml(active?.label || '历史底图已关闭')}</strong><small data-historical-status>${escapeHtml(active?.boundaryStatus || '选择 1820 或 1911 查看约略范围')}</small></div>
+    <div class="historical-layer-actions" role="group" aria-label="切换历史时间切片">${slices.map(slice => `<button class="historical-slice-button ${slice.id === active?.id ? 'is-active' : ''}" data-action="historical-slice" data-slice-id="${escapeHtml(slice.id)}" type="button" aria-pressed="${slice.id === active?.id}">${escapeHtml(slice.period)}</button>`).join('')}</div>
+    <a class="historical-source-link" data-historical-source${active ? ` href="${escapeHtml(active.sourceUrl)}"` : ''} target="_blank" rel="noopener"${active ? '' : ' hidden'}>${active ? `${escapeHtml(active.sourceTitle)} ↗` : ''}</a>
   </div>`;
 }
 
@@ -495,7 +485,7 @@ function mapStyle() {
       atlasLines: { type: 'geojson', data: `${BASE_PATH}/map/china-atlas-lines.geojson` },
     },
     layers: [
-      { id: 'terrain-layer', type: 'raster', source: 'terrain', paint: { 'raster-opacity': 0.38, 'raster-saturation': -0.25, 'raster-brightness-min': 0.42 } },
+      { id: 'terrain-layer', type: 'raster', source: 'terrain', paint: { 'raster-opacity': 1.0 } },
       { id: 'atlas-boundary', type: 'line', source: 'atlasLines', filter: ['==', ['get', 'kind'], 'boundary'], paint: { 'line-color': '#786b5b', 'line-width': 1.5, 'line-opacity': 0.7, 'line-dasharray': [2, 1.5] } },
       { id: 'atlas-boundary-labels', type: 'symbol', source: 'atlasLines', minzoom: 3.8, filter: ['==', ['get', 'kind'], 'boundary'], layout: { 'text-field': ['get', 'shapeNameZh'], 'text-size': 11, 'text-font': ['Open Sans Regular'], 'text-allow-overlap': false }, paint: { 'text-color': '#524a41', 'text-halo-color': '#f4eee4', 'text-halo-width': 1.2, 'text-opacity': 0.85 } },
       { id: 'atlas-rivers', type: 'line', source: 'atlasLines', filter: ['==', ['get', 'kind'], 'river'], paint: { 'line-color': '#466b78', 'line-width': 2, 'line-opacity': 0.78 } },
@@ -511,8 +501,8 @@ function updateHistoricalPanel(slice) {
   const status = panel.querySelector('[data-historical-status]');
   const source = panel.querySelector('[data-historical-source]');
   panel.classList.toggle('is-pending', !slice);
-  if (label) label.textContent = slice ? slice.label : '当前时期暂无可公开分发的边界数据';
-  if (status) status.textContent = slice ? slice.boundaryStatus : '不画假线；请从资料入口继续核对。';
+  if (label) label.textContent = slice ? slice.label : '历史底图已关闭';
+  if (status) status.textContent = slice ? slice.boundaryStatus : '选择 1820 或 1911 查看约略范围';
   if (source) {
     source.hidden = !slice;
     if (slice) {
@@ -586,6 +576,12 @@ function initMap(containerId, foods, focus = null) {
     requestAnimationFrame(() => requestAnimationFrame(layoutMobileMarkers));
   });
   map.on('move', positionMapCard);
+  // 点击地图空白处收起详情卡片。marker 点击也会冒泡触发本事件，但 document 委托的
+  // showMapCard 在其后执行，所以"点另一个 marker 换卡片"不受影响；拖拽超过容差不触发 click。
+  map.on('click', () => {
+    const card = document.getElementById('map-detail-card');
+    if (card && !card.hidden) closeMapCard({ restoreFocus: false });
+  });
   map.on('resize', () => {
     positionMapCard();
     layoutMobileMarkers();
@@ -804,13 +800,14 @@ function positionMapCard() {
   card.style.bottom = 'auto';
 }
 
-function closeMapCard() {
+// restoreFocus 仅用于键盘/Escape 等需要归还焦点的场景；点击地图空白收起时不抢焦点。
+function closeMapCard({ restoreFocus = true } = {}) {
   const card = document.getElementById('map-detail-card');
   if (card) card.hidden = true;
   document.querySelector('.mobile-bottom-sheet')?.classList.remove('is-detail-open');
   mapState.selectedFoodId = null;
   mapState.markers.forEach(marker => marker.getElement()?.classList.remove('is-selected'));
-  if (mapState.lastFocusedElement?.isConnected) mapState.lastFocusedElement.focus();
+  if (restoreFocus && mapState.lastFocusedElement?.isConnected) mapState.lastFocusedElement.focus();
   mapState.lastFocusedElement = null;
 }
 
@@ -1058,6 +1055,7 @@ async function downloadShareCard(food) {
   ctx.fillText('以食为脉，漫游山河', 88, 1456);
   // 右下角二维码：扫码直达该美食详情页
   const detailUrl = `${window.location.origin}${appUrl(`/food/${food.id}`)}`;
+  const { default: QRCode } = await import('qrcode');
   const qrDataUrl = await QRCode.toDataURL(detailUrl, { width: 300, margin: 1, errorCorrectionLevel: 'M', color: { dark: '#2f2a28', light: '#f4eee4' } });
   const qrImage = await loadImage(qrDataUrl);
   if (qrImage) ctx.drawImage(qrImage, 952, 1360, 150, 150);
@@ -1143,17 +1141,16 @@ function handleClick(event) {
     case 'open-food':
       if (food) navigate(`/food/${food.id}`);
       break;
-    case 'dynasty-filter':
-      mapState.activeDynasty = action.dataset.dynasty;
-      document.querySelectorAll('[data-action="dynasty-filter"]').forEach(button => button.classList.toggle('is-active', button.dataset.dynasty === mapState.activeDynasty));
-      addFoodMarkers(filteredFoods(mapState.activeDynasty));
-      mapState.activeHistoricalSlice = historicalSliceForDynasty(mapState.activeDynasty)?.id || null;
-      setHistoricalLayer();
-      closeMapCard();
-      break;
-    case 'historical-slice':
-      mapState.activeHistoricalSlice = action.dataset.sliceId;
-      setHistoricalLayer();
+      case 'dynasty-filter':
+        mapState.activeDynasty = action.dataset.dynasty;
+        document.querySelectorAll('[data-action="dynasty-filter"]').forEach(button => button.classList.toggle('is-active', button.dataset.dynasty === mapState.activeDynasty));
+        addFoodMarkers(filteredFoods(mapState.activeDynasty));
+        setHistoricalLayer();
+        closeMapCard();
+        break;
+      case 'historical-slice':
+        mapState.activeHistoricalSlice = mapState.activeHistoricalSlice === action.dataset.sliceId ? null : action.dataset.sliceId;
+        setHistoricalLayer();
       break;
     case 'toggle-favorite':
       if (food) toggleFavorite(food);
@@ -1200,9 +1197,7 @@ async function render() {
   clearRouteTransientUi();
   destroyMap();
   const route = getRoute();
-  const routeFood = route.type === 'food' ? getFood(route.id) : null;
-  const routeDynasty = route.type === 'dynasty' ? getDynasty(route.slug)?.name : routeFood?.dynasty || 'all';
-  mapState.activeHistoricalSlice = historicalSliceForDynasty(routeDynasty)?.id || null;
+  mapState.activeHistoricalSlice = null;
   let markup;
   if (route.type === 'home') markup = renderMapPage();
   else if (route.type === 'dynasty-index') markup = renderDynastyIndex();
@@ -1227,21 +1222,19 @@ async function render() {
 async function bootstrap() {
   renderLoading();
   try {
-    const foodsResponse = await fetch(`${BASE_PATH}/data/foods.json`);
+    const safeJson = response => response?.ok ? response.json().catch(() => null) : Promise.resolve(null);
+    const [foodsResponse, mediaResponse, storiesResponse, historicalResponse] = await Promise.all([
+      fetch(`${BASE_PATH}/data/foods.json`),
+      fetch(`${BASE_PATH}/data/food-images.json`).catch(() => null),
+      fetch(`${BASE_PATH}/data/food-stories.json`).catch(() => null),
+      fetch(`${BASE_PATH}/map/historical/index.json`).catch(() => null),
+    ]);
     if (!foodsResponse.ok) throw new Error(`foods HTTP ${foodsResponse.status}`);
     state.foods = await foodsResponse.json();
-    try {
-      const mediaResponse = await fetch(`${BASE_PATH}/data/food-images.json`);
-      if (mediaResponse.ok) state.media = await mediaResponse.json();
-    } catch {}
-    try {
-      const storiesResponse = await fetch(`${BASE_PATH}/data/food-stories.json`);
-      if (storiesResponse.ok) state.stories = (await storiesResponse.json()).stories || [];
-    } catch {}
-    try {
-      const historicalResponse = await fetch(`${BASE_PATH}/map/historical/index.json`);
-      if (historicalResponse.ok) state.historicalManifest = await historicalResponse.json();
-    } catch {}
+    const [media, stories, historical] = await Promise.all([safeJson(mediaResponse), safeJson(storiesResponse), safeJson(historicalResponse)]);
+    if (media) state.media = media;
+    if (stories) state.stories = stories.stories || [];
+    if (historical) state.historicalManifest = historical;
     state.foodById = new Map(state.foods.map(food => [food.id, food]));
     state.favorites = loadFavorites();
     render();

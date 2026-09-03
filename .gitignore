@@ -15,3 +15,6 @@ scripts/__pycache__/
 .tmp/uv-python/
 .tmp/geoboundaries-*.geojson
 .tmp/ne-rivers*.geojson
+
+# DEM 磁盘缓存（重烘地形瓦片用，体量大、可重建）
+.tmp/dem-cache/

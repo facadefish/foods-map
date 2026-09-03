@@ -1,5 +1,18 @@
 # 阻断记录
 
+## 白板热修与收尾（2026-09-02）
+
+- **产物地图白板（已修）**：根因为构建产物从未包含 maplibre worker 文件——运行时按 `import.meta.url` 推导的 `assets/maplibre-gl-worker.mjs` 返回 404（SPA 回退成 text/html），module worker MIME 校验失败导致 style 永不加载。修复：`public/vendor/` 放 worker+shared 两个文件，`main.js` 用 `maplibregl.setWorkerUrl()` 指向，`check_app.mjs` 加存在性断言（红→绿已反向验证）。**旧构建同样缺这两个文件，线上 2026-08-22 版本疑似一直白板，待推送后验证。**
+- 教训已固化到 AGENTS.md 约定：升级 maplibre-gl 必须同步 `public/vendor/`；产物验收必须跑真实浏览器（dev 通过 ≠ 产物通过）。
+- 当前阻塞：无。
+
+## 水墨瓦片重烘任务书待裁决（2026-09-02，已收口）
+
+- ~~**「英文残影」真凶不是 relief 瓦片**~~（已解决 2026-09-02）：残留英文地名（Kansu/Tsinghai 等威妥玛拼写）实为默认开启的 1820 历史底图 `qing-1820.png`；性能与历史图层批次已将所有路由历史图层默认关闭、按钮可 toggle，默认视图无英文。
+- ~~**`.tmp/dem-cache/` 未能 gitignore**~~（已解决 2026-09-02）：`.gitignore` 已补 `.tmp/dem-cache/` 条目。
+- **uv.lock 被 `uv sync` 改写后已还原**（2026-09-02 固化规则）：本机全局 UV_INDEX_URL 指向清华镜像，`uv sync` 会把 lock 里 pypi.org 源 URL 改成 tuna 镜像；已还原为 0 diff，并在 AGENTS.md 约定「跑 uv 必须前缀 `UV_INDEX_URL=https://pypi.org/simple`」。
+- 顺手活（未动手）：834/1440 视口 marker 密集重叠；构建的 maplibre 独立 chunk >500 kB 属预期（入口约 51 kB）。
+
 ## 收尾任务书（2026-09-02，favicon/brand素材校验/视觉回归）
 
 - 本轮新增阻断：无。
@@ -55,3 +68,9 @@
 - ~~2026-08-13：`gh --version` 检查因 `C:\Users\xushe\AppData\Roaming\GitHub CLI\config.yml` Access is denied 失败；尚未推送或宣称工作流成功。~~（已解决：2026-08-22 `gh auth status` 登录正常，master 已推送，Actions run 32562718305 成功，线上冒烟通过。）
 - 2026-08-13：地形全量重烘第1轮因 uv 下载依赖超时未进入脚本；第2轮直接使用工作区 Python 运行约10分钟后未完成并退出，故本轮没有足够证据证明578张均由邻域算法重生成；保留现有578张有效瓦片，视觉地形验收仍阻断。
 - 2026-08-13：地形第3轮向量化后仍在10分钟上限内超时；日志显示部分目标写盘报 `OSError: [Errno 22] Invalid argument`。当前 public/dist 机器检查仍为578张、0坏、WEBP、256×256，但不能证明全量新算法完成，且 z6/z7视觉接缝/伪影未验收。
+
+## 本轮性能与历史图层任务（2026-09-02）
+
+- 当前阻断：无。字体裁剪、分包、并行加载、历史图层默认关闭/toggle、静态门禁和规定浏览器路径均已完成。
+- 保留待裁决：834/1440 marker 密集重叠、无 glyphs 管线导致的 symbol 文本层限制，均为顺手项，本轮未修改。
+- 构建仍会提示 maplibre 独立 chunk 大于 500 kB；任务验收约束的是入口 JS ≤500 kB，入口实测约 51 kB，因此不阻断本轮。
