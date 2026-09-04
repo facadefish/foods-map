@@ -1,5 +1,12 @@
 # 进度 v5
 
+## 第三批验收与收尾（2026-09-03）
+
+- 管理者复验：明卷全部亲手复跑——check_tiles/check/stories/build+check:dist/diff --check 全 exit=0；verify_visual_cdp 亲跑一遍，14 组 terrain paint 断言（首页 6 筛选+回全部、6 朝代路由、离开朝代页恢复默认）全过，console warn/error=[]，先秦/明清地图区截图字节差 241609。暗卷：产物 bundle 无 __foodsMap（DEV-gated）、git 中 public/tiles 零变更、验收脚本无 skip/|| true。
+- 领导人工验收：六朝代页面观感通过；dev 服务已停。
+- 环境事故记录：验收后 node_modules 曾被未知操作掏空到 5 个包且三个残留 vite 进程（PID 10244/50396/7340）锁定 rolldown 原生 binding 致 npm ci 首次失败；结束三进程后 npm ci 恢复（60 包），门禁复跑仍全绿。
+- 发布状态：本批随收尾单次提交，仍未推送、未部署；线上 8-22 旧构建疑似白板待推送后验证。
+
 ## 白板热修与项目收尾（2026-09-02）
 
 - 白板热修：用户反馈产物地图白板。排查根因=构建产物缺 `maplibre-gl-worker.mjs`/`maplibre-gl-shared.mjs`（按 import.meta.url 推导路径 404→SPA 回退 text/html→module worker MIME 校验失败→style 永不加载）；旧构建同样缺文件，线上 2026-08-22 版本疑似一直白板。修复：`public/vendor/` 补两文件、`main.js` 加 `setWorkerUrl()`、`check_app.mjs` 加 workerAssets 存在性断言（反向验证红→绿）。有头 Chrome 验证 labels=34、atlas 请求=1、console 全零；产物 preview 三视口回归全绿。
@@ -258,3 +265,17 @@
 - 最终代码页 toggle：默认 `1820=false,1911=false`、英文残留=`[]`、fonts status=`loaded`、Noto Serif/Sans check=`true`；点击 1820 为 active/source visible，再点为 inactive/source hidden，console=`[]`。
 - 明清页边界复核：最终浏览器访问 `/foods-map/dynasty/ming-qing`，1820/1911 均 `pressed=false`、英文残留=`[]`、关闭态文案正确、console=`[]`。
 - 保护核对：`dist/tiles/relief` 仍 578 个，构建前后聚合 SHA-256=`ab41dd9ac258a03dc039274457be5d6ab4af42f46cd830e95830aee5ebf2ede0`；未修改 protected path、未执行 Git 写操作。
+
+## 第三批任务书：分朝代地图氛围（2026-09-03 开工回执）
+- 目标：仅在运行时按六朝代切换 terrain-layer 的克制水墨色调，覆盖朝代路由与首页 dynasty-filter，并在全部/离开朝代页恢复默认。
+- 顺序：五项基线门禁 → 记录瓦片哈希 → main.js 最小实现 → 六朝代真实浏览器断言/截图 → 全部门禁与产物复核。
+- 前提核验：check_tiles、check、food stories、build/check:dist、verify_visual_cdp 均 exit=0；首页三视口 console warn/error=[]。
+- 瓦片保护基线：public/tiles/relief 578 张，聚合 SHA-256=`8ba9b747841460563945b895a75dfa92153e165c3a18a7c1a128df225cd416db`。
+- 最大风险：SPA 路由重建地图的异步时序导致调色未落到已加载 terrain-layer，或幅度超出设计约束；将用 getPaintProperty 与截图差异双重验证。
+
+## 第三批任务书：验收收口（2026-09-03）
+- 实现：`src/main.js` 新增六朝代 terrain paint 表与统一应用函数，覆盖 dynasty 路由、首页六项筛选、全部恢复和离开朝代页恢复默认；历史图层开关未改。
+- 浏览器：`scripts/verify_visual_cdp.mjs` exit=0；六路由/六筛选 paint 断言全过，三视口首页 404=`[]`、overflow=`0`，console warn/error=`[]`。
+- 视觉：先秦与明清 `.map-stage` 截图字节差异 `241609`；分享卡仍为 `1200×1600`；默认 paint 为 opacity=1、其余调色值全为默认。
+- 静态门禁：check_tiles、check、food stories、build（含 check:dist）、git diff --check 均 exit=0；构建保留既有 chunk >500 kB warning。
+- 保护与范围：瓦片 578 张聚合 SHA-256 仍为 `8ba9b747841460563945b895a75dfa92153e165c3a18a7c1a128df225cd416db`，protected-diff=[]；本轮仅改 main.js、验收脚本、PROGRESS 和 dist，未提交/推送。

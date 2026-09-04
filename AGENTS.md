@@ -29,7 +29,7 @@
 
 v2.0 P1、历史底图/古今美食故事试点、视觉氛围改版和 2026-09-02 的交互/瓦片/性能/热修四轮迭代均在本地完成（本轮改动提交后未推送、未部署）。视觉改版包含：自托管 Noto Serif/Sans SC 中文字体、中文省名标签（maplibre 无 glyphs 时 symbol 层不渲染，实际用 DOM marker，见 `BLOCKED.md`）、墨色 marker、分享卡 v2（纸色墨纹底+印章+二维码）、移动端收起态 sheet 压缩、32 张统一风格美食插画、favicon 和品牌素材存在性校验。
 
-09-02 新增四块：①地图卡片支持点击空白处收起（含焦点不抢回细节）；②578 张地形瓦片按水墨规格重烘（纸色 #F4EEE4 + 淡墨 hillshade + 平色海面），运行时洗白补偿全部撤除，瓦片 23MB→12MB，「英文残影」真凶查明为 1820 历史图层威妥玛拼音；③性能瘦身：字体按字符集裁剪（336/606 切片、woff2-only）、maplibre 独立 chunk、qrcode 动态 import、四个数据 fetch 并行——产物 assets 40MB→12MB、CSS 842KB→224KB、入口 JS 约 51KB；④历史图层所有路由默认关闭、按钮可 toggle。热修：构建产物缺 maplibre worker 文件导致地图白板（旧构建同样坏），已补 `public/vendor/` 并在 `scripts/check_app.mjs` 加存在性门禁。
+09-02 新增四块：①地图卡片支持点击空白处收起（含焦点不抢回细节）；②578 张地形瓦片按水墨规格重烘（纸色 #F4EEE4 + 淡墨 hillshade + 平色海面），运行时洗白补偿全部撤除，瓦片 23MB→12MB，「英文残影」真凶查明为 1820 历史图层威妥玛拼音；③性能瘦身：字体按字符集裁剪（336/606 切片、woff2-only）、maplibre 独立 chunk、qrcode 动态 import、四个数据 fetch 并行——产物 assets 40MB→12MB、CSS 842KB→224KB、入口 JS 约 51KB；④历史图层所有路由默认关闭、按钮可 toggle。热修：构建产物缺 maplibre worker 文件导致地图白板（旧构建同样坏），已补 `public/vendor/` 并在 `scripts/check_app.mjs` 加存在性门禁。09-03 第三批：分朝代地图氛围——`main.js` 的 `DYNASTY_TERRAIN_PAINT` 表对 terrain-layer 按朝代小幅调色（saturation [-0.48,-0.16]、hue-rotate ≤16°），朝代路由与首页筛选双路径即时切换、回「全部」/离页恢复默认；真实浏览器 14 组 getPaintProperty 断言全过，已经领导人工验收。
 
 - 已通过：`node scripts/check_tiles.py`、`npm run check`、`node scripts/check_food_stories.mjs`、`npm run build`、`npm run check:dist`、`git diff --check`；390×844、834×900、1440×900 真实浏览器规定路径 console warn/error 为 0，产物 preview 三视口回归通过。
 - 图片：`data/food-images.json` manifest 覆盖 32 道菜，其余走 fallback；续批生图提示词在 `docs/food-image-prompts.md`。

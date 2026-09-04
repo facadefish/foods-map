@@ -29,6 +29,24 @@ const DYNASTY_YEARS = {
   明清: '1368 — 1912年',
 };
 
+const DEFAULT_TERRAIN_PAINT = {
+  'raster-opacity': 1.0,
+  'raster-saturation': 0,
+  'raster-contrast': 0,
+  'raster-brightness-min': 0,
+  'raster-brightness-max': 1,
+  'raster-hue-rotate': 0,
+};
+
+const DYNASTY_TERRAIN_PAINT = {
+  先秦: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.36, 'raster-contrast': -0.04, 'raster-brightness-min': 0.02, 'raster-brightness-max': 0.95, 'raster-hue-rotate': -14 },
+  秦汉: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.22, 'raster-contrast': 0.04, 'raster-brightness-min': 0, 'raster-brightness-max': 0.98, 'raster-hue-rotate': 8 },
+  魏晋南北朝: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.48, 'raster-contrast': -0.02, 'raster-brightness-min': 0.03, 'raster-brightness-max': 0.94, 'raster-hue-rotate': -7 },
+  隋唐: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.16, 'raster-contrast': 0.06, 'raster-brightness-min': 0, 'raster-brightness-max': 0.99, 'raster-hue-rotate': 12 },
+  宋元: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.28, 'raster-contrast': 0.02, 'raster-brightness-min': 0.01, 'raster-brightness-max': 0.97, 'raster-hue-rotate': 3 },
+  明清: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.40, 'raster-contrast': 0.03, 'raster-brightness-min': 0.025, 'raster-brightness-max': 0.95, 'raster-hue-rotate': 16 },
+};
+
 const PROVINCE_SLUGS = {
   安徽: 'anhui', 澳门: 'aomen', 北京: 'beijing', 重庆: 'chongqing', 福建: 'fujian', 甘肃: 'gansu',
   广东: 'guangdong', 广西: 'guangxi', 贵州: 'guizhou', 海南: 'hainan', 河北: 'hebei', 河南: 'henan',
@@ -477,6 +495,12 @@ function getTodayFood() {
   return candidates[day % candidates.length];
 }
 
+function applyDynastyTerrain(map, dynasty = 'all') {
+  if (!map || !map.isStyleLoaded() || !map.getLayer('terrain-layer')) return;
+  const paint = DYNASTY_TERRAIN_PAINT[dynasty] || DEFAULT_TERRAIN_PAINT;
+  Object.entries(paint).forEach(([property, value]) => map.setPaintProperty('terrain-layer', property, value));
+}
+
 function mapStyle() {
   return {
     version: 8,
@@ -550,7 +574,7 @@ function setHistoricalLayer() {
   if (map.getLayer('atlas-boundary-labels')) map.setPaintProperty('atlas-boundary-labels', 'text-opacity', 0.2);
 }
 
-function initMap(containerId, foods, focus = null) {
+function initMap(containerId, foods, focus = null, dynasty = 'all') {
   const container = document.getElementById(containerId);
   if (!container) return;
   const center = focus ? [focus.lng, focus.lat] : [104, 35];
@@ -558,6 +582,7 @@ function initMap(containerId, foods, focus = null) {
   mapState.map = new maplibregl.Map({ container, style: mapStyle(), center, zoom: focus ? 5.5 : compactMap ? 2.9 : 4.2, minZoom: 2.5, maxZoom: 7, localIdeographFontFamily: 'Noto Sans SC' });
   mapState.map.addControl(new maplibregl.NavigationControl(), 'top-right');
   const map = mapState.map;
+  if (import.meta.env.DEV) window.__foodsMap = map;
   const resizeMap = () => {
     if (mapState.map !== map || !container.isConnected) return;
     map.resize();
@@ -571,6 +596,7 @@ function initMap(containerId, foods, focus = null) {
   map.on('moveend', layoutMobileMarkers);
   map.on('zoomend', layoutMobileMarkers);
   map.on('load', () => {
+    applyDynastyTerrain(map, dynasty === 'all' ? mapState.activeDynasty : dynasty);
     setHistoricalLayer();
     addProvinceLabels(map, container);
     requestAnimationFrame(() => requestAnimationFrame(layoutMobileMarkers));
@@ -817,6 +843,7 @@ function destroyMap() {
   mapState.markers.forEach(marker => marker.remove());
   mapState.markers = [];
   mapState.markerTargets = [];
+  if (import.meta.env.DEV) window.__foodsMap = null;
   if (mapState.map) mapState.map.remove();
   mapState.map = null;
   mapState.selectedFoodId = null;
@@ -1145,6 +1172,7 @@ function handleClick(event) {
         mapState.activeDynasty = action.dataset.dynasty;
         document.querySelectorAll('[data-action="dynasty-filter"]').forEach(button => button.classList.toggle('is-active', button.dataset.dynasty === mapState.activeDynasty));
         addFoodMarkers(filteredFoods(mapState.activeDynasty));
+        applyDynastyTerrain(mapState.map, mapState.activeDynasty);
         setHistoricalLayer();
         closeMapCard();
         break;
@@ -1215,7 +1243,7 @@ async function render() {
     markup = food ? renderFoodPage(food) : renderNotFound();
   } else markup = renderNotFound();
   document.getElementById('app').innerHTML = markup;
-  const mapTarget = route.type === 'home' ? ['map', filteredFoods()] : route.type === 'dynasty' && getDynasty(route.slug) ? ['dynasty-map', filteredFoods(getDynasty(route.slug).name)] : route.type === 'province' && getProvince(route.slug) ? ['province-map', filteredFoods('all', getProvince(route.slug))] : route.type === 'food' && getFood(route.id) ? ['food-map', [getFood(route.id)], getFood(route.id).origin] : null;
+  const mapTarget = route.type === 'home' ? ['map', filteredFoods(), null, 'all'] : route.type === 'dynasty' && getDynasty(route.slug) ? ['dynasty-map', filteredFoods(getDynasty(route.slug).name), null, getDynasty(route.slug).name] : route.type === 'province' && getProvince(route.slug) ? ['province-map', filteredFoods('all', getProvince(route.slug))] : route.type === 'food' && getFood(route.id) ? ['food-map', [getFood(route.id)], getFood(route.id).origin] : null;
   if (mapTarget) initMap(...mapTarget);
 }
 

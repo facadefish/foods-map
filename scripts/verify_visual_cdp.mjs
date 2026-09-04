@@ -1,6 +1,6 @@
 // 视觉验收：用本机 Chrome headless + CDP（Node 内置 WebSocket，无新依赖）。
 // 场景：A 移动端 390×844 首页（sheet 收起态）；B 桌面 1440×900 首页（中文标签/纸色/墨色 marker）；
-//       B2 平板 834×900 首页；C 详情页 food-020（含新插画）+分享卡真实生成（字体+二维码）。
+//       B2 平板 834×900 首页；D 六朝代 terrain paint / 地图区截图；C 详情页 food-020（含新插画）+分享卡真实生成（字体+二维码）。
 // 运行：node scripts/verify_visual_cdp.mjs
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
@@ -10,6 +10,23 @@ import { fileURLToPath } from 'node:url';
 const BASE = process.env.FOODS_BASE || 'http://127.0.0.1:5173/foods-map';
 const OUT_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '.tmp', 'visual-acceptance');
 const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+const DEFAULT_TERRAIN_PAINT = {
+  'raster-opacity': 1.0,
+  'raster-saturation': 0,
+  'raster-contrast': 0,
+  'raster-brightness-min': 0,
+  'raster-brightness-max': 1,
+  'raster-hue-rotate': 0,
+};
+const DYNASTY_TERRAIN_PAINT = {
+  先秦: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.36, 'raster-contrast': -0.04, 'raster-brightness-min': 0.02, 'raster-brightness-max': 0.95, 'raster-hue-rotate': -14 },
+  秦汉: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.22, 'raster-contrast': 0.04, 'raster-brightness-min': 0, 'raster-brightness-max': 0.98, 'raster-hue-rotate': 8 },
+  魏晋南北朝: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.48, 'raster-contrast': -0.02, 'raster-brightness-min': 0.03, 'raster-brightness-max': 0.94, 'raster-hue-rotate': -7 },
+  隋唐: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.16, 'raster-contrast': 0.06, 'raster-brightness-min': 0, 'raster-brightness-max': 0.99, 'raster-hue-rotate': 12 },
+  宋元: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.28, 'raster-contrast': 0.02, 'raster-brightness-min': 0.01, 'raster-brightness-max': 0.97, 'raster-hue-rotate': 3 },
+  明清: { ...DEFAULT_TERRAIN_PAINT, 'raster-saturation': -0.40, 'raster-contrast': 0.03, 'raster-brightness-min': 0.025, 'raster-brightness-max': 0.95, 'raster-hue-rotate': 16 },
+};
+const TERRAIN_PROPERTIES = Object.keys(DEFAULT_TERRAIN_PAINT);
 
 fs.mkdirSync(OUT_DIR, { recursive: true });
 
@@ -73,10 +90,38 @@ async function shot(name) {
   fs.writeFileSync(file, Buffer.from(data, 'base64'));
   console.log('screenshot:', file);
 }
+async function shotElement(name, selector) {
+  const box = await evalJs(`(() => {
+    const element = document.querySelector(${JSON.stringify(selector)});
+    if (!element) return null;
+    const rect = element.getBoundingClientRect();
+    return { x: rect.x, y: rect.y, width: rect.width, height: rect.height };
+  })()`);
+  if (!box || box.width <= 0 || box.height <= 0) throw new Error(`screenshot target unavailable: ${selector}`);
+  const { data } = await send('Page.captureScreenshot', { format: 'png', clip: { ...box, scale: 1 } }, sessionId);
+  const file = path.join(OUT_DIR, name);
+  fs.writeFileSync(file, Buffer.from(data, 'base64'));
+  console.log('screenshot:', file);
+  return file;
+}
 async function evalJs(expression) {
   const result = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true }, sessionId);
   if (result.exceptionDetails) throw new Error(JSON.stringify(result.exceptionDetails).slice(0, 500));
   return result.result.value;
+}
+async function readTerrainPaint() {
+  return evalJs(`(() => {
+    const map = window.__foodsMap;
+    if (!map || !map.isStyleLoaded()) throw new Error('terrain map is not ready');
+    return Object.fromEntries(${JSON.stringify(TERRAIN_PROPERTIES)}.map(property => [property, map.getPaintProperty('terrain-layer', property)]));
+  })()`);
+}
+async function assertTerrainPaint(label, expected) {
+  const actual = await readTerrainPaint();
+  for (const property of TERRAIN_PROPERTIES) {
+    if (actual[property] !== expected[property]) throw new Error(`${label} ${property}: expected ${expected[property]}, got ${actual[property]}`);
+  }
+  console.log(`${label} terrain paint:`, JSON.stringify(actual));
 }
 
 // A. 移动端首页：sheet 收起态
@@ -132,6 +177,46 @@ console.log('B2 metrics:', JSON.stringify(await evalJs(`(() => ({
   overflowX: document.documentElement.scrollWidth - document.documentElement.clientWidth,
 }))()`)));
 await shot('B2-tablet-834-home.png');
+
+// D1. 首页朝代筛选：即时调色，选回“全部”恢复默认
+await openPage(`${BASE}/`, 1440, 900, false);
+for (const name of Object.keys(DYNASTY_TERRAIN_PAINT)) {
+  await evalJs(`document.querySelector('[data-action="dynasty-filter"][data-dynasty=${JSON.stringify(name)}]').click()`);
+  await new Promise(resolve => setTimeout(resolve, 300));
+  await assertTerrainPaint(`home ${name} filter`, DYNASTY_TERRAIN_PAINT[name]);
+}
+await evalJs(`document.querySelector('[data-action="dynasty-filter"][data-dynasty="all"]').click()`);
+await new Promise(resolve => setTimeout(resolve, 500));
+await assertTerrainPaint('home all filter', DEFAULT_TERRAIN_PAINT);
+
+// D2. 六个朝代路由：逐页断言实际 Map paint，并保存地图区截图
+const dynastyRoutes = [
+  ['xian-qin', '先秦'],
+  ['qin-han', '秦汉'],
+  ['wei-jin-nan-bei', '魏晋南北朝'],
+  ['sui-tang', '隋唐'],
+  ['song-yuan', '宋元'],
+  ['ming-qing', '明清'],
+];
+const dynastyShots = {};
+for (const [slug, name] of dynastyRoutes) {
+  await openPage(`${BASE}/dynasty/${slug}`, 1440, 900, false);
+  await assertTerrainPaint(`dynasty ${name}`, DYNASTY_TERRAIN_PAINT[name]);
+  dynastyShots[name] = await shotElement(`D-dynasty-${slug}-map.png`, '.map-stage');
+}
+const xianQinMap = fs.readFileSync(dynastyShots.先秦);
+const mingQingMap = fs.readFileSync(dynastyShots.明清);
+let differentBytes = Math.abs(xianQinMap.length - mingQingMap.length);
+for (let index = 0; index < Math.min(xianQinMap.length, mingQingMap.length); index += 1) {
+  if (xianQinMap[index] !== mingQingMap[index]) differentBytes += 1;
+}
+if (differentBytes === 0) throw new Error('先秦与明清地图区截图字节完全相同');
+console.log('dynasty map screenshot byte difference:', differentBytes);
+
+// D3. 离开朝代页：新首页地图恢复默认 paint
+await evalJs(`document.querySelector('.brand-lockup').click()`);
+await new Promise(resolve => setTimeout(resolve, 4500));
+await assertTerrainPaint('leave dynasty page', DEFAULT_TERRAIN_PAINT);
 
 // C. 详情页 food-020（松鼠鳜鱼，含新插画）：页面截图 + 分享卡真实生成
 await openPage(`${BASE}/food/food-020`, 1440, 900, false);
