@@ -2,7 +2,7 @@
 
 版本 v0.1（2026-07-27）｜状态：历史实施计划
 
-> 本计划保留早期 M0–M4 里程碑和 Phase 2 入口。当前 v2.0 P1 的设计与实现状态以 `README.md`、`docs/design/README.md` 和 `PROGRESS.md` 为准；早期设计规格 `docs/design.md` 已被 v2.0 取代。
+> 本计划保留早期 M0–M4 里程碑和 Phase 2 入口。当前食味山河的设计与实现状态以 `README.md`、`docs/design/README.md` 和 `PROGRESS.md` 为准；早期设计规格 `docs/design.md` 已被 v2.0 取代。
 
 ## 里程碑
 

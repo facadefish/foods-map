@@ -1,0 +1,314 @@
+{
+  "foods": 150,
+  "uniqueCoordinates": 77,
+  "dynasties": {
+    "明清": 110,
+    "宋元": 15,
+    "隋唐": 6,
+    "魏晋南北朝": 5,
+    "秦汉": 7,
+    "先秦": 7
+  },
+  "sourceHosts": {
+    "baike.sogou.com": 38,
+    "baike.so.com": 30,
+    "m.baike.so.com": 30,
+    "wapbaike.baidu.com": 52
+  },
+  "stories": [
+    {
+      "foodId": "food-022",
+      "grade": "A",
+      "statement": "苏轼《猪肉颂》直接写黄州猪肉的价格、火候和水量；这是北宋黄州猪肉烹煮文字，不是“东坡肉”这一菜名的直接证据，也不证明杭州现代菜谱沿袭该方。",
+      "base": {
+        "id": "food-022",
+        "slug": "food-022",
+        "name": "东坡肉",
+        "dynasty": "宋元",
+        "origin": {
+          "province": "浙江",
+          "lng": 120.2,
+          "lat": 30.3
+        },
+        "spread": [
+          "浙江"
+        ],
+        "desc": "苏东坡任杭州时创制，五花肉慢炖，酥烂香醇",
+        "source": "https://baike.sogou.com/m/v165998.htm",
+        "year": 1080
+      }
+    },
+    {
+      "foodId": "food-067",
+      "grade": "B",
+      "statement": "《太平御览》明确标出引文出处为《风土记》，记录以菰叶裹黍米、灰汁煮熟的粽/角黍；它是早期粽类做法的文本见证，不是今湖北坐标的唯一源头证明。",
+      "base": {
+        "id": "food-067",
+        "slug": "food-067",
+        "name": "粽子",
+        "dynasty": "先秦",
+        "origin": {
+          "province": "湖北",
+          "lng": 112.1,
+          "lat": 30.4
+        },
+        "spread": [
+          "全国"
+        ],
+        "desc": "相传为纪念战国屈原而兴，糯米竹叶包裹，甜咸两派",
+        "source": "https://wapbaike.baidu.com/item/%E7%B2%BD%E5%AD%90",
+        "year": -278
+      }
+    },
+    {
+      "foodId": "food-068",
+      "grade": "B",
+      "statement": "傅崇矩 1909 年《成都通览》列出“汤面饺、小粉饺、南瓜饺、羊肉饺”等名目，说明晚清成都饮食分类中已有多种饺子；它不能单独证明现代河南起源。",
+      "base": {
+        "id": "food-068",
+        "slug": "food-068",
+        "name": "饺子",
+        "dynasty": "秦汉",
+        "origin": {
+          "province": "河南",
+          "lng": 113.7,
+          "lat": 34.8
+        },
+        "spread": [
+          "全国"
+        ],
+        "desc": "相传东汉张仲景制祛寒娇耳汤，面皮包馅，春节必备",
+        "source": "https://wapbaike.baidu.com/item/%E9%A5%BA%E5%AD%90",
+        "year": 200
+      }
+    },
+    {
+      "foodId": "food-070",
+      "grade": "B",
+      "statement": "《燕京岁时记》作为清末北京岁时风俗记录，记载中秋月饼的店铺、形制和“团圆饼”称呼；它证明北京清末的月饼习俗，不证明月饼起源于今河南。",
+      "base": {
+        "id": "food-070",
+        "slug": "food-070",
+        "name": "月饼",
+        "dynasty": "隋唐",
+        "origin": {
+          "province": "河南",
+          "lng": 113.7,
+          "lat": 34.8
+        },
+        "spread": [
+          "全国"
+        ],
+        "desc": "相传唐代已有祭月饼食，宋代成为中秋节日食品",
+        "source": "https://baike.so.com/doc/5568698-32333667.html",
+        "year": 700
+      }
+    },
+    {
+      "foodId": "food-072",
+      "grade": "B",
+      "statement": "《安平县杂记》岁时条目记载“蒸米粉为糕，谓之年糕”，这是清末安平地方生活的直接记录；它支持年糕名称与蒸制形态的地方见证，不证明浙江起源。",
+      "base": {
+        "id": "food-072",
+        "slug": "food-072",
+        "name": "年糕",
+        "dynasty": "先秦",
+        "origin": {
+          "province": "浙江",
+          "lng": 121.5,
+          "lat": 29.9
+        },
+        "spread": [
+          "全国"
+        ],
+        "desc": "相传春秋吴国伍子胥遗制，糯米蒸制，年年高升",
+        "source": "https://m.baike.so.com/doc/5699044-5911754.html",
+        "year": -484
+      }
+    },
+    {
+      "foodId": "food-073",
+      "grade": "A",
+      "statement": "《齐民要术》卷八〈脯腊第七十五〉直接记载肉类切条/片、盐和香辛料浸渍、阴干与贮藏方法；这证明北魏已有成熟肉类腌藏技术，不证明现代湖南腊肉源自该方。",
+      "base": {
+        "id": "food-073",
+        "slug": "food-073",
+        "name": "腊肉",
+        "dynasty": "先秦",
+        "origin": {
+          "province": "湖南",
+          "lng": 109.7,
+          "lat": 28.2
+        },
+        "spread": [
+          "湖南",
+          "四川",
+          "贵州"
+        ],
+        "desc": "先秦《周礼》已有腊人掌干肉，烟熏风干，年节必备",
+        "source": "https://baike.so.com/doc/7029779-7252684.html",
+        "year": -900
+      }
+    },
+    {
+      "foodId": "food-069",
+      "grade": "C",
+      "statement": "《本草纲目》记有“豆腐之法，始于汉淮南王刘安”，但这是明代成书时保存的后世起源说；属于后世综合推断，不是汉代直接见证，不能据此写成确定史实。",
+      "base": {
+        "id": "food-069",
+        "slug": "food-069",
+        "name": "豆腐",
+        "dynasty": "秦汉",
+        "origin": {
+          "province": "安徽",
+          "lng": 116.5,
+          "lat": 32.6
+        },
+        "spread": [
+          "全国"
+        ],
+        "desc": "相传西汉淮南王刘安所创，豆浆凝固，素食之本",
+        "source": "https://m.baike.so.com/doc/5355294-5590760.html",
+        "year": -164
+      }
+    }
+  ],
+  "largestGroups": [
+    [
+      "116.4,39.9",
+      [
+        "北京烤鸭",
+        "豆汁",
+        "炸酱面",
+        "炒肝",
+        "爆肚",
+        "羊蝎子",
+        "糖火烧",
+        "驴打滚"
+      ]
+    ],
+    [
+      "113.3,23.1",
+      [
+        "白切鸡",
+        "肠粉",
+        "煲仔饭",
+        "云吞面",
+        "广式早茶",
+        "双皮奶"
+      ]
+    ],
+    [
+      "120.2,30.3",
+      [
+        "西湖醋鱼",
+        "东坡肉",
+        "油条",
+        "片儿川",
+        "龙井虾仁"
+      ]
+    ],
+    [
+      "104.1,30.7",
+      [
+        "麻婆豆腐",
+        "回锅肉",
+        "担担面",
+        "钟水饺",
+        "赖汤圆"
+      ]
+    ],
+    [
+      "108.9,34.3",
+      [
+        "羊肉泡馍",
+        "肉夹馍",
+        "biangbiang面",
+        "凉皮",
+        "油泼面"
+      ]
+    ],
+    [
+      "103.8,36.1",
+      [
+        "兰州牛肉面",
+        "酿皮子",
+        "拉面",
+        "浆水面",
+        "甜醅"
+      ]
+    ]
+  ],
+  "groups": {
+    "404.html": {
+      "count": 1,
+      "bytes": 823
+    },
+    "index.html": {
+      "count": 1,
+      "bytes": 823
+    },
+    "js": {
+      "count": 4,
+      "bytes": 1025202
+    },
+    "css": {
+      "count": 1,
+      "bytes": 224208
+    },
+    "fonts": {
+      "count": 336,
+      "bytes": 10816256
+    },
+    "data": {
+      "count": 3,
+      "bytes": 75758
+    },
+    "map": {
+      "count": 6,
+      "bytes": 6497606
+    },
+    "vendor": {
+      "count": 2,
+      "bytes": 496918
+    },
+    "images": {
+      "count": 37,
+      "bytes": 2452820
+    },
+    "tiles": {
+      "count": 578,
+      "bytes": 10855974
+    }
+  },
+  "totalBytes": 32446388,
+  "sourceLines": [
+    {
+      "path": "src/main.js",
+      "lines": 1276,
+      "bytes": 71047
+    },
+    {
+      "path": "src/style.css",
+      "lines": 659,
+      "bytes": 49708
+    },
+    {
+      "path": "src/fonts.css",
+      "lines": 3029,
+      "bytes": 129552
+    }
+  ],
+  "workers": [
+    {
+      "p": "maplibre-gl-worker.mjs",
+      "byteEqual": false,
+      "normalizedEqual": true
+    },
+    {
+      "p": "maplibre-gl-shared.mjs",
+      "byteEqual": false,
+      "normalizedEqual": true
+    }
+  ]
+}

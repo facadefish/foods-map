@@ -1,0 +1,157 @@
+[
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\content.js",
+    "bytes": 3494,
+    "sha256": "40717002BEC677F285049E7A701B228A3A9A9DED7F15A5B560F17D9506A50028"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\editorial.css",
+    "bytes": 16019,
+    "sha256": "3CCF867388943233C40EBD356CB728A42E96380019A2E51C5B3A7137974D49F1"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\fonts.css",
+    "bytes": 1278,
+    "sha256": "9E906F12656E8D8F2022441AD63ED5C7D56B2560714130F931C86B191A60BD3A"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\journey-data.js",
+    "bytes": 6646,
+    "sha256": "8DC352C9F903EBF224CE311E0E2ED3BE8CE2AB025364AED842BCBEC15114277E"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\journey.css",
+    "bytes": 18067,
+    "sha256": "374B0702ADDA988FC1E38A2E2D9235AE1BE37F7D2F260FF4EAFA2E331FEE96B2"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\journey.js",
+    "bytes": 12398,
+    "sha256": "2EC3C82E84B486A3C5E8F302E2FF7F154C475CB9D9676DE20D73FFD972E70307"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\library.js",
+    "bytes": 18223,
+    "sha256": "0CF2ED1EC0410E12665065D7A147C0E164E6A7B19E3E33CF32BA3D8831A8264E"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\main.js",
+    "bytes": 6601,
+    "sha256": "EBAFADA8CE57324717570C8034EB23A808414CA84CCCB3BA21F8CF5EDCDC8B7B"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\map-paint.js",
+    "bytes": 1350,
+    "sha256": "713061F6AD7BFAB428E6063C8B590A564FB6E0868B00A47997EF62E847A5762D"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\map-points.js",
+    "bytes": 3946,
+    "sha256": "78027C288C21430CEE88CFA794A8051139D9E3F8015D3F7AC92557F32F3735BB"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\map.js",
+    "bytes": 4208,
+    "sha256": "F08A554446C5B781A5CED26E0F0439FCFC82C3CCC748CE46EB6D116DD61494F3"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\saved.js",
+    "bytes": 972,
+    "sha256": "CBC79092FD04D8FCEF107EEC06FD8B5492F213616D89BE0CF559DB9F17D9BFF2"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\shanhe-scene.js",
+    "bytes": 14288,
+    "sha256": "7EDC12F87C341B52ABA632776240074DA32B254D3BB2733EB9AFB323D75C4CD4"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\share.js",
+    "bytes": 5908,
+    "sha256": "6F811F0AF3D02D85F13159E54E6A226CBDFCF2C76253B0019C0E442E0139E61B"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\style.css",
+    "bytes": 6003,
+    "sha256": "A77948FBAFFFF1F25B38284F59BAD2961406B3E7236215EAC735EFFD7075759E"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\ui.js",
+    "bytes": 4540,
+    "sha256": "59D4EFDCC74D6ED4D9B5BACC9DD895C7A49536001D55599C93D2A0C3E6A3BF3B"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\generated-fonts\\noto-sans-sc-400.woff2",
+    "bytes": 169468,
+    "sha256": "4971811611DB935E9028B8364D25C74E921CE279F93F9F87EA8A4765DF00F3B2"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\generated-fonts\\noto-sans-sc-500.woff2",
+    "bytes": 171872,
+    "sha256": "FE07E12CA5687C2393CFF49B1F762D3B575E2DA689DFAB1BAFDA385BF42FDB8C"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\generated-fonts\\noto-sans-sc-700.woff2",
+    "bytes": 173028,
+    "sha256": "53D5A537E510C815BA8324DE602C05A98BB13AFA768BD6FCFF5BEDE8D8F714F0"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\generated-fonts\\noto-serif-sc-400.woff2",
+    "bytes": 216148,
+    "sha256": "1596A1E0137B2FACE474C1B572380F1D923B823DCDF29E2E5B2791E560E1EC53"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\generated-fonts\\noto-serif-sc-500.woff2",
+    "bytes": 218228,
+    "sha256": "ABB1EE95A45CC132E0EC87B932FDA3971AB8A679038A26FCC3CAACB587A0EF58"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\src\\generated-fonts\\noto-serif-sc-700.woff2",
+    "bytes": 222740,
+    "sha256": "DE7BABFD98C97566A746462A52134AFD48013276242132CF4099E773AFF64211"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\dongpo-pork.glb",
+    "bytes": 297156,
+    "sha256": "3B4760036D42B8223FC7B1146B429CCDC95D6E2B11975D10408F734E5DDE99D8"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\dongpo-pork.png",
+    "bytes": 319979,
+    "sha256": "AB7CA7FC5CC9E223C66BCB8D3FAC297772A8F986755673E9F9BFD6D1BFE132DD"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\dumplings.glb",
+    "bytes": 235884,
+    "sha256": "169AF60F227C59B6676EE83854C52B464891B585E90C9123A8EEE100AB799311"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\dumplings.png",
+    "bytes": 265960,
+    "sha256": "D37C64CD0CC5AEBD36FCCF860936D0F2DF7735D45EBC1F8165D660B7AC3E74EE"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\mooncake.glb",
+    "bytes": 450940,
+    "sha256": "6648D153CAAA2A61347E9A066ACD6DF7B99A8F567374E12BDD931848E0F8832F"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\mooncake.png",
+    "bytes": 297957,
+    "sha256": "B813405291C5BDB197B4D7CC7964ED51E8777CE94B853D7E56803262B213A85E"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\shanhe-relief.glb",
+    "bytes": 1266168,
+    "sha256": "2226016226AC96094D229CBB2F65B3B4F28A6CF56780D84742D62F89CD19F21A"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\zongzi.glb",
+    "bytes": 241464,
+    "sha256": "D0A6A210A9E3FFA1F30E6410580D8A1D999DB3D72524684985B04ADDF620FD34"
+  },
+  {
+    "path": "C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\public\\models\\shiwei\\zongzi.png",
+    "bytes": 295618,
+    "sha256": "B0C1484EF24E3AF63E6DC8E47BEB9535C2AB6EB62614088F6EA20706E84B841F"
+  }
+]

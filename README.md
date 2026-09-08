@@ -1,49 +1,58 @@
-# 中国历代美食地图
+# 食味山河
 
-面向年轻美食与旅行用户的静态 H5：在中国地图上探索美食的起源、历史与地域流动。
+一箸入口，千年山河。以真实三维山河和美食为入口，走进中华饮食文化的日常与远方。目标为 Web 与小红书小程序，不制作独立 App。
 
-## 当前状态（2026-09-02）
+## 当前版本（2026-09-08）
 
-- 阶段：v2.0 P1、历史底图/古今美食故事试点、视觉氛围改版和随后的交互/瓦片/性能/分朝代氛围迭代均在本地完成。视觉改版：自托管 Noto 中文字体、中文省名标签、墨色 marker、分享卡 v2（纸色墨纹底+印章+二维码）、移动端收起态 sheet、32 张统一风格美食插画、favicon 与品牌素材校验。后续迭代：地图卡片点击空白处收起；578 张地形瓦片按水墨规格重烘（纸色+淡墨+平色海面）并撤除运行时洗白补偿；性能瘦身（字体按字符集裁剪、maplibre 独立 chunk、qrcode 动态加载、数据并行请求，产物 assets 40MB→12MB、入口 JS 约 51KB）；历史图层默认关闭可 toggle；六个朝代各有克制的水墨色调（朝代路由与首页筛选即时切换）；热修构建产物缺 maplibre worker 致地图白板的问题。
-- 本地：`node scripts/check_tiles.py`、`npm run check`、`node scripts/check_food_stories.mjs`、`npm run build`、`npm run check:dist` 和 `git diff --check` 均通过，三视口真实浏览器回归（含产物 preview）console warn/error 为 0。
-- 发布：`origin/master` 仍停留在更早版本，线上页面为旧构建且疑似地图白板（worker 缺失同源问题）；本地当前版本未部署，不能以线上 HTTP 200 证明本轮改动生效。
-- 遗留：834/1440 视口仍有部分 marker 密集重叠；构建仍提示 maplibre 独立 chunk 超 500 kB（入口仅约 51KB，属预期）；同一页签强制切换视口的 Canvas 解码错误属于历史风险，详见 [PROGRESS.md](PROGRESS.md) 与 [BLOCKED.md](BLOCKED.md)。
-- 延后：腾讯地图导航、个性化推荐、行程规划、账号和后端能力属于后续阶段；剩余菜品插画的续批生图提示词见 [docs/food-image-prompts.md](docs/food-image-prompts.md)。
+- 全站采用统一视觉与导航：山河长卷、循味成章、寻味集、我的珍藏。
+- 首页为三维山河食图：150 味、77 组真实坐标，可缩放、循地域聚焦和完整展开同点美食。
+- 寻味集收录 150 味，支持关键词、地域、时期组合筛选；切换到地图时才加载 MapLibre，聚类点与同坐标点可展开全部美食。
+- 东坡肉、粽子、饺子、月饼四卷连续图文：青绿场景插画、历史时间线、人物典故、做法演变、工艺示意和逐项来源；保留可操作真实三维菜品。
+- 统一的资料页、本地珍藏和 1200×1600 PNG 分享；四幅插画复用于选集与分享。
+- 构建与产物检查、390×844 / 834×900 / 1440×900 实际 Chrome 流程和九组边界验证通过。详情见 [最新验收记录](docs/shiwei-shanhe-culture-validation-2026-09-08.md)。
+- 未提交、未推送、未部署。小红书只完成 [适配准备](docs/platforms/xiaohongshu.md)，AppID、业务域名与真机环境待补齐。
 
-## 开始使用
+## 本地运行
 
 ```bash
 npm ci
 npm run dev
 ```
 
-打开 `http://127.0.0.1:5173/foods-map/`。
-
-## 检查与构建
+默认地址为 `http://127.0.0.1:5173/foods-map/`。检查与产物预览：
 
 ```bash
 npm run check
 npm run build
 npm run check:dist
+npm run preview -- --host 127.0.0.1 --port 4189 --strictPort
 ```
 
-`data/foods.json` 是数据源；构建前会同步到 `public/data/`。构建后会生成 `dist/404.html`，支持 GitHub Pages 的干净路径深链回退。
+`data/foods.json` 是数据源，构建前同步到 `public/data/`。构建生成 `dist/404.html` 支持 GitHub Pages 深链回退；本机 dev 通过不等于产物通过。
 
-## 路由
+## 页面
 
-- `/foods-map/`：地图首页
-- `/foods-map/dynasty`、`/foods-map/dynasty/:slug`：朝代浏览
-- `/foods-map/province`、`/foods-map/province/:slug`：省份浏览
-- `/foods-map/food/:id`：美食详情，`id` 使用永久 `food-xxx`
-- `/foods-map/collections`：本地收藏
-- `/foods-map/about`：项目与资料说明
+| 路径（前缀 `/foods-map`） | 内容 |
+|---|---|
+| `/` | 三维山河开卷 |
+| `/chapters` | 四篇图文文化长卷选集 |
+| `/story/:id` | food-022、food-067、food-068、food-070 的图文长卷与三维菜品 |
+| `/explore` | 寻味集；`q`、`region`、`era`、`view=map` 可组合 |
+| `/food/:id` | 美食资料与来源 |
+| `/collections` | 当前浏览器珍藏 |
+| `/about` | 产品介绍与已整理文本索引 |
 
-## 设计与素材
+旧 `/province/:slug`、`/dynasty/:slug` 入口解析为寻味集筛选，不再保留另一套页面。
 
-- 现役设计唯一入口：[docs/design/README.md](docs/design/README.md)
-- v2.0 规范：[docs/design/v2.0/DESIGN-SYSTEM.md](docs/design/v2.0/DESIGN-SYSTEM.md)
-- 实施决策：[docs/design/v2.0/IMPLEMENTATION-DECISIONS.md](docs/design/v2.0/IMPLEMENTATION-DECISIONS.md)
-- 历史底图与故事试点：[docs/requirements-historical-map-and-food-stories.md](docs/requirements-historical-map-and-food-stories.md)
-- 图片映射：[data/food-images.json](data/food-images.json)
+人工验收地址：[本地预览](http://127.0.0.1:4189/foods-map/)。先看首页地图与同地点美食，再进入四篇长卷，检查手机阅读、收藏与分享。
 
-页面通过图片 manifest 按永久 ID 读取素材；没有专属素材时使用统一 fallback。替换图片时只需替换资源文件或 manifest，不修改页面组件接口。
+## 实现与资料
+
+- Vite + 原生 JavaScript；Three.js 管理故事空间，MapLibre 管理地图，按需加载与释放。
+- [文档与文件导航](docs/README.md)：现役、历史与重建输入分类。
+- [全站设计依据](docs/design/shiwei-shanhe.md)；v2.0 仅保留为历史资料。
+- [三维与字体资产、重做命令](docs/assets/shiwei-models.md)。普通构建使用现有资产，不需要 Blender / Python；改文案后应重跑字体裁剪。
+- [PROGRESS.md](PROGRESS.md) / [BLOCKED.md](BLOCKED.md) 记录当前状态与限制。
+- [图片 manifest](data/food-images.json) 继续覆盖 32 道菜；四道精选故事优先使用青绿场景插画，其余无素材菜品采用文字封面。
+
+收藏保存在当前浏览器，无账号或云同步。本地分享地址不代表公开发布；真机性能、跨设备二维码及小红书宿主能力尚未验证。

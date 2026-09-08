@@ -1,0 +1,44 @@
+{
+  "method": "Local Vite production preview, Codex in-app Chromium, 390x844 viewport, CPU 4x, network 150 ms latency / 200000 bytes per second down / 93750 bytes per second up, Page.reload(ignoreCache=true), same session, buffered observers. ResourceTiming may omit worker requests and count favicon separately. LCP is heading, not map-ready. Not field INP, TBT, or real mobile device measurement.",
+  "samples": [
+    {
+      "sample": 1,
+      "fcpMs": 2000,
+      "lcpMs": 2720,
+      "loadMs": 11857.199999999255,
+      "lastResourceEndMs": 16588.599999999627,
+      "longTaskCount": 3,
+      "longTaskMaxMs": 162,
+      "mainThreadBlockingOver50Ms": 197,
+      "resourceCount": 58,
+      "resourceTransferBytes": 3158520,
+      "fontTransferBytes": 1100604
+    },
+    {
+      "sample": 2,
+      "fcpMs": 2056,
+      "lcpMs": 2856,
+      "loadMs": 11903.599999999627,
+      "lastResourceEndMs": 16619.599999999627,
+      "longTaskCount": 4,
+      "longTaskMaxMs": 211,
+      "mainThreadBlockingOver50Ms": 318,
+      "resourceCount": 58,
+      "resourceTransferBytes": 3158520,
+      "fontTransferBytes": 1100604
+    },
+    {
+      "sample": 3,
+      "fcpMs": 2036,
+      "lcpMs": 2752,
+      "loadMs": 11888,
+      "lastResourceEndMs": 16644,
+      "longTaskCount": 3,
+      "longTaskMaxMs": 160,
+      "mainThreadBlockingOver50Ms": 182,
+      "resourceCount": 58,
+      "resourceTransferBytes": 3158520,
+      "fontTransferBytes": 1100604
+    }
+  ]
+}

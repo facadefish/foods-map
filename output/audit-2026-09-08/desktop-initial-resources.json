@@ -1,0 +1,522 @@
+{
+  "resources": [
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/index-2yGVnWxj.js",
+      "transfer": 17867,
+      "encoded": 17567,
+      "decoded": 52628,
+      "start": 24.200000001117587,
+      "end": 60.30000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/index-C-TPRVOv.css",
+      "transfer": 28661,
+      "encoded": 28361,
+      "decoded": 224208,
+      "start": 24.40000000037253,
+      "end": 43.80000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/rolldown-runtime-B-9mzPXz.js",
+      "transfer": 958,
+      "encoded": 658,
+      "decoded": 658,
+      "start": 24.40000000037253,
+      "end": 47.70000000111759
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/maplibre-CxKCoTFj.js",
+      "transfer": 246112,
+      "encoded": 245812,
+      "decoded": 948438,
+      "start": 24.40000000037253,
+      "end": 202.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-latin-400-normal-C8q2FS1w.woff2",
+      "transfer": 13604,
+      "encoded": 13304,
+      "decoded": 13304,
+      "start": 190.80000000074506,
+      "end": 200.40000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/data/foods.json",
+      "transfer": 12275,
+      "encoded": 11975,
+      "decoded": 60051,
+      "start": 219.2000000011176,
+      "end": 229.90000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/images/brand/brand-seal.png",
+      "transfer": 343773,
+      "encoded": 343473,
+      "decoded": 343473,
+      "start": 219.30000000074506,
+      "end": 230.40000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/data/food-images.json",
+      "transfer": 956,
+      "encoded": 656,
+      "decoded": 3224,
+      "start": 219.30000000074506,
+      "end": 228.2000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/data/food-stories.json",
+      "transfer": 4565,
+      "encoded": 4265,
+      "decoded": 12483,
+      "start": 219.30000000074506,
+      "end": 229.90000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/map/historical/index.json",
+      "transfer": 1614,
+      "encoded": 1314,
+      "decoded": 3226,
+      "start": 219.30000000074506,
+      "end": 229.59999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-118-400-normal-Bfp6vhGl.woff2",
+      "transfer": 30940,
+      "encoded": 30640,
+      "decoded": 30640,
+      "start": 228,
+      "end": 260.30000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-latin-400-normal-bWtu-bD9.woff2",
+      "transfer": 18840,
+      "encoded": 18540,
+      "decoded": 18540,
+      "start": 240.2000000011176,
+      "end": 259
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-112-400-normal-Bjzy25E6.woff2",
+      "transfer": 40248,
+      "encoded": 39948,
+      "decoded": 39948,
+      "start": 240.30000000074506,
+      "end": 260.40000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-latin-500-normal-JVPArRf3.woff2",
+      "transfer": 13624,
+      "encoded": 13324,
+      "decoded": 13324,
+      "start": 254.40000000037253,
+      "end": 356.2000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-118-400-normal-CqQ_A8sl.woff2",
+      "transfer": 25020,
+      "encoded": 24720,
+      "decoded": 24720,
+      "start": 255.40000000037253,
+      "end": 360.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-119-400-normal-flOVnW3A.woff2",
+      "transfer": 41588,
+      "encoded": 41288,
+      "decoded": 41288,
+      "start": 255.40000000037253,
+      "end": 360.2000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-117-400-normal-QPrBdlQO.woff2",
+      "transfer": 28164,
+      "encoded": 27864,
+      "decoded": 27864,
+      "start": 255.40000000037253,
+      "end": 362.30000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-115-400-normal-BQfWDt6M.woff2",
+      "transfer": 30268,
+      "encoded": 29968,
+      "decoded": 29968,
+      "start": 255.40000000037253,
+      "end": 365.7000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-114-400-normal-CZUMxNv_.woff2",
+      "transfer": 31012,
+      "encoded": 30712,
+      "decoded": 30712,
+      "start": 255.5,
+      "end": 366
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-116-400-normal-B9rv4EzF.woff2",
+      "transfer": 28420,
+      "encoded": 28120,
+      "decoded": 28120,
+      "start": 256.40000000037253,
+      "end": 367.90000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-109-400-normal-ZEHPyOzB.woff2",
+      "transfer": 32356,
+      "encoded": 32056,
+      "decoded": 32056,
+      "start": 256.5,
+      "end": 368.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-119-400-normal-DAVjKato.woff2",
+      "transfer": 53988,
+      "encoded": 53688,
+      "decoded": 53688,
+      "start": 257.59999999962747,
+      "end": 368.30000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-117-400-normal-D2dRkkMi.woff2",
+      "transfer": 35388,
+      "encoded": 35088,
+      "decoded": 35088,
+      "start": 257.59999999962747,
+      "end": 370.59999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-116-400-normal-7vFEeE2h.woff2",
+      "transfer": 35744,
+      "encoded": 35444,
+      "decoded": 35444,
+      "start": 257.59999999962747,
+      "end": 371.80000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-115-400-normal-CuUHU_AH.woff2",
+      "transfer": 38444,
+      "encoded": 38144,
+      "decoded": 38144,
+      "start": 257.7000000011176,
+      "end": 373.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-114-400-normal-BByM65_k.woff2",
+      "transfer": 39660,
+      "encoded": 39360,
+      "decoded": 39360,
+      "start": 257.7000000011176,
+      "end": 374.90000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-109-400-normal-D28QVX73.woff2",
+      "transfer": 42108,
+      "encoded": 41808,
+      "decoded": 41808,
+      "start": 257.7000000011176,
+      "end": 375.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-112-400-normal-F9zvXQVU.woff2",
+      "transfer": 30772,
+      "encoded": 30472,
+      "decoded": 30472,
+      "start": 260.5,
+      "end": 376.90000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-87-400-normal-BGelIZWt.woff2",
+      "transfer": 5512,
+      "encoded": 5212,
+      "decoded": 5212,
+      "start": 262.90000000037253,
+      "end": 383.30000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-113-400-normal-DZoqVzDv.woff2",
+      "transfer": 31296,
+      "encoded": 30996,
+      "decoded": 30996,
+      "start": 281.90000000037253,
+      "end": 384.7000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-113-400-normal-mBNpFg1t.woff2",
+      "transfer": 40128,
+      "encoded": 39828,
+      "decoded": 39828,
+      "start": 287,
+      "end": 385.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-110-400-normal-D1IYcvpb.woff2",
+      "transfer": 32976,
+      "encoded": 32676,
+      "decoded": 32676,
+      "start": 288.80000000074506,
+      "end": 385
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-110-400-normal-DjH-orF3.woff2",
+      "transfer": 42172,
+      "encoded": 41872,
+      "decoded": 41872,
+      "start": 288.90000000037253,
+      "end": 387.5
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-107-400-normal-DgdGrCd2.woff2",
+      "transfer": 42096,
+      "encoded": 41796,
+      "decoded": 41796,
+      "start": 289.2000000011176,
+      "end": 391.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-107-400-normal-DUS2YNa3.woff2",
+      "transfer": 32680,
+      "encoded": 32380,
+      "decoded": 32380,
+      "start": 290.2000000011176,
+      "end": 397.30000000074506
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-101-400-normal-BHVnbrAJ.woff2",
+      "transfer": 41448,
+      "encoded": 41148,
+      "decoded": 41148,
+      "start": 290.80000000074506,
+      "end": 397.5
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-101-400-normal-DYFU5ahq.woff2",
+      "transfer": 31328,
+      "encoded": 31028,
+      "decoded": 31028,
+      "start": 291,
+      "end": 396.90000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-111-400-normal-B4UjboLF.woff2",
+      "transfer": 43024,
+      "encoded": 42724,
+      "decoded": 42724,
+      "start": 291.2000000011176,
+      "end": 397.5
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-111-400-normal-C5Xi9UGz.woff2",
+      "transfer": 33464,
+      "encoded": 33164,
+      "decoded": 33164,
+      "start": 291.40000000037253,
+      "end": 397.7000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-87-400-normal-Bvr1WGbA.woff2",
+      "transfer": 5760,
+      "encoded": 5460,
+      "decoded": 5460,
+      "start": 301.7000000011176,
+      "end": 401.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-serif-sc-108-400-normal-DCLtaPv5.woff2",
+      "transfer": 44152,
+      "encoded": 43852,
+      "decoded": 43852,
+      "start": 305.40000000037253,
+      "end": 402.2000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-108-400-normal-D80tGT87.woff2",
+      "transfer": 34444,
+      "encoded": 34144,
+      "decoded": 34144,
+      "start": 306.59999999962747,
+      "end": 402.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/assets/noto-sans-sc-57-400-normal-0KJcqtwa.woff2",
+      "transfer": 29936,
+      "encoded": 29636,
+      "decoded": 29636,
+      "start": 306.7000000011176,
+      "end": 404.2000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/images/brand/discovery-flatlay.webp",
+      "transfer": 128850,
+      "encoded": 128550,
+      "decoded": 128550,
+      "start": 348.59999999962747,
+      "end": 357.09999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/images/foods/food-001.webp",
+      "transfer": 67704,
+      "encoded": 67404,
+      "decoded": 67404,
+      "start": 348.7000000011176,
+      "end": 356.90000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/vendor/maplibre-gl-worker.mjs",
+      "transfer": 6224,
+      "encoded": 5924,
+      "decoded": 19113,
+      "start": 450.2000000011176,
+      "end": 341.40000000037253
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/vendor/maplibre-gl-shared.mjs",
+      "transfer": 133243,
+      "encoded": 132943,
+      "decoded": 477805,
+      "start": 451.40000000037253,
+      "end": 467.59999999962747
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/25/12.webp",
+      "transfer": 23262,
+      "encoded": 22962,
+      "decoded": 22962,
+      "start": 554.8000000007451,
+      "end": 563.5
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/24/12.webp",
+      "transfer": 18792,
+      "encoded": 18492,
+      "decoded": 18492,
+      "start": 555,
+      "end": 563.3000000007451
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/25/13.webp",
+      "transfer": 24580,
+      "encoded": 24280,
+      "decoded": 24280,
+      "start": 555,
+      "end": 566.0999999996275
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/24/13.webp",
+      "transfer": 22012,
+      "encoded": 21712,
+      "decoded": 21712,
+      "start": 555.0999999996275,
+      "end": 566.3000000007451
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/25/11.webp",
+      "transfer": 22240,
+      "encoded": 21940,
+      "decoded": 21940,
+      "start": 555.2000000011176,
+      "end": 566.3000000007451
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/26/12.webp",
+      "transfer": 17300,
+      "encoded": 17000,
+      "decoded": 17000,
+      "start": 555.2000000011176,
+      "end": 568.7000000011176
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/24/11.webp",
+      "transfer": 22310,
+      "encoded": 22010,
+      "decoded": 22010,
+      "start": 555.3000000007451,
+      "end": 569.8000000007451
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/26/13.webp",
+      "transfer": 16644,
+      "encoded": 16344,
+      "decoded": 16344,
+      "start": 555.4000000003725,
+      "end": 569.8000000007451
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/26/11.webp",
+      "transfer": 23778,
+      "encoded": 23478,
+      "decoded": 23478,
+      "start": 555.5,
+      "end": 571.0999999996275
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/23/12.webp",
+      "transfer": 17784,
+      "encoded": 17484,
+      "decoded": 17484,
+      "start": 555.5999999996275,
+      "end": 571.3000000007451
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/23/13.webp",
+      "transfer": 23430,
+      "encoded": 23130,
+      "decoded": 23130,
+      "start": 555.7000000011176,
+      "end": 574
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/tiles/relief/5/23/11.webp",
+      "transfer": 21762,
+      "encoded": 21462,
+      "decoded": 21462,
+      "start": 555.7000000011176,
+      "end": 575.5999999996275
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/images/brand/brand-seal.png",
+      "transfer": 300,
+      "encoded": 343473,
+      "decoded": 343473,
+      "start": 601.0999999996275,
+      "end": 613.5
+    },
+    {
+      "name": "http://127.0.0.1:4178/foods-map/map/china-atlas-lines.geojson",
+      "transfer": 300,
+      "encoded": 701618,
+      "decoded": 701618,
+      "start": 860.5,
+      "end": 875.7000000011176
+    }
+  ],
+  "paint": [
+    {
+      "name": "first-paint",
+      "entryType": "paint",
+      "startTime": 300,
+      "duration": 0,
+      "navigationId": 4886,
+      "paintTime": 194.90000000037253,
+      "presentationTime": 300
+    },
+    {
+      "name": "first-contentful-paint",
+      "entryType": "paint",
+      "startTime": 300,
+      "duration": 0,
+      "navigationId": 4886,
+      "paintTime": 246.5,
+      "presentationTime": 300
+    }
+  ],
+  "nav": [
+    {
+      "dom": 245,
+      "load": 571
+    }
+  ],
+  "viewport": [
+    1440,
+    900
+  ]
+}

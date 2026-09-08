@@ -1,0 +1,1 @@
+{"cases":[{"name":"coincident-at-max-zoom","ids":["food-001","food-002","food-003","food-080","food-081","food-083","food-084","food-147"],"passed":true},{"name":"context-loss-reading","passed":true},{"name":"direct-routes-keyboard","passed":true}],"errors":[]}

@@ -1,0 +1,34 @@
+{
+  "base": "http://127.0.0.1:4188/foods-map",
+  "at": "2026-09-08T09:38:16.143Z",
+  "cases": [
+    {
+      "width": 390,
+      "height": 844,
+      "status": "pass",
+      "chapters": 12,
+      "models": 5,
+      "foods": 150,
+      "errors": []
+    },
+    {
+      "width": 834,
+      "height": 900,
+      "status": "pass",
+      "chapters": 12,
+      "models": 5,
+      "foods": 150,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "status": "pass",
+      "chapters": 12,
+      "models": 5,
+      "foods": 150,
+      "errors": []
+    }
+  ],
+  "errors": []
+}

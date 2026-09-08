@@ -1,0 +1,76 @@
+{
+  "date": "2026-09-08",
+  "environment": "Codex in-app Chromium; local Vite production preview on 127.0.0.1:4178",
+  "scope": "Observations recorded from real tool interactions; not a complete automated regression suite",
+  "desktopHome": {
+    "viewport": [1440, 900],
+    "foodDomMarkers": 150,
+    "markerRectsIntersectingViewport": 81,
+    "intersectingMarkerRectPairs": 164,
+    "provinceDomLabels": 34,
+    "searchInputCount": 0,
+    "warning": "Viewport intersection and rectangle overlap are diagnostic counts, not a complete clickability score"
+  },
+  "wrongSelection": {
+    "steps": ["home", "select Song-Yuan", "click role=button name=东坡肉，宋元，浙江"],
+    "actualCardTitle": "宁波汤圆",
+    "evidence": "02-filter-map-card.png"
+  },
+  "favorites": {
+    "savedFood": "food-023",
+    "survivedReload": true,
+    "collectionCardAnchorCount": 0,
+    "collectionCardButtons": ["取消收藏宁波汤圆"],
+    "normalToggleBookmarkLabel": "取消收藏宁波汤圆",
+    "normalToggleTextAction": "收藏",
+    "normalToggleMarkerClass": "food-marker-button marker-exploring maplibregl-marker maplibregl-marker-anchor-center is-selected",
+    "testFavoriteRemoved": true,
+    "evidence": "04-collections-dead-end.png"
+  },
+  "storageFault": {
+    "method": "Temporarily replace Storage.prototype.setItem with a throwing QuotaExceededError in the local page, then click 收藏东坡肉",
+    "actualToast": "已加入收藏",
+    "actualHeaderCount": "0",
+    "actualButtonLabel": "收藏东坡肉",
+    "expectedConsoleError": "QuotaExceededError: audit quota simulation",
+    "prototypeRestoredAndPageReloaded": true
+  },
+  "historyBack": {
+    "steps": ["home", "select 1820", "navigate dynasty index", "browser back"],
+    "before": "清代 · 1820 行政图",
+    "after": "历史底图已关闭"
+  },
+  "mobileHome": {
+    "viewport": [390, 844],
+    "markers": 82,
+    "representedUniqueFoodIds": 150,
+    "mapTopCssPx": 495.375,
+    "evidence": "06-home-mobile.png"
+  },
+  "share": {
+    "foodId": "food-022",
+    "mimeType": "image/png",
+    "width": 1200,
+    "height": 1600,
+    "bytes": 2071839,
+    "actualBlobCapturedAndImageInspected": true,
+    "qrCrossDeviceVerified": false,
+    "temporaryCaptureHookRestored": true,
+    "evidence": "10-share-food-022.png"
+  },
+  "production": {
+    "url": "https://facadefish.github.io/foods-map/",
+    "oldInterfaceVisible": true,
+    "basemapAndPointsRendered": true,
+    "script": "https://facadefish.github.io/foods-map/assets/index-sWrvS_tJ.js",
+    "observedConsoleWarningsAndErrors": [],
+    "evidence": "08-production-current.png"
+  },
+  "limits": [
+    "No real iOS/Android device or screen-reader acceptance",
+    "Malformed encoded deep-link navigation was blocked by browser client, not counted as a reproduced product defect",
+    "No production deployment or production data writes",
+    "No complete source-link/content fact-check across 150 foods",
+    "Viewport, network, CPU, temporary hooks and test favorites restored; agent-created test tabs closed"
+  ]
+}

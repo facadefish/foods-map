@@ -1,0 +1,159 @@
+{
+  "navigation": {
+    "name": "http://127.0.0.1:4189/foods-map/",
+    "entryType": "navigation",
+    "startTime": 0,
+    "duration": 42.399999998509884,
+    "navigationId": 7672,
+    "initiatorType": "navigation",
+    "deliveryType": "",
+    "nextHopProtocol": "http/1.1",
+    "renderBlockingStatus": "non-blocking",
+    "contentType": "text/html",
+    "contentEncoding": "",
+    "workerStart": 0,
+    "workerRouterEvaluationStart": 0,
+    "workerCacheLookupStart": 0,
+    "workerMatchedSourceType": "",
+    "workerFinalSourceType": "",
+    "redirectStart": 0,
+    "redirectEnd": 0,
+    "fetchStart": 0.3999999985098839,
+    "domainLookupStart": 0.3999999985098839,
+    "domainLookupEnd": 0.3999999985098839,
+    "connectStart": 0.3999999985098839,
+    "secureConnectionStart": 0,
+    "connectEnd": 0.3999999985098839,
+    "requestStart": 1.0999999977648258,
+    "responseStart": 3.5,
+    "firstInterimResponseStart": 0,
+    "finalResponseHeadersStart": 3.5,
+    "responseEnd": 3.899999998509884,
+    "transferSize": 1120,
+    "encodedBodySize": 820,
+    "decodedBodySize": 820,
+    "responseStatus": 200,
+    "serverTiming": [],
+    "unloadEventStart": 0,
+    "unloadEventEnd": 0,
+    "domInteractive": 11.699999999254942,
+    "domContentLoadedEventStart": 29,
+    "domContentLoadedEventEnd": 29.099999997764826,
+    "domComplete": 42.399999998509884,
+    "loadEventStart": 42.399999998509884,
+    "loadEventEnd": 42.399999998509884,
+    "type": "navigate",
+    "redirectCount": 0,
+    "activationStart": 0,
+    "criticalCHRestart": 0,
+    "notRestoredReasons": null,
+    "confidence": {
+      "randomizedTriggerRate": 0.4994798,
+      "value": "high"
+    }
+  },
+  "resources": [
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/index-DdVb1vv1.js",
+      "bytes": 23925,
+      "duration": 6.299999997019768
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/index-BS-4TsB-.css",
+      "bytes": 12820,
+      "duration": 6.5
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/rolldown-runtime-BgaNhQyE.js",
+      "bytes": 785,
+      "duration": 5.199999999254942
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/noto-sans-sc-400-BcbAsArZ.woff2",
+      "bytes": 173744,
+      "duration": 7.5
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/data/foods.json",
+      "bytes": 11975,
+      "duration": 3.699999999254942
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/data/food-images.json",
+      "bytes": 656,
+      "duration": 2.7000000029802322
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/data/food-stories.json",
+      "bytes": 4265,
+      "duration": 3
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/map/historical/index.json",
+      "bytes": 1314,
+      "duration": 3.800000000745058
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/images/brand/shiwei-seal.svg",
+      "bytes": 318,
+      "duration": 3.699999999254942
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/noto-serif-sc-400-B2jrxTjN.woff2",
+      "bytes": 221796,
+      "duration": 3.900000002235174
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/shanhe-scene-Dj8kjN9S.js",
+      "bytes": 3726,
+      "duration": 3.199999999254942
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/three-B-1yseQ5.js",
+      "bytes": 147473,
+      "duration": 12.5
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/noto-serif-sc-500-BoOH_Ltx.woff2",
+      "bytes": 223892,
+      "duration": 32.19999999925494
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/assets/noto-sans-sc-500-BZpZYg3a.woff2",
+      "bytes": 176204,
+      "duration": 31.400000002235174
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/images/brand/shiwei-seal.svg",
+      "bytes": 318,
+      "duration": 1.3999999985098839
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/models/shiwei/shanhe-relief.glb",
+      "bytes": 1266168,
+      "duration": 4.899999998509884
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/models/shiwei/dongpo-pork.glb",
+      "bytes": 297156,
+      "duration": 5.199999999254942
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/models/shiwei/zongzi.glb",
+      "bytes": 241464,
+      "duration": 4.900000002235174
+    },
+    {
+      "name": "http://127.0.0.1:4189/foods-map/models/shiwei/dumplings.glb",
+      "bytes": 235884,
+      "duration": 5
+    }
+  ],
+  "scene": {
+    "engine": "three.js r180",
+    "drawCalls": "28",
+    "triangles": "72113",
+    "mode": "overview",
+    "loadedModels": "4"
+  }
+}

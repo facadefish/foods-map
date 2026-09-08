@@ -1,0 +1,28 @@
+{
+  "at": "2026-09-08T22:53:36.801667",
+  "status": "complete",
+  "approvedTargets": 18,
+  "deletedFiles": 3396,
+  "bytes": 221635278,
+  "protectedFilesUnchanged": 39,
+  "deleted": [
+    ".tmp/visual-acceptance/chrome-profile-headed-18128",
+    ".tmp/visual-acceptance/chrome-profile-headed-70032",
+    ".tmp/visual-acceptance/chrome-profile-headed-9620",
+    ".tmp/visual-acceptance/chrome-profile-nohist-84340",
+    ".tmp/uv-cache",
+    ".tmp/uv-python",
+    "scripts/__pycache__",
+    "output/font-build",
+    "tests",
+    "scripts/accept_shanhe.cjs",
+    "scripts/accept_shanhe_edges.cjs",
+    "scripts/accept_shanhe_refactor.cjs",
+    "scripts/accept_shanhe_refactor_edges.cjs",
+    "output/shiwei-shanhe-culture-2026-09-08/dev-home-1440.png",
+    "output/shiwei-shanhe-culture-2026-09-08/dev-home-390.png",
+    "output/shiwei-shanhe-culture-2026-09-08/dev-home.png",
+    "output/shiwei-shanhe-culture-2026-09-08/dev-story-mobile.png",
+    "output/shiwei-shanhe-culture-2026-09-08/dev-story.png"
+  ]
+}

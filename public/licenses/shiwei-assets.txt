@@ -1,0 +1,25 @@
+食味山河 · 素材说明（2026-09-08）
+
+三维菜品：scripts/build_scene_models.py 原创建模的东坡肉、粽子、饺子、月饼。
+四张透明 PNG 由相同模型经 Blender Cycles 渲染，供三维不可用时的静态预览。
+这些是现代菜品的艺术表达，不是古代菜式复原。无外部下载模型。
+
+三维山河：由本项目已有 Terrarium DEM 缓存、边界和河流数据生成。
+山体高程经过艺术夸张，采用展陈投影，并非测绘或导航底图。
+Terrain Tiles / Mapzen / Tilezen，原始高程来源及署名见：
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Boundary data: geoBoundaries / William & Mary geoLab, CHN ADM1.
+https://www.geoboundaries.org/ （gbOpen 为 CC BY 4.0 compatible；具体数据遵循原始元数据）
+Rivers: Natural Earth，public domain. https://www.naturalearthdata.com/about/terms-of-use/
+本项目对原数据做了裁剪、简化、重投影、高程夸张和材质着色。
+
+字体：Noto Serif SC / Noto Sans SC，Copyright Google。
+本项目使用 Fontsource 提供的字体制作字符子集并合并分片。
+字体文件继续按 SIL Open Font License 1.1 分发；完整协议见同目录：
+NotoSerifSC-OFL.txt / NotoSansSC-OFL.txt。
+
+现有美食插画、纸纹、品牌图片沿用项目原资产；三维页面不以这些图片替代模型。
+古籍引文及其整理本说明随 data/food-stories.json 保留，每篇故事可展开来源。
+
+青绿图文场景：本轮 OpenAI ImageGen 生成四幅原创场景想象，非历史图像。WebP 随 public/images/culture 交付；项目原图、提示方向、生成记录见 docs/assets/shiwei-culture-illustrations.md。透明模型 PNG 保留作三维降级预览，选集和分享改用场景插画。

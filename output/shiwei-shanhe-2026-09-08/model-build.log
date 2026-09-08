@@ -1,0 +1,29 @@
+INFO Draco mesh compression is available, use library at C:\Program Files\Blender Foundation\Blender 4.5\4.5\scripts\addons_core\io_scene_gltf2\extern_draco.dll
+15:55:24 | INFO: Starting glTF 2.0 export
+15:55:24 | INFO: Extracting primitive: China geographical relief
+15:55:24 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+15:55:24 | INFO: Primitives created: 2
+15:55:24 | INFO: Finished glTF 2.0 export in 0.04273056983947754 s
+
+MODEL_OK shanhe-relief 1266168 bytes
+15:55:24 | INFO: Starting glTF 2.0 export
+15:55:24 | INFO: Extracting primitive: Celadon dish
+15:55:24 | INFO: Primitives created: 7
+15:55:24 | INFO: Finished glTF 2.0 export in 0.03580927848815918 s
+
+MODEL_OK dongpo-pork 297156 bytes
+15:55:24 | INFO: Starting glTF 2.0 export
+15:55:24 | INFO: Extracting primitive: Celadon dish.001
+15:55:24 | INFO: Primitives created: 5
+15:55:24 | INFO: Finished glTF 2.0 export in 0.013557195663452148 s
+
+MODEL_OK zongzi 241464 bytes
+15:55:24 | INFO: Starting glTF 2.0 export
+15:55:24 | INFO: Extracting primitive: Celadon dish.002
+15:55:24 | INFO: Primitives created: 4
+15:55:24 | INFO: Finished glTF 2.0 export in 0.012998819351196289 s
+
+MODEL_OK dumplings 235884 bytes
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:33:33)
+
+Blender quit

@@ -7,9 +7,9 @@
     "doc": "docs"
   },
   "scripts": {
-    "sync:data": "node -e \"const fs=require('node:fs'); fs.copyFileSync('data/foods.json','public/data/foods.json'); fs.copyFileSync('data/food-images.json','public/data/food-images.json')\"",
-    "check": "node scripts/check_app.mjs",
-    "check:dist": "node scripts/check_app.mjs --dist",
+    "sync:data": "node -e \"const fs=require('node:fs'); for(const name of ['foods','food-images','food-stories']) fs.copyFileSync('data/'+name+'.json','public/data/'+name+'.json')\"",
+    "check": "node scripts/check_app.mjs && node scripts/check_food_stories.mjs && node scripts/check_shanhe.mjs",
+    "check:dist": "node scripts/check_app.mjs --dist && node scripts/check_shanhe.mjs --dist",
     "predev": "npm run sync:data && npm run check",
     "prebuild": "npm run sync:data && npm run check",
     "dev": "vite",
@@ -28,6 +28,7 @@
     "@fontsource/noto-sans-sc": "^5.3.0",
     "@fontsource/noto-serif-sc": "^5.3.0",
     "maplibre-gl": "^6.0.0",
-    "qrcode": "^1.5.4"
+    "qrcode": "^1.5.4",
+    "three": "0.180.0"
   }
 }

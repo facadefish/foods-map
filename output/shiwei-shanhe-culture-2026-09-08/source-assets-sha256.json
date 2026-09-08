@@ -1,0 +1,158 @@
+{
+  "src/content.js": {
+    "bytes": 3499,
+    "sha256": "708636178a746a910b490aab69a538f8b1fdfb3727b4ee75001df1c8cc155453"
+  },
+  "src/culture-data.js": {
+    "bytes": 14879,
+    "sha256": "d69faec7bc45e4265a693baa8419d38f27cd6ad319e91f1f98fbb0cf0a420755"
+  },
+  "src/editorial.css": {
+    "bytes": 16468,
+    "sha256": "c35e99dc6520940455861f85c874002942fe9c4e6d2424ef8473f398be108595"
+  },
+  "src/fonts.css": {
+    "bytes": 1278,
+    "sha256": "55e2805ae65db39ca753c95428a859aae423baadf26c9f3b96015d15074e0b8f"
+  },
+  "src/journey-data.js": {
+    "bytes": 2507,
+    "sha256": "6a879b148579ea4f8708128211067c6a55689a66e196766ccc5c7ae144612170"
+  },
+  "src/journey.css": {
+    "bytes": 21129,
+    "sha256": "0d123e6587b791001cc50152b28eb126773d60cd3c68e7c64b5bbe4c1e36ada6"
+  },
+  "src/journey.js": {
+    "bytes": 14211,
+    "sha256": "7d11c7c5857036e17af6da891bc5130237edad964b05f01fa99b701f1deceab4"
+  },
+  "src/library.js": {
+    "bytes": 18223,
+    "sha256": "0cf2ed1ec0410e12665065d7a147c0e164e6a7b19e3e33cf32ba3d8831a8264e"
+  },
+  "src/main.js": {
+    "bytes": 6970,
+    "sha256": "b727c55103bacb109515dde6dc8a2584871948dd975e759d82cea8d07228790e"
+  },
+  "src/map-paint.js": {
+    "bytes": 1350,
+    "sha256": "713061f6ad7bfab428e6063c8b590a564fb6e0868b00a47997ef62e847a5762d"
+  },
+  "src/map-points.js": {
+    "bytes": 3946,
+    "sha256": "78027c288c21430cee88cfa794a8051139d9e3f8015d3f7ac92557f32f3735bb"
+  },
+  "src/map.js": {
+    "bytes": 4208,
+    "sha256": "f08a554446c5b781a5ced26e0f0439fcfc82c3ccc748ce46eb6d116dd61494f3"
+  },
+  "src/saved.js": {
+    "bytes": 972,
+    "sha256": "cbc79092fd04d8fcef107eec06fd8b5492f213616d89be0cf559db9f17d9bff2"
+  },
+  "src/shanhe-scene.js": {
+    "bytes": 18857,
+    "sha256": "207f282072a1a271e2989cb444249b0211a3479fb8aad48f7f03ab374251bdff"
+  },
+  "src/share.js": {
+    "bytes": 5908,
+    "sha256": "6f811f0af3d02d85f13159e54e6a226cbdfcf2c76253b0019c0e442e0139e61b"
+  },
+  "src/style.css": {
+    "bytes": 6003,
+    "sha256": "a77948fbaffff1f25b38284f59bad2961406b3e7236215eac735effd7075759e"
+  },
+  "src/ui.js": {
+    "bytes": 4542,
+    "sha256": "9fb32341ec666fc8f37456ed8cbdc76de9f43b56990c8b3ef249a1eb9204f518"
+  },
+  "src/generated-fonts/noto-sans-sc-400.woff2": {
+    "bytes": 191664,
+    "sha256": "ac2c07b70a6aa811654db03e5fe833179df6b74fac969b44c32fe9237d7d3c9d"
+  },
+  "src/generated-fonts/noto-sans-sc-500.woff2": {
+    "bytes": 194596,
+    "sha256": "d7382c37dbdbed4d23ab2d638b88cdc225f56e69d6f1184ad2e68760b83407e5"
+  },
+  "src/generated-fonts/noto-sans-sc-700.woff2": {
+    "bytes": 195744,
+    "sha256": "29fce3a179b9bc0d759094553a3d167eb39f8e755e08862486cf6ea5cfa0e5a2"
+  },
+  "src/generated-fonts/noto-serif-sc-400.woff2": {
+    "bytes": 244676,
+    "sha256": "04b9977a2e097f55207cd62431e9deae86ad1746571e9b40370b238f665d41c5"
+  },
+  "src/generated-fonts/noto-serif-sc-500.woff2": {
+    "bytes": 246972,
+    "sha256": "26cd87a49503dd9a38576ffe7252aca4fb34beccca8bfa658d751eadbc9a4070"
+  },
+  "src/generated-fonts/noto-serif-sc-700.woff2": {
+    "bytes": 251932,
+    "sha256": "fe8e691462201dff99ef7757f812837fd819c4d370f4756902bd131646aa80d9"
+  },
+  "public/images/culture/food-022-scene.webp": {
+    "bytes": 594308,
+    "sha256": "e1c42ed3813ed9bd4fbb627bab57d9d0baabd95113728c100d3887341827ba91"
+  },
+  "public/images/culture/food-067-scene.webp": {
+    "bytes": 643302,
+    "sha256": "24ebee04ca94143e6f118602813382c93ef4163fda93afb1754b9d8ddbd88dd4"
+  },
+  "public/images/culture/food-068-scene.webp": {
+    "bytes": 542914,
+    "sha256": "b24ffe9547a1d2c0938978012533b2819dd5499339f6eaa4f86386f2e259b8c6"
+  },
+  "public/images/culture/food-070-scene.webp": {
+    "bytes": 639594,
+    "sha256": "bb762af4708259611462cdde0e32e5c529f059b323381a322449fbc5191164b9"
+  },
+  "public/models/shiwei/dongpo-pork.glb": {
+    "bytes": 297156,
+    "sha256": "3b4760036d42b8223fc7b1146b429ccdc95d6e2b11975d10408f734e5dde99d8"
+  },
+  "public/models/shiwei/dongpo-pork.png": {
+    "bytes": 319979,
+    "sha256": "ab7ca7fc5cc9e223c66bcb8d3fac297772a8f986755673e9f9bfd6d1bfe132dd"
+  },
+  "public/models/shiwei/dumplings.glb": {
+    "bytes": 235884,
+    "sha256": "169af60f227c59b6676ee83854c52b464891b585e90c9123a8eee100ab799311"
+  },
+  "public/models/shiwei/dumplings.png": {
+    "bytes": 265960,
+    "sha256": "d37c64cd0cc5aebd36fccf860936d0f2df7735d45ebc1f8165d660b7ac3e74ee"
+  },
+  "public/models/shiwei/mooncake.glb": {
+    "bytes": 450940,
+    "sha256": "6648d153caaa2a61347e9a066acd6df7b99a8f567374e12bdd931848e0f8832f"
+  },
+  "public/models/shiwei/mooncake.png": {
+    "bytes": 297957,
+    "sha256": "b813405291c5bdb197b4d7cc7964ed51e8777ce94b853d7e56803262b213a85e"
+  },
+  "public/models/shiwei/shanhe-relief.glb": {
+    "bytes": 1266168,
+    "sha256": "2226016226ac96094d229cbb2f65b3b4f28a6cf56780d84742d62f89cd19f21a"
+  },
+  "public/models/shiwei/zongzi.glb": {
+    "bytes": 241464,
+    "sha256": "d0a6a210a9e3ffa1f30e6410580d8a1d999db3d72524684985b04addf620fd34"
+  },
+  "public/models/shiwei/zongzi.png": {
+    "bytes": 295618,
+    "sha256": "b0c1484ef24e3af63e6dc8e47beb9535c2ab6eb62614088f6ea20706e84b841f"
+  },
+  "public/licenses/NotoSansSC-OFL.txt": {
+    "bytes": 4314,
+    "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+  },
+  "public/licenses/NotoSerifSC-OFL.txt": {
+    "bytes": 4314,
+    "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3"
+  },
+  "public/licenses/shiwei-assets.txt": {
+    "bytes": 1858,
+    "sha256": "6fd89e321b9f056085a59a78eefaf99155ab09a1cefa2dd4c52b38e25547c35c"
+  }
+}

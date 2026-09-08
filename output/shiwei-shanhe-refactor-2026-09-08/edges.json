@@ -1,0 +1,45 @@
+{
+  "base": "http://127.0.0.1:4189/foods-map",
+  "at": "2026-09-08T09:58:08.474Z",
+  "cases": [
+    {
+      "name": "coincident-eight/filter/map-disposal/history/dialog-focus/context-loss",
+      "status": "pass",
+      "expectedIds": [
+        "food-001",
+        "food-002",
+        "food-003",
+        "food-080",
+        "food-081",
+        "food-083",
+        "food-084",
+        "food-147"
+      ]
+    },
+    {
+      "name": "storage",
+      "status": "pass"
+    },
+    {
+      "name": "model",
+      "status": "pass"
+    },
+    {
+      "name": "webgl",
+      "status": "pass"
+    },
+    {
+      "name": "reduced-motion",
+      "status": "pass"
+    },
+    {
+      "name": "data-retry",
+      "status": "pass"
+    },
+    {
+      "name": "late-share",
+      "status": "pass"
+    }
+  ],
+  "errors": []
+}

@@ -11,6 +11,7 @@ export default defineConfig({
         codeSplitting: {
           groups: [
             { name: 'maplibre', test: /node_modules[\\/]maplibre-gl[\\/]/, priority: 10 },
+            { name: 'three', test: /node_modules[\\/]three[\\/]/, priority: 10 },
           ],
         },
       },
