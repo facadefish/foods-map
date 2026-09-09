@@ -3,8 +3,10 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { JOURNEYS, exhibitionPoint } from './journey-data.js';
-import { foodPointData } from './map-points.js';
+import { ATLAS_FOODS, atlasImage } from './atlas-selection.js';
+import { foodCutout } from './content.js';
 
+// Geographic anchors use the terrain projection without editorial offsets.
 const MODEL_BASE = `${import.meta.env.BASE_URL}models/shiwei/`;
 const DISPLAY_POSITIONS = {
   'food-022': [2.0, 1.12, 1.6],
@@ -37,7 +39,7 @@ export async function createShanheScene(container, { selectedId, onSelect, still
   controls.dampingFactor = .075;
   controls.enablePan = atlas;
   controls.screenSpacePanning = false;
-  controls.minDistance = 3.5;
+  controls.minDistance = atlas ? .8 : 3.5;
   controls.maxDistance = 24;
   controls.minPolarAngle = .25;
   controls.maxPolarAngle = Math.PI * .45;
@@ -77,6 +79,9 @@ export async function createShanheScene(container, { selectedId, onSelect, still
   scene.add(decorative);
   const labelRoot = container.querySelector('.shanhe-place-labels');
   const labels = [];
+  const lines = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  lines.classList.add('atlas-leaders');
+  if (atlas) labelRoot.append(lines);
   let disposed = false;
   let inView = true;
   let contextUnavailable = false;
@@ -88,6 +93,12 @@ export async function createShanheScene(container, { selectedId, onSelect, still
   let userDragging = false;
   let lastTime = 0;
   let currentTime = 0;
+  let regionName = '';
+  let regionView = null;
+  let terrainModel;
+  let provinceFeatures = [];
+  const provinceOutline = new THREE.Group();
+  scene.add(provinceOutline);
   document.fonts.ready.then(() => { if (!disposed) pendingFrames = 3; });
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -127,12 +138,23 @@ export async function createShanheScene(container, { selectedId, onSelect, still
     labelRoot.replaceChildren();
   }
 
+  function frameAtlas(nextMode) {
+    if (!atlas) return;
+    const width=container.clientWidth,height=container.clientHeight;
+    if (!width || !height) return;
+    camera.setViewOffset(width,height,width>=700?-width*.16:0,nextMode==='region'?-height*.1:0,width,height);
+    camera.updateProjectionMatrix();
+  }
   function viewFor(id, nextMode) {
     const mobile = container.clientWidth < 700;
+    if (nextMode === 'region' && regionView) return regionView;
     if (nextMode === 'overview') {
-      if (atlas) return mobile
-        ? { position: new THREE.Vector3(1.4, 9.4, 9.4), target: new THREE.Vector3(.7, 0, 0) }
-        : { position: new THREE.Vector3(1.3, 7.4, 7.2), target: new THREE.Vector3(.2, 0, -.25) };
+      if (atlas) {
+        const usableWidth=container.clientWidth*(mobile ? .94 : .65);
+        const distance=Math.max(11,10/(2*Math.tan(THREE.MathUtils.degToRad(camera.fov/2))*(usableWidth/container.clientHeight)));
+        const target=new THREE.Vector3(.2,0,-.25);
+        return {position:target.clone().add(new THREE.Vector3(.07,.72,.70).normalize().multiplyScalar(Math.min(distance,24))),target};
+      }
       return mobile
         ? { position: new THREE.Vector3(1.5, 12.2, 16.5), target: new THREE.Vector3(.4, .1, .1) }
         : { position: container.clientWidth < 1100 ? new THREE.Vector3(2, 10.1, 15.1) : new THREE.Vector3(2.0, 7.8, 11.6), target: new THREE.Vector3(.35, .15, 0) };
@@ -148,12 +170,14 @@ export async function createShanheScene(container, { selectedId, onSelect, still
   }
 
   function select(id, nextMode = 'dish', immediate = false) {
+    frameAtlas(nextMode);
     activeId = id;
+    if (atlas && nextMode === 'overview' && regionName) { regionName = ''; rebuildLabels(); clearProvince(); }
     mode = nextMode;
     const view = viewFor(id, mode);
     labels.forEach(({ element, id: labelId }) => {
       element.classList.toggle('is-selected', labelId === id);
-      element.hidden = mode !== 'overview' && labelId !== id;
+      element.hidden = !atlas && mode !== 'overview' && labelId !== id;
     });
     dishes.forEach((group, dishId) => {
       group.visible = mode === 'overview' || id === dishId;
@@ -178,8 +202,7 @@ export async function createShanheScene(container, { selectedId, onSelect, still
     renderer.setSize(width, height, false);
     camera.aspect = width / height;
     // Reserve the left reading column without moving semantic text into WebGL.
-    if (atlas && width >= 1000) camera.setViewOffset(width, height, -width * .07, 0, width, height);
-    else camera.clearViewOffset();
+    frameAtlas(mode);
     camera.updateProjectionMatrix();
     select(activeId, mode, true);
     pendingFrames = 3;
@@ -189,22 +212,23 @@ export async function createShanheScene(container, { selectedId, onSelect, still
 
   const project = new THREE.Vector3();
   function positionLabels() {
-    const boxes = [];
     labels.forEach(label => {
-      project.copy(label.position).project(camera);
-      let visible = project.z < 1 && Math.abs(project.x) < .95 && Math.abs(project.y) < .92;
-      const x = (project.x * .5 + .5) * container.clientWidth, y = (-project.y * .5 + .5) * container.clientHeight;
-      if (atlas) {
-        // Labels keep their geographical anchor. Collisions reveal on zoom;
-        // every co-located food remains reachable in the selected place list.
-        const w = label.element.offsetWidth || 82, ht = label.element.offsetHeight || 40;
-        const rect = [x - w / 2, y - ht, x + w / 2, y];
-        visible = visible && !boxes.some(b => rect[0] < b[2] + 2 && rect[2] > b[0] - 2 && rect[1] < b[3] + 3 && rect[3] > b[1] - 3);
-        if (visible) boxes.push(rect);
+      project.copy(label.display || label.position).project(camera);
+      const visible = project.z > -1 && project.z < 1 && Math.abs(project.x) < 1.08 && Math.abs(project.y) < 1.08;
+      const x = (project.x * .5 + .5) * container.clientWidth;
+      const y = (-project.y * .5 + .5) * container.clientHeight;
+      // Project fixed map-space positions, including during camera transitions.
+      // Never clamp, re-pack or interpolate screen positions.
+      if (label.leader) {
+        const anchor=label.position.clone().project(camera);
+        label.leader.setAttribute('x1', (anchor.x*.5+.5)*container.clientWidth); label.leader.setAttribute('y1', (-anchor.y*.5+.5)*container.clientHeight);
+        label.leader.setAttribute('x2', x); label.leader.setAttribute('y2', y - 12);
+        label.leader.style.visibility = visible ? 'visible' : 'hidden';
       }
       label.element.style.opacity = visible ? '1' : '0';
       label.element.style.visibility = visible ? 'visible' : 'hidden';
       label.element.style.transform = `translate(${x}px,${y}px) translate(-50%,-100%)`;
+      label.element.style.zIndex = label.id === activeId ? '5' : String(Math.round((1-project.z)*100));
     });
   }
 
@@ -227,7 +251,7 @@ export async function createShanheScene(container, { selectedId, onSelect, still
       dishes.forEach((group, id) => {
         group.position.y = positions[id][1] + Math.sin(currentTime * .6 + JOURNEYS.findIndex(item => item.id === id)) * .026;
       });
-      changed = true;
+      changed = changed || dishes.size > 0;
     }
     if (controls.update()) changed = true;
     if (changed || userDragging) {
@@ -235,6 +259,7 @@ export async function createShanheScene(container, { selectedId, onSelect, still
       positionLabels();
       pendingFrames = Math.max(0, pendingFrames - 1);
       // Real renderer counters are available for production acceptance, not UI.
+      renderer.domElement.dataset.viewProjection = new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix,camera.matrixWorldInverse).elements.join(',');
       renderer.domElement.dataset.drawCalls = String(renderer.info.render.calls);
       renderer.domElement.dataset.triangles = String(renderer.info.render.triangles);
       renderer.domElement.dataset.mode = mode;
@@ -304,8 +329,10 @@ export async function createShanheScene(container, { selectedId, onSelect, still
     if (!dishOnly) {
       const terrain = await loadModel('shanhe-relief');
       if (atlas) terrain.scale.y = .46;
+      terrainModel = terrain;
       if (atlas) terrain.traverse(node => {
         if (!node.isMesh) return;
+        node.castShadow=false;
         const colors = node.geometry.attributes.color;
         if (colors) {
           const color = new THREE.Color();
@@ -314,16 +341,32 @@ export async function createShanheScene(container, { selectedId, onSelect, still
             color.set('#106976').lerp(new THREE.Color('#d7b76c'), value ** 1.3);
             colors.setXYZ(i, color.r, color.g, color.b);
           }
+          const positions=node.geometry.attributes.position;
+          const coast=[];
+          for(let i=0;i<positions.count;i++)if(positions.getY(i)<-.10)coast.push([positions.getX(i),positions.getZ(i)]);
+          const rgba=new Float32Array(colors.count*4);
+          for(let i=0;i<colors.count;i++){
+            let distance=.14;
+            const x=positions.getX(i),z=positions.getZ(i);
+            for(const [cx,cz] of coast){if(Math.abs(x-cx)<distance&&Math.abs(z-cz)<distance)distance=Math.min(distance,Math.hypot(x-cx,z-cz));}
+            rgba.set([colors.getX(i),colors.getY(i),colors.getZ(i),THREE.MathUtils.smoothstep(distance,0,.14)],i*4);
+          }
+          // Fade only the narrow shoreline band, including the vertical skirt.
+          node.geometry.setAttribute('color',new THREE.BufferAttribute(rgba,4));
           colors.needsUpdate = true;
         }
-        for (const material of Array.isArray(node.material) ? node.material : [node.material]) { material.roughness = .83; material.metalness = .12; }
+        for (const material of Array.isArray(node.material) ? node.material : [node.material]) {
+          material.roughness = .94; material.metalness = .04;
+          material.transparent = true;
+
+        }
       });
       scene.add(terrain);
     }
     select(activeId, 'overview', true);
     resize();
     visibility();
-    await Promise.all((dishOnly ? JOURNEYS.filter(j => j.id === selectedId) : JOURNEYS).map(async (journey, index) => {
+    await Promise.all((atlas ? [] : dishOnly ? JOURNEYS.filter(j => j.id === selectedId && j.model) : JOURNEYS.filter(j=>j.model)).map(async (journey, index) => {
       const group = await loadModel(journey.model);
       group.position.set(...positions[journey.id]);
       group.rotation.y = [-.20, -.30, .25, .15][index];
@@ -351,25 +394,12 @@ export async function createShanheScene(container, { selectedId, onSelect, still
       labels.push({ id: journey.id, element, position: new THREE.Vector3(display.x + .35, display.y - .15, display.z + .25) });
     }));
     if (atlas) {
-      const groups = foodPointData(foods, new Set()).features.sort((a, b) => b.properties.food_count - a.properties.food_count);
-      for (const group of groups) {
-        const ids = JSON.parse(group.properties.foodIds);
-        const members = ids.map(id => foods.find(food => food.id === id));
-        const food = members.find(f => JOURNEYS.some(j => j.id === f.id)) || members[0];
-        const element = document.createElement('button');
-        element.type = 'button'; element.className = 'shanhe-place-label atlas-food-label';
-        element.dataset.foodIds = ids.join(',');
-        element.textContent = food.name;
-        const small = document.createElement('small'); small.textContent = `${food.origin.province} · ${ids.length} 味`; element.append(small);
-        element.title = members.map(f => f.name).join('、');
-        element.setAttribute('aria-label', `${food.origin.province}：${members.map(f => f.name).join('、')}`);
-        element.addEventListener('click', () => onPlaceSelect(members, element), { signal });
-        labelRoot.append(element);
-        const position = new THREE.Vector3(...exhibitionPoint(group.geometry.coordinates, .36));
-        labels.push({ id: food.id, element, position });
-        const beacon = new THREE.Mesh(new THREE.SphereGeometry(.024, 6, 6), new THREE.MeshBasicMaterial({ color: '#f7dc9d' }));
-        beacon.position.copy(position); decorative.add(beacon);
-      }
+      try {
+        const response = await fetch(`${import.meta.env.BASE_URL}map/china-atlas-lines.geojson`, { signal });
+        if (!response.ok) throw new Error('Province boundaries unavailable');
+        provinceFeatures = (await response.json()).features.filter(f => f.properties.kind === 'boundary');
+      } catch (error) { if (error.name === 'AbortError') throw error; }
+      rebuildLabels();
     }
     if (signal.aborted) throw new DOMException('Scene unmounted', 'AbortError');
     renderer.domElement.dataset.loadedModels = String(dishes.size + (dishOnly ? 0 : 1));
@@ -378,12 +408,117 @@ export async function createShanheScene(container, { selectedId, onSelect, still
     dispose();
     throw error;
   }
+  function groundPoint(lng, lat) {
+    const point = new THREE.Vector3(...exhibitionPoint([lng, lat], .08));
+    if (terrainModel) {
+      terrainModel.updateMatrixWorld(true);
+      const hit = new THREE.Raycaster(new THREE.Vector3(point.x, 4, point.z), new THREE.Vector3(0,-1,0)).intersectObject(terrainModel, true)[0];
+      if (hit) point.y = hit.point.y + .035;
+    }
+    return point;
+  }
+  function clearProvince() {
+    disposeObject(provinceOutline);
+    provinceOutline.clear();
+    delete container.dataset.region;
+  }
+  function rebuildLabels() {
+    labels.forEach(label => { label.element.remove(); label.leader?.remove(); });
+    labels.length = 0;
+    disposeObject(decorative); decorative.clear();
+    const groups = [];
+    if (regionName) {
+      const byPoint = new Map();
+      foods.filter(f=>f.origin.province===regionName).forEach(food=>{
+        const key = `${food.origin.lng},${food.origin.lat}`;
+        if (!byPoint.has(key)) byPoint.set(key, []);
+        byPoint.get(key).push(food);
+      });
+      groups.push(...byPoint.values());
+    } else ATLAS_FOODS.forEach(id=>groups.push([foods.find(f=>f.id===id)]));
+    for (const members of groups) {
+      const food = members.find(f=>ATLAS_FOODS.includes(f.id)) || members[0];
+      const place = document.createElement('div');
+      place.className = 'atlas-place';
+      place.dataset.foodIds = members.map(f=>f.id).join(',');
+      const cards = document.createElement('div');
+        cards.className = 'atlas-place-cards';
+        cards.style.setProperty('--place-columns', members.length > 6 ? 3 : members.length > 2 ? 2 : 1);
+      place.append(cards);
+      if (members.length > 1) {
+        const caption = document.createElement('small');
+        caption.className = 'atlas-place-caption';
+        caption.textContent = `${members.length} 味 · 同一地域坐标`;
+        place.append(caption);
+      }
+      for (const member of members) {
+      const element = document.createElement('button');
+      element.type = 'button'; element.className = 'shanhe-place-label atlas-food-label atlas-dish';
+      element.style.setProperty('--taste-order',String(labels.length));
+      element.dataset.featuredId = member.id; element.dataset.foodIds = member.id;
+      const source = ATLAS_FOODS.includes(member.id) ? atlasImage(member.id) : foodCutout(member);
+      if (source) {
+        const img=document.createElement('img');img.src=source;img.alt='';img.draggable=false;
+        if(!ATLAS_FOODS.includes(member.id) && !source.includes('/atlas/'))img.className='atlas-local-art';
+        img.addEventListener('error',()=>{img.hidden=true;element.classList.add('art-unavailable');},{signal});
+        element.append(img);
+      } else element.classList.add('art-unavailable');
+      const steam=document.createElement('i');steam.className='dish-aroma';steam.setAttribute('aria-hidden','true');element.append(steam);
+      const name=document.createElement('span');name.textContent=member.name;element.append(name);
+      const small=document.createElement('small');small.textContent=member.origin.province;element.append(small);
+      element.title=`${member.name} · ${member.origin.city || member.origin.province} · 地域文化展示点`;
+      element.setAttribute('aria-label',`${member.origin.province}：${member.name}`);
+      element.addEventListener('click',()=>onPlaceSelect([member],element),{signal});
+      cards.append(element);
+      }
+      labelRoot.append(place);
+      const position=groundPoint(food.origin.lng,food.origin.lat);
+      const leader=document.createElementNS('http://www.w3.org/2000/svg','line');leader.dataset.foodId=food.id;lines.append(leader);
+      const display=position.clone();
+      place.dataset.mapPosition=display.toArray().join(',');
+      place.dataset.anchorPosition=position.toArray().join(',');
+      place.dataset.coordinates=[food.origin.lng,food.origin.lat].join(',');
+      labels.push({id:food.id,element:place,position,display,leader});
+      const beacon=new THREE.Mesh(new THREE.RingGeometry(.018,.027,24),new THREE.MeshBasicMaterial({color:'#f7dc9d',side:THREE.DoubleSide}));
+      beacon.rotation.x=-Math.PI/2;beacon.position.copy(position);decorative.add(beacon);
+    }
+    pendingFrames=3;
+  }
+  function moveTo(view) {
+    if (still || reduced.matches) { camera.position.copy(view.position); controls.target.copy(view.target); controls.update(); transition=null; }
+    else transition={from:camera.position.clone(),targetFrom:controls.target.clone(),...view,start:performance.now(),duration:1300};
+    pendingFrames=4;
+  }
+  function focusProvince(name) {
+    const members=foods.filter(f=>f.origin.province===name);
+    if(!members.length) {select(activeId,'overview');return;}
+      regionName=name;mode='region';clearProvince();container.dataset.region=name;
+      frameAtlas(mode);
+    const feature=provinceFeatures.find(f=>f.properties.shapeNameZh===name);
+    const polygons=feature ? (feature.geometry.type==='Polygon'?[feature.geometry.coordinates]:feature.geometry.coordinates) : [];
+    const bounds=new THREE.Box3();
+    // Fit the main polygon; small offshore islands stay in the source geometry.
+    const main=[...polygons].sort((a,b)=>b[0].length-a[0].length)[0];
+    (main?.[0]||members.map(f=>[f.origin.lng,f.origin.lat])).forEach(([lng,lat])=>bounds.expandByPoint(groundPoint(lng,lat)));
+    for(const polygon of polygons) for(const ring of polygon) {
+      const points=ring.map(([lng,lat])=>groundPoint(lng,lat).add(new THREE.Vector3(0,.025,0)));
+      provinceOutline.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(points),new THREE.LineBasicMaterial({color:'#f8d28d',transparent:true,opacity:.95,depthTest:false})));
+    }
+    const point=bounds.getCenter(new THREE.Vector3());
+    const size=bounds.getSize(new THREE.Vector3());
+    const aspect=(container.clientWidth<700?container.clientWidth:container.clientWidth*.6)/container.clientHeight;
+    const distance=THREE.MathUtils.clamp(Math.max(size.z*1.25,size.x/aspect)/ (2*Math.tan(THREE.MathUtils.degToRad(camera.fov/2)))*1.35,1.3,17);
+    regionView={position:point.clone().add(new THREE.Vector3(0,distance*.82,distance*.58)),target:point};
+    rebuildLabels();moveTo(regionView);
+  }
   return {
     select,
-    focusRegion(lng, lat) {
-      const point = new THREE.Vector3(...exhibitionPoint([lng, lat], .25));
-      camera.position.copy(point).add(new THREE.Vector3(.3, 5.3, 5.4));
-      controls.target.copy(point); transition = null; pendingFrames = 4;
+    focusProvince,
+    focusRegion(lng, lat, id) {
+      if(id){activeId=id;labelRoot.querySelectorAll('[data-featured-id]').forEach(element=>element.classList.toggle('is-selected',element.dataset.featuredId===id));}
+      if(regionName) {pendingFrames=3;return;}
+      const point=groundPoint(lng,lat);
+      moveTo({position:point.clone().add(new THREE.Vector3(.1,3.7,3.8)),target:point});
     },
     zoom(factor) {
       const offset = camera.position.clone().sub(controls.target);

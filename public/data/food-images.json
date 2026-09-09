@@ -1,37 +1,605 @@
 {
   "fallback": "./images/foods/fallback-map.svg",
   "items": {
-    "food-001": { "src": "./images/foods/food-001.webp", "alt": "北京烤鸭统一风格插画" },
-    "food-003": { "src": "./images/foods/food-003.webp", "alt": "炸酱面统一风格插画" },
-    "food-004": { "src": "./images/foods/food-004.webp", "alt": "狗不理包子统一风格插画" },
-    "food-005": { "src": "./images/foods/food-005.webp", "alt": "驴肉火烧统一风格插画" },
-    "food-007": { "src": "./images/foods/food-007.webp", "alt": "刀削面统一风格插画" },
-    "food-010": { "src": "./images/foods/food-010.webp", "alt": "烤全羊统一风格插画" },
-    "food-013": { "src": "./images/foods/food-013.webp", "alt": "朝鲜冷面统一风格插画" },
-    "food-016": { "src": "./images/foods/food-016.webp", "alt": "锅包肉统一风格插画" },
-    "food-017": { "src": "./images/foods/food-017.webp", "alt": "小笼包统一风格插画" },
-    "food-018": { "src": "./images/foods/food-018.webp", "alt": "盐水鸭统一风格插画" },
-    "food-019": { "src": "./images/foods/food-019.webp", "alt": "扬州炒饭统一风格插画" },
-    "food-020": { "src": "./images/foods/food-020.webp", "alt": "松鼠鳜鱼统一风格插画" },
-    "food-021": { "src": "./images/foods/food-021.webp", "alt": "西湖醋鱼统一风格插画" },
-    "food-022": { "src": "./images/foods/food-022.webp", "alt": "东坡肉统一风格插画" },
-    "food-023": { "src": "./images/foods/food-023.webp", "alt": "宁波汤圆统一风格插画" },
-    "food-026": { "src": "./images/foods/food-026.webp", "alt": "佛跳墙统一风格插画" },
-    "food-032": { "src": "./images/foods/food-032.webp", "alt": "德州扒鸡统一风格插画" },
-    "food-034": { "src": "./images/foods/food-034.webp", "alt": "胡辣汤统一风格插画" },
-    "food-035": { "src": "./images/foods/food-035.webp", "alt": "洛阳水席统一风格插画" },
-    "food-038": { "src": "./images/foods/food-038.webp", "alt": "臭豆腐统一风格插画" },
-    "food-039": { "src": "./images/foods/food-039.webp", "alt": "剁椒鱼头统一风格插画" },
-    "food-040": { "src": "./images/foods/food-040.webp", "alt": "白切鸡统一风格插画" },
-    "food-041": { "src": "./images/foods/food-041.webp", "alt": "肠粉统一风格插画" },
-    "food-046": { "src": "./images/foods/food-046.webp", "alt": "麻婆豆腐统一风格插画" },
-    "food-047": { "src": "./images/foods/food-047.webp", "alt": "回锅肉统一风格插画" },
-    "food-049": { "src": "./images/foods/food-049.webp", "alt": "重庆火锅统一风格插画" },
-    "food-052": { "src": "./images/foods/food-052.webp", "alt": "过桥米线统一风格插画" },
-    "food-053": { "src": "./images/foods/food-053.webp", "alt": "汽锅鸡统一风格插画" },
-    "food-054": { "src": "./images/foods/food-054.webp", "alt": "酥油茶统一风格插画" },
-    "food-056": { "src": "./images/foods/food-056.webp", "alt": "羊肉泡馍统一风格插画" },
-    "food-057": { "src": "./images/foods/food-057.webp", "alt": "肉夹馍统一风格插画" },
-    "food-059": { "src": "./images/foods/food-059.webp", "alt": "兰州牛肉面统一风格插画" }
+    "food-001": {
+      "src": "./images/atlas/food-001.webp",
+      "alt": "北京烤鸭的AI艺术呈现"
+    },
+    "food-003": {
+      "src": "./images/atlas/food-003.webp",
+      "alt": "炸酱面的AI艺术呈现"
+    },
+    "food-004": {
+      "src": "./images/atlas/food-004.webp",
+      "alt": "狗不理包子的AI艺术呈现"
+    },
+    "food-005": {
+      "src": "./images/atlas/food-005.webp",
+      "alt": "驴肉火烧的AI艺术呈现"
+    },
+    "food-007": {
+      "src": "./images/atlas/food-007.webp",
+      "alt": "刀削面的AI艺术呈现"
+    },
+    "food-010": {
+      "src": "./images/atlas/food-010.webp",
+      "alt": "烤全羊的AI艺术呈现"
+    },
+    "food-013": {
+      "src": "./images/atlas/food-013.webp",
+      "alt": "朝鲜冷面的AI艺术呈现"
+    },
+    "food-016": {
+      "src": "./images/atlas/food-016.webp",
+      "alt": "锅包肉的AI艺术呈现"
+    },
+    "food-017": {
+      "src": "./images/atlas/food-017.webp",
+      "alt": "小笼包的AI艺术呈现"
+    },
+    "food-018": {
+      "src": "./images/atlas/food-018.webp",
+      "alt": "盐水鸭的AI艺术呈现"
+    },
+    "food-019": {
+      "src": "./images/atlas/food-019.webp",
+      "alt": "扬州炒饭的AI艺术呈现"
+    },
+    "food-020": {
+      "src": "./images/atlas/food-020.webp",
+      "alt": "松鼠鳜鱼的AI艺术呈现"
+    },
+    "food-021": {
+      "src": "./images/atlas/food-021.webp",
+      "alt": "西湖醋鱼的AI艺术呈现"
+    },
+    "food-022": {
+      "src": "./images/atlas/food-022.webp",
+      "alt": "东坡肉的AI艺术呈现"
+    },
+    "food-023": {
+      "src": "./images/atlas/food-023.webp",
+      "alt": "宁波汤圆的AI艺术呈现"
+    },
+    "food-026": {
+      "src": "./images/atlas/food-026.webp",
+      "alt": "佛跳墙的AI艺术呈现"
+    },
+    "food-032": {
+      "src": "./images/atlas/food-032.webp",
+      "alt": "德州扒鸡的AI艺术呈现"
+    },
+    "food-034": {
+      "src": "./images/atlas/food-034.webp",
+      "alt": "胡辣汤的AI艺术呈现"
+    },
+    "food-035": {
+      "src": "./images/atlas/food-035.webp",
+      "alt": "洛阳水席的AI艺术呈现"
+    },
+    "food-038": {
+      "src": "./images/atlas/food-038.webp",
+      "alt": "臭豆腐的AI艺术呈现"
+    },
+    "food-039": {
+      "src": "./images/atlas/food-039.webp",
+      "alt": "剁椒鱼头的AI艺术呈现"
+    },
+    "food-040": {
+      "src": "./images/atlas/food-040.webp",
+      "alt": "白切鸡的AI艺术呈现"
+    },
+    "food-041": {
+      "src": "./images/atlas/food-041.webp",
+      "alt": "肠粉的AI艺术呈现"
+    },
+    "food-046": {
+      "src": "./images/atlas/food-046.webp",
+      "alt": "麻婆豆腐的AI艺术呈现"
+    },
+    "food-047": {
+      "src": "./images/atlas/food-047.webp",
+      "alt": "回锅肉的AI艺术呈现"
+    },
+    "food-049": {
+      "src": "./images/atlas/food-049.webp",
+      "alt": "重庆火锅的AI艺术呈现"
+    },
+    "food-052": {
+      "src": "./images/atlas/food-052.webp",
+      "alt": "过桥米线的AI艺术呈现"
+    },
+    "food-053": {
+      "src": "./images/atlas/food-053.webp",
+      "alt": "汽锅鸡的AI艺术呈现"
+    },
+    "food-054": {
+      "src": "./images/atlas/food-054.webp",
+      "alt": "酥油茶的AI艺术呈现"
+    },
+    "food-056": {
+      "src": "./images/atlas/food-056.webp",
+      "alt": "羊肉泡馍的AI艺术呈现"
+    },
+    "food-057": {
+      "src": "./images/atlas/food-057.webp",
+      "alt": "肉夹馍的AI艺术呈现"
+    },
+    "food-059": {
+      "src": "./images/atlas/food-059.webp",
+      "alt": "兰州牛肉面的AI艺术呈现"
+    },
+    "food-014": {
+      "src": "./images/atlas/food-014.webp",
+      "alt": "李连贵熏肉大饼的AI艺术呈现"
+    },
+    "food-064": {
+      "src": "./images/atlas/food-064.webp",
+      "alt": "馕的AI艺术呈现"
+    },
+    "food-079": {
+      "src": "./images/atlas/food-079.webp",
+      "alt": "烤羊肉串的AI艺术呈现"
+    },
+    "food-127": {
+      "src": "./images/atlas/food-127.webp",
+      "alt": "烤包子的AI艺术呈现"
+    },
+    "food-128": {
+      "src": "./images/atlas/food-128.webp",
+      "alt": "拌面的AI艺术呈现"
+    },
+    "food-002": {
+      "src": "./images/atlas/food-002.webp",
+      "alt": "豆汁的AI艺术呈现"
+    },
+    "food-006": {
+      "src": "./images/atlas/food-006.webp",
+      "alt": "藁城宫面的AI艺术呈现"
+    },
+    "food-008": {
+      "src": "./images/atlas/food-008.webp",
+      "alt": "平遥牛肉的AI艺术呈现"
+    },
+    "food-009": {
+      "src": "./images/atlas/food-009.webp",
+      "alt": "太原头脑的AI艺术呈现"
+    },
+    "food-011": {
+      "src": "./images/atlas/food-011.webp",
+      "alt": "酸菜炖粉条的AI艺术呈现"
+    },
+    "food-012": {
+      "src": "./images/atlas/food-012.webp",
+      "alt": "老边饺子的AI艺术呈现"
+    },
+    "food-015": {
+      "src": "./images/atlas/food-015.webp",
+      "alt": "哈尔滨红肠的AI艺术呈现"
+    },
+    "food-024": {
+      "src": "./images/atlas/food-024.webp",
+      "alt": "臭鳜鱼的AI艺术呈现"
+    },
+    "food-025": {
+      "src": "./images/atlas/food-025.webp",
+      "alt": "毛豆腐的AI艺术呈现"
+    },
+    "food-027": {
+      "src": "./images/atlas/food-027.webp",
+      "alt": "沙县扁肉的AI艺术呈现"
+    },
+    "food-028": {
+      "src": "./images/atlas/food-028.webp",
+      "alt": "瓦罐汤的AI艺术呈现"
+    },
+    "food-029": {
+      "src": "./images/atlas/food-029.webp",
+      "alt": "南昌拌粉的AI艺术呈现"
+    },
+    "food-030": {
+      "src": "./images/atlas/food-030.webp",
+      "alt": "把子肉的AI艺术呈现"
+    },
+    "food-031": {
+      "src": "./images/atlas/food-031.webp",
+      "alt": "煎饼卷大葱的AI艺术呈现"
+    },
+    "food-033": {
+      "src": "./images/atlas/food-033.webp",
+      "alt": "烩面的AI艺术呈现"
+    },
+    "food-036": {
+      "src": "./images/atlas/food-036.webp",
+      "alt": "武昌鱼的AI艺术呈现"
+    },
+    "food-037": {
+      "src": "./images/atlas/food-037.webp",
+      "alt": "排骨藕汤的AI艺术呈现"
+    },
+    "food-042": {
+      "src": "./images/atlas/food-042.webp",
+      "alt": "煲仔饭的AI艺术呈现"
+    },
+    "food-043": {
+      "src": "./images/atlas/food-043.webp",
+      "alt": "桂林米粉的AI艺术呈现"
+    },
+    "food-044": {
+      "src": "./images/atlas/food-044.webp",
+      "alt": "文昌鸡的AI艺术呈现"
+    },
+    "food-045": {
+      "src": "./images/atlas/food-045.webp",
+      "alt": "海南鸡饭的AI艺术呈现"
+    },
+    "food-048": {
+      "src": "./images/atlas/food-048.webp",
+      "alt": "担担面的AI艺术呈现"
+    },
+    "food-050": {
+      "src": "./images/atlas/food-050.webp",
+      "alt": "酸辣粉的AI艺术呈现"
+    },
+    "food-051": {
+      "src": "./images/atlas/food-051.webp",
+      "alt": "宫保鸡丁的AI艺术呈现"
+    },
+    "food-055": {
+      "src": "./images/atlas/food-055.webp",
+      "alt": "糌粑的AI艺术呈现"
+    },
+    "food-058": {
+      "src": "./images/atlas/food-058.webp",
+      "alt": "biangbiang面的AI艺术呈现"
+    },
+    "food-060": {
+      "src": "./images/atlas/food-060.webp",
+      "alt": "酿皮子的AI艺术呈现"
+    },
+    "food-061": {
+      "src": "./images/atlas/food-061.webp",
+      "alt": "青海酿皮的AI艺术呈现"
+    },
+    "food-062": {
+      "src": "./images/atlas/food-062.webp",
+      "alt": "手抓羊肉的AI艺术呈现"
+    },
+    "food-063": {
+      "src": "./images/atlas/food-063.webp",
+      "alt": "烩羊杂碎的AI艺术呈现"
+    },
+    "food-065": {
+      "src": "./images/atlas/food-065.webp",
+      "alt": "蚵仔煎的AI艺术呈现"
+    },
+    "food-066": {
+      "src": "./images/atlas/food-066.webp",
+      "alt": "云吞面的AI艺术呈现"
+    },
+    "food-067": {
+      "src": "./images/atlas/food-067.webp",
+      "alt": "粽子的AI艺术呈现"
+    },
+    "food-068": {
+      "src": "./images/atlas/food-068.webp",
+      "alt": "饺子的AI艺术呈现"
+    },
+    "food-069": {
+      "src": "./images/atlas/food-069.webp",
+      "alt": "豆腐的AI艺术呈现"
+    },
+    "food-070": {
+      "src": "./images/atlas/food-070.webp",
+      "alt": "月饼的AI艺术呈现"
+    },
+    "food-071": {
+      "src": "./images/atlas/food-071.webp",
+      "alt": "烧饼的AI艺术呈现"
+    },
+    "food-072": {
+      "src": "./images/atlas/food-072.webp",
+      "alt": "年糕的AI艺术呈现"
+    },
+    "food-073": {
+      "src": "./images/atlas/food-073.webp",
+      "alt": "腊肉的AI艺术呈现"
+    },
+    "food-074": {
+      "src": "./images/atlas/food-074.webp",
+      "alt": "春卷的AI艺术呈现"
+    },
+    "food-075": {
+      "src": "./images/atlas/food-075.webp",
+      "alt": "油条的AI艺术呈现"
+    },
+    "food-076": {
+      "src": "./images/atlas/food-076.webp",
+      "alt": "豆浆的AI艺术呈现"
+    },
+    "food-077": {
+      "src": "./images/atlas/food-077.webp",
+      "alt": "凉皮的AI艺术呈现"
+    },
+    "food-078": {
+      "src": "./images/atlas/food-078.webp",
+      "alt": "拉面的AI艺术呈现"
+    },
+    "food-080": {
+      "src": "./images/atlas/food-080.webp",
+      "alt": "炒肝的AI艺术呈现"
+    },
+    "food-081": {
+      "src": "./images/atlas/food-081.webp",
+      "alt": "爆肚的AI艺术呈现"
+    },
+    "food-082": {
+      "src": "./images/atlas/food-082.webp",
+      "alt": "煎饼果子的AI艺术呈现"
+    },
+    "food-083": {
+      "src": "./images/atlas/food-083.webp",
+      "alt": "羊蝎子的AI艺术呈现"
+    },
+    "food-084": {
+      "src": "./images/atlas/food-084.webp",
+      "alt": "糖火烧的AI艺术呈现"
+    },
+    "food-085": {
+      "src": "./images/atlas/food-085.webp",
+      "alt": "贴饽饽熬小鱼的AI艺术呈现"
+    },
+    "food-086": {
+      "src": "./images/atlas/food-086.webp",
+      "alt": "正定八大碗的AI艺术呈现"
+    },
+    "food-087": {
+      "src": "./images/atlas/food-087.webp",
+      "alt": "金凤扒鸡的AI艺术呈现"
+    },
+    "food-088": {
+      "src": "./images/atlas/food-088.webp",
+      "alt": "浑源凉粉的AI艺术呈现"
+    },
+    "food-089": {
+      "src": "./images/atlas/food-089.webp",
+      "alt": "太谷饼的AI艺术呈现"
+    },
+    "food-090": {
+      "src": "./images/atlas/food-090.webp",
+      "alt": "烧麦的AI艺术呈现"
+    },
+    "food-091": {
+      "src": "./images/atlas/food-091.webp",
+      "alt": "铁锅炖的AI艺术呈现"
+    },
+    "food-092": {
+      "src": "./images/atlas/food-092.webp",
+      "alt": "杀猪菜的AI艺术呈现"
+    },
+    "food-093": {
+      "src": "./images/atlas/food-093.webp",
+      "alt": "白肉血肠的AI艺术呈现"
+    },
+    "food-094": {
+      "src": "./images/atlas/food-094.webp",
+      "alt": "翡翠烧麦的AI艺术呈现"
+    },
+    "food-095": {
+      "src": "./images/atlas/food-095.webp",
+      "alt": "大煮干丝的AI艺术呈现"
+    },
+    "food-096": {
+      "src": "./images/atlas/food-096.webp",
+      "alt": "叫化鸡的AI艺术呈现"
+    },
+    "food-097": {
+      "src": "./images/atlas/food-097.webp",
+      "alt": "片儿川的AI艺术呈现"
+    },
+    "food-098": {
+      "src": "./images/atlas/food-098.webp",
+      "alt": "龙井虾仁的AI艺术呈现"
+    },
+    "food-099": {
+      "src": "./images/atlas/food-099.webp",
+      "alt": "温州鱼丸的AI艺术呈现"
+    },
+    "food-100": {
+      "src": "./images/atlas/food-100.webp",
+      "alt": "淮南牛肉汤的AI艺术呈现"
+    },
+    "food-101": {
+      "src": "./images/atlas/food-101.webp",
+      "alt": "黄山烧饼的AI艺术呈现"
+    },
+    "food-102": {
+      "src": "./images/atlas/food-102.webp",
+      "alt": "土笋冻的AI艺术呈现"
+    },
+    "food-103": {
+      "src": "./images/atlas/food-103.webp",
+      "alt": "藜蒿炒腊肉的AI艺术呈现"
+    },
+    "food-104": {
+      "src": "./images/atlas/food-104.webp",
+      "alt": "兴国米粉鱼的AI艺术呈现"
+    },
+    "food-105": {
+      "src": "./images/atlas/food-105.webp",
+      "alt": "周村烧饼的AI艺术呈现"
+    },
+    "food-106": {
+      "src": "./images/atlas/food-106.webp",
+      "alt": "开封灌汤包的AI艺术呈现"
+    },
+    "food-107": {
+      "src": "./images/atlas/food-107.webp",
+      "alt": "道口烧鸡的AI艺术呈现"
+    },
+    "food-108": {
+      "src": "./images/atlas/food-108.webp",
+      "alt": "长沙米粉的AI艺术呈现"
+    },
+    "food-109": {
+      "src": "./images/atlas/food-109.webp",
+      "alt": "糖油粑粑的AI艺术呈现"
+    },
+    "food-110": {
+      "src": "./images/atlas/food-110.webp",
+      "alt": "广式早茶的AI艺术呈现"
+    },
+    "food-111": {
+      "src": "./images/atlas/food-111.webp",
+      "alt": "双皮奶的AI艺术呈现"
+    },
+    "food-112": {
+      "src": "./images/atlas/food-112.webp",
+      "alt": "潮汕牛肉丸的AI艺术呈现"
+    },
+    "food-113": {
+      "src": "./images/atlas/food-113.webp",
+      "alt": "梧州龟苓膏的AI艺术呈现"
+    },
+    "food-114": {
+      "src": "./images/atlas/food-114.webp",
+      "alt": "钟水饺的AI艺术呈现"
+    },
+    "food-115": {
+      "src": "./images/atlas/food-115.webp",
+      "alt": "赖汤圆的AI艺术呈现"
+    },
+    "food-116": {
+      "src": "./images/atlas/food-116.webp",
+      "alt": "遵义羊肉粉的AI艺术呈现"
+    },
+    "food-117": {
+      "src": "./images/atlas/food-117.webp",
+      "alt": "肠旺面的AI艺术呈现"
+    },
+    "food-118": {
+      "src": "./images/atlas/food-118.webp",
+      "alt": "鲜花饼的AI艺术呈现"
+    },
+    "food-119": {
+      "src": "./images/atlas/food-119.webp",
+      "alt": "饵块的AI艺术呈现"
+    },
+    "food-120": {
+      "src": "./images/atlas/food-120.webp",
+      "alt": "藏面的AI艺术呈现"
+    },
+    "food-121": {
+      "src": "./images/atlas/food-121.webp",
+      "alt": "油泼面的AI艺术呈现"
+    },
+    "food-122": {
+      "src": "./images/atlas/food-122.webp",
+      "alt": "浆水面的AI艺术呈现"
+    },
+    "food-123": {
+      "src": "./images/atlas/food-123.webp",
+      "alt": "甜醅的AI艺术呈现"
+    },
+    "food-124": {
+      "src": "./images/atlas/food-124.webp",
+      "alt": "狗浇尿饼的AI艺术呈现"
+    },
+    "food-125": {
+      "src": "./images/atlas/food-125.webp",
+      "alt": "尕面片的AI艺术呈现"
+    },
+    "food-126": {
+      "src": "./images/atlas/food-126.webp",
+      "alt": "羊肉搓面的AI艺术呈现"
+    },
+    "food-129": {
+      "src": "./images/atlas/food-129.webp",
+      "alt": "葡国鸡的AI艺术呈现"
+    },
+    "food-130": {
+      "src": "./images/atlas/food-130.webp",
+      "alt": "桂林辣椒酱的AI艺术呈现"
+    },
+    "food-131": {
+      "src": "./images/atlas/food-131.webp",
+      "alt": "东山羊的AI艺术呈现"
+    },
+    "food-132": {
+      "src": "./images/atlas/food-132.webp",
+      "alt": "和乐蟹的AI艺术呈现"
+    },
+    "food-133": {
+      "src": "./images/atlas/food-133.webp",
+      "alt": "宜宾燃面的AI艺术呈现"
+    },
+    "food-134": {
+      "src": "./images/atlas/food-134.webp",
+      "alt": "江津米花糖的AI艺术呈现"
+    },
+    "food-135": {
+      "src": "./images/atlas/food-135.webp",
+      "alt": "合川桃片的AI艺术呈现"
+    },
+    "food-136": {
+      "src": "./images/atlas/food-136.webp",
+      "alt": "遵义鸡蛋糕的AI艺术呈现"
+    },
+    "food-137": {
+      "src": "./images/atlas/food-137.webp",
+      "alt": "豆花面的AI艺术呈现"
+    },
+    "food-138": {
+      "src": "./images/atlas/food-138.webp",
+      "alt": "乳扇的AI艺术呈现"
+    },
+    "food-139": {
+      "src": "./images/atlas/food-139.webp",
+      "alt": "菠萝饭的AI艺术呈现"
+    },
+    "food-140": {
+      "src": "./images/atlas/food-140.webp",
+      "alt": "盆菜的AI艺术呈现"
+    },
+    "food-141": {
+      "src": "./images/atlas/food-141.webp",
+      "alt": "茶粿的AI艺术呈现"
+    },
+    "food-142": {
+      "src": "./images/atlas/food-142.webp",
+      "alt": "马介休的AI艺术呈现"
+    },
+    "food-143": {
+      "src": "./images/atlas/food-143.webp",
+      "alt": "梨膏糖的AI艺术呈现"
+    },
+    "food-144": {
+      "src": "./images/atlas/food-144.webp",
+      "alt": "耳朵眼炸糕的AI艺术呈现"
+    },
+    "food-145": {
+      "src": "./images/atlas/food-145.webp",
+      "alt": "担仔面的AI艺术呈现"
+    },
+    "food-146": {
+      "src": "./images/atlas/food-146.webp",
+      "alt": "杏仁饼的AI艺术呈现"
+    },
+    "food-147": {
+      "src": "./images/atlas/food-147.webp",
+      "alt": "驴打滚的AI艺术呈现"
+    },
+    "food-148": {
+      "src": "./images/atlas/food-148.webp",
+      "alt": "豌豆黄的AI艺术呈现"
+    },
+    "food-149": {
+      "src": "./images/atlas/food-149.webp",
+      "alt": "艾窝窝的AI艺术呈现"
+    },
+    "food-150": {
+      "src": "./images/atlas/food-150.webp",
+      "alt": "茶馓的AI艺术呈现"
+    }
   }
 }

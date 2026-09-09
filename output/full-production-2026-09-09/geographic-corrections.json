@@ -1,0 +1,383 @@
+[
+  {
+    "id": "food-013",
+    "name": "朝鲜冷面",
+    "before": {
+      "province": "吉林",
+      "lng": 126.6,
+      "lat": 43.9
+    },
+    "after": {
+      "province": "吉林",
+      "lng": 129.5,
+      "lat": 42.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "延吉"
+    },
+    "sourceIds": [
+      "full-013-1",
+      "full-013-2"
+    ]
+  },
+  {
+    "id": "food-014",
+    "name": "李连贵熏肉大饼",
+    "before": {
+      "province": "吉林",
+      "lng": 126.6,
+      "lat": 43.9
+    },
+    "after": {
+      "province": "吉林",
+      "lng": 124.35,
+      "lat": 43.17,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "四平"
+    },
+    "sourceIds": [
+      "culture-014"
+    ]
+  },
+  {
+    "id": "food-024",
+    "name": "臭鳜鱼",
+    "before": {
+      "province": "安徽",
+      "lng": 117.3,
+      "lat": 31.8
+    },
+    "after": {
+      "province": "安徽",
+      "lng": 118.3,
+      "lat": 29.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "黄山"
+    },
+    "sourceIds": [
+      "culture-024"
+    ]
+  },
+  {
+    "id": "food-044",
+    "name": "文昌鸡",
+    "before": {
+      "province": "海南",
+      "lng": 110.3,
+      "lat": 20
+    },
+    "after": {
+      "province": "海南",
+      "lng": 110.8,
+      "lat": 19.5,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "文昌"
+    },
+    "sourceIds": [
+      "full-044-1",
+      "full-044-2"
+    ]
+  },
+  {
+    "id": "food-052",
+    "name": "过桥米线",
+    "before": {
+      "province": "云南",
+      "lng": 102.7,
+      "lat": 25
+    },
+    "after": {
+      "province": "云南",
+      "lng": 103.4,
+      "lat": 23.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "蒙自"
+    },
+    "sourceIds": [
+      "culture-052"
+    ]
+  },
+  {
+    "id": "food-053",
+    "name": "汽锅鸡",
+    "before": {
+      "province": "云南",
+      "lng": 102.7,
+      "lat": 25
+    },
+    "after": {
+      "province": "云南",
+      "lng": 102.8,
+      "lat": 23.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "建水"
+    },
+    "sourceIds": [
+      "full-053-1",
+      "full-053-2",
+      "full-053-3"
+    ]
+  },
+  {
+    "id": "food-055",
+    "name": "糌粑",
+    "before": {
+      "province": "西藏",
+      "lng": 91.1,
+      "lat": 29.9
+    },
+    "after": {
+      "province": "西藏",
+      "lng": 91.1,
+      "lat": 29.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "拉萨"
+    },
+    "sourceIds": [
+      "full-055-1",
+      "full-055-2"
+    ]
+  },
+  {
+    "id": "food-065",
+    "name": "蚵仔煎",
+    "before": {
+      "province": "台湾",
+      "lng": 121.5,
+      "lat": 25
+    },
+    "after": {
+      "province": "台湾",
+      "lng": 120.2,
+      "lat": 23,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "台南"
+    },
+    "sourceIds": [
+      "full-065-1",
+      "full-065-2"
+    ]
+  },
+  {
+    "id": "food-067",
+    "name": "粽子",
+    "before": {
+      "province": "湖北",
+      "lng": 112.1,
+      "lat": 30.4
+    },
+    "after": {
+      "province": "湖北",
+      "lng": 110.98,
+      "lat": 30.83,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "秭归"
+    },
+    "sourceIds": [
+      "full-067-1",
+      "full-067-2",
+      "full-067-3"
+    ]
+  },
+  {
+    "id": "food-096",
+    "name": "叫化鸡",
+    "before": {
+      "province": "江苏",
+      "lng": 120.6,
+      "lat": 31.3
+    },
+    "after": {
+      "province": "江苏",
+      "lng": 120.75,
+      "lat": 31.65,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "常熟"
+    },
+    "sourceIds": [
+      "full-096-1",
+      "full-096-2"
+    ]
+  },
+  {
+    "id": "food-101",
+    "name": "黄山烧饼",
+    "before": {
+      "province": "安徽",
+      "lng": 118.2,
+      "lat": 30.1
+    },
+    "after": {
+      "province": "安徽",
+      "lng": 118.3,
+      "lat": 29.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "黄山"
+    },
+    "sourceIds": [
+      "full-101-1",
+      "full-101-2"
+    ]
+  },
+  {
+    "id": "food-111",
+    "name": "双皮奶",
+    "before": {
+      "province": "广东",
+      "lng": 113.3,
+      "lat": 23.1
+    },
+    "after": {
+      "province": "广东",
+      "lng": 113.29,
+      "lat": 22.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "顺德"
+    },
+    "sourceIds": [
+      "full-111-1",
+      "full-111-3",
+      "full-111-2"
+    ]
+  },
+  {
+    "id": "food-127",
+    "name": "烤包子",
+    "before": {
+      "province": "新疆",
+      "lng": 87.6,
+      "lat": 43.8
+    },
+    "after": {
+      "province": "新疆",
+      "lng": 75.99,
+      "lat": 39.47,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "喀什"
+    },
+    "sourceIds": [
+      "full-127-1",
+      "full-127-2",
+      "full-127-3"
+    ]
+  },
+  {
+    "id": "food-129",
+    "name": "葡国鸡",
+    "before": {
+      "province": "澳门",
+      "lng": 113.5,
+      "lat": 22.2
+    },
+    "after": {
+      "province": "澳门",
+      "lng": 113.55,
+      "lat": 22.19,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "澳门"
+    },
+    "sourceIds": [
+      "full-129-1",
+      "full-129-2",
+      "full-129-3"
+    ]
+  },
+  {
+    "id": "food-131",
+    "name": "东山羊",
+    "before": {
+      "province": "海南",
+      "lng": 110.5,
+      "lat": 18.8
+    },
+    "after": {
+      "province": "海南",
+      "lng": 110.39,
+      "lat": 18.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "万宁"
+    },
+    "sourceIds": [
+      "full-131-1",
+      "full-131-2",
+      "full-131-3"
+    ]
+  },
+  {
+    "id": "food-132",
+    "name": "和乐蟹",
+    "before": {
+      "province": "海南",
+      "lng": 110.5,
+      "lat": 18.8
+    },
+    "after": {
+      "province": "海南",
+      "lng": 110.39,
+      "lat": 18.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "万宁"
+    },
+    "sourceIds": [
+      "full-132-1",
+      "full-132-2"
+    ]
+  },
+  {
+    "id": "food-137",
+    "name": "豆花面",
+    "before": {
+      "province": "贵州",
+      "lng": 106.7,
+      "lat": 26.6
+    },
+    "after": {
+      "province": "贵州",
+      "lng": 106.9,
+      "lat": 27.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "遵义"
+    },
+    "sourceIds": [
+      "full-137-1",
+      "full-137-2"
+    ]
+  },
+  {
+    "id": "food-148",
+    "name": "豌豆黄",
+    "before": {
+      "province": "北京",
+      "lng": 116.41,
+      "lat": 39.91
+    },
+    "after": {
+      "province": "北京",
+      "lng": 116.4,
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "北京"
+    },
+    "sourceIds": [
+      "full-148-1"
+    ]
+  },
+  {
+    "id": "food-149",
+    "name": "艾窝窝",
+    "before": {
+      "province": "北京",
+      "lng": 116.39,
+      "lat": 39.9
+    },
+    "after": {
+      "province": "北京",
+      "lng": 116.4,
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "北京"
+    },
+    "sourceIds": [
+      "full-149-1"
+    ]
+  }
+]

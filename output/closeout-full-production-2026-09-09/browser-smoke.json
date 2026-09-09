@@ -1,0 +1,10 @@
+{
+  "base": "http://127.0.0.1:4189/foods-map",
+  "at": "2026-09-09T09:36:41.027Z",
+  "featured": 12,
+  "chapters": 12,
+  "longform": true,
+  "mapCanvas": true,
+  "errors": [],
+  "passed": true
+}

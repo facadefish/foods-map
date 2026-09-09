@@ -1,0 +1,4 @@
+const fs=require('fs');
+const c=JSON.parse(fs.readFileSync('data/food-culture.json'));
+exports.add=(n,scope,deck,sources,sections,steps)=>{let id='food-'+String(n).padStart(3,'0'),refs=sources.map(([title,url,publisher],i)=>{let sid='full-'+String(n).padStart(3,'0')+'-'+(i+1);c.sources[sid]={title,url,publisher,checkedAt:'2026-09-09',kind:'公开资料',verification:'已阅读公开页面或搜索返回的正文；只引用所见内容'};return sid});c.items[id]={foodId:id,scope,deck,reviewedAt:'2026-09-09',sections:sections.map(([kind,text,indices])=>({kind,text,sourceIds:(indices||[0]).map(i=>refs[i])})),steps:steps.map(title=>({title,sourceIds:refs}))};c.coverage[id]='source-reviewed';};
+exports.save=()=>{c.checkedAt='2026-09-09';fs.writeFileSync('data/food-culture.json',JSON.stringify(c,null,2)+'\n');console.log(Object.keys(c.items).length+' researched profiles');};

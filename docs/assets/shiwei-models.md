@@ -30,7 +30,7 @@ node scripts/prune_fonts.mjs
 
 地形中间文件输出到 `output/shiwei-shanhe-2026-09-08/terrain-input.json`；模型生成脚本不保存或修改用户 Blender 偏好。重做地形需要现有 DEM 缓存，普通构建不需要缓存。
 
-字体从 Fontsource 的 Noto Serif/Sans SC 字体按实际字符裁剪、合并为 400/500/700 六个 woff2。当前总计 1,325,584 字节，覆盖项目内容；后续运行输出到 `output/font-build/font-output.json`。改文案需重新裁剪，未涵盖任意用户输入的所有汉字，浏览器可用系统字体回退。
+字体从 Fontsource 的 Noto Serif/Sans SC 字体按实际字符裁剪、合并为 400/500/700 六个 woff2。2026-09-09 核对当前总计 1,978,520 字节，包含新增文化资料；运行报告在 `output/font-build/font-output.json`。改文案需重新裁剪，未涵盖任意用户输入的所有汉字，浏览器可用系统字体回退。
 
 ## 来源与授权
 

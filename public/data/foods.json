@@ -7,7 +7,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京",
@@ -25,7 +26,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京"
@@ -42,7 +44,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京",
@@ -61,7 +64,8 @@
     "origin": {
       "province": "天津",
       "lng": 117.2,
-      "lat": 39.1
+      "lat": 39.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "天津"
@@ -78,7 +82,8 @@
     "origin": {
       "province": "河北",
       "lng": 115.5,
-      "lat": 38.9
+      "lat": 38.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河北",
@@ -96,7 +101,8 @@
     "origin": {
       "province": "河北",
       "lng": 114.8,
-      "lat": 38
+      "lat": 38,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河北"
@@ -113,7 +119,8 @@
     "origin": {
       "province": "山西",
       "lng": 112.5,
-      "lat": 37.9
+      "lat": 37.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山西",
@@ -131,7 +138,8 @@
     "origin": {
       "province": "山西",
       "lng": 112.2,
-      "lat": 37.2
+      "lat": 37.2,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山西"
@@ -148,7 +156,8 @@
     "origin": {
       "province": "山西",
       "lng": 112.5,
-      "lat": 37.9
+      "lat": 37.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山西"
@@ -165,7 +174,8 @@
     "origin": {
       "province": "内蒙古",
       "lng": 111.7,
-      "lat": 40.8
+      "lat": 40.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "内蒙古",
@@ -183,7 +193,8 @@
     "origin": {
       "province": "辽宁",
       "lng": 123.4,
-      "lat": 41.8
+      "lat": 41.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "辽宁",
@@ -202,7 +213,8 @@
     "origin": {
       "province": "辽宁",
       "lng": 123.4,
-      "lat": 41.8
+      "lat": 41.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "辽宁"
@@ -218,8 +230,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "吉林",
-      "lng": 126.6,
-      "lat": 43.9
+      "lng": 129.5,
+      "lat": 42.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "延吉"
     },
     "spread": [
       "吉林",
@@ -236,8 +250,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "吉林",
-      "lng": 126.6,
-      "lat": 43.9
+      "lng": 124.35,
+      "lat": 43.17,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "四平"
     },
     "spread": [
       "吉林",
@@ -255,7 +271,8 @@
     "origin": {
       "province": "黑龙江",
       "lng": 126.6,
-      "lat": 45.8
+      "lat": 45.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "黑龙江"
@@ -272,7 +289,8 @@
     "origin": {
       "province": "黑龙江",
       "lng": 126.6,
-      "lat": 45.8
+      "lat": 45.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "黑龙江",
@@ -290,7 +308,8 @@
     "origin": {
       "province": "上海",
       "lng": 121.5,
-      "lat": 31.2
+      "lat": 31.2,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "上海",
@@ -308,7 +327,8 @@
     "origin": {
       "province": "江苏",
       "lng": 118.8,
-      "lat": 32.1
+      "lat": 32.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江苏"
@@ -325,7 +345,8 @@
     "origin": {
       "province": "江苏",
       "lng": 119.4,
-      "lat": 32.4
+      "lat": 32.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江苏",
@@ -343,7 +364,8 @@
     "origin": {
       "province": "江苏",
       "lng": 120.6,
-      "lat": 31.3
+      "lat": 31.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江苏"
@@ -360,7 +382,8 @@
     "origin": {
       "province": "浙江",
       "lng": 120.2,
-      "lat": 30.3
+      "lat": 30.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "浙江"
@@ -377,7 +400,8 @@
     "origin": {
       "province": "浙江",
       "lng": 120.2,
-      "lat": 30.3
+      "lat": 30.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "浙江"
@@ -394,7 +418,8 @@
     "origin": {
       "province": "浙江",
       "lng": 121.5,
-      "lat": 29.9
+      "lat": 29.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "浙江"
@@ -410,8 +435,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "安徽",
-      "lng": 117.3,
-      "lat": 31.8
+      "lng": 118.3,
+      "lat": 29.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "黄山"
     },
     "spread": [
       "安徽"
@@ -428,7 +455,8 @@
     "origin": {
       "province": "安徽",
       "lng": 118.3,
-      "lat": 29.7
+      "lat": 29.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "安徽"
@@ -445,7 +473,8 @@
     "origin": {
       "province": "福建",
       "lng": 119.3,
-      "lat": 26.1
+      "lat": 26.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "福建"
@@ -462,7 +491,8 @@
     "origin": {
       "province": "福建",
       "lng": 117.8,
-      "lat": 26.4
+      "lat": 26.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "福建",
@@ -480,7 +510,8 @@
     "origin": {
       "province": "江西",
       "lng": 115.9,
-      "lat": 28.7
+      "lat": 28.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江西"
@@ -497,7 +528,8 @@
     "origin": {
       "province": "江西",
       "lng": 115.9,
-      "lat": 28.7
+      "lat": 28.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江西"
@@ -514,7 +546,8 @@
     "origin": {
       "province": "山东",
       "lng": 117,
-      "lat": 36.7
+      "lat": 36.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山东"
@@ -531,7 +564,8 @@
     "origin": {
       "province": "山东",
       "lng": 117,
-      "lat": 36.7
+      "lat": 36.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山东"
@@ -548,7 +582,8 @@
     "origin": {
       "province": "山东",
       "lng": 116.4,
-      "lat": 37.4
+      "lat": 37.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山东"
@@ -565,7 +600,8 @@
     "origin": {
       "province": "河南",
       "lng": 113.7,
-      "lat": 34.8
+      "lat": 34.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河南"
@@ -582,7 +618,8 @@
     "origin": {
       "province": "河南",
       "lng": 113.7,
-      "lat": 34.8
+      "lat": 34.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河南"
@@ -599,7 +636,8 @@
     "origin": {
       "province": "河南",
       "lng": 112.4,
-      "lat": 34.6
+      "lat": 34.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河南"
@@ -616,7 +654,8 @@
     "origin": {
       "province": "湖北",
       "lng": 114.3,
-      "lat": 30.6
+      "lat": 30.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "湖北"
@@ -633,7 +672,8 @@
     "origin": {
       "province": "湖北",
       "lng": 114.3,
-      "lat": 30.6
+      "lat": 30.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "湖北"
@@ -650,7 +690,8 @@
     "origin": {
       "province": "湖南",
       "lng": 112.9,
-      "lat": 28.2
+      "lat": 28.2,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "湖南",
@@ -668,7 +709,8 @@
     "origin": {
       "province": "湖南",
       "lng": 112.9,
-      "lat": 28.2
+      "lat": 28.2,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "湖南"
@@ -685,7 +727,8 @@
     "origin": {
       "province": "广东",
       "lng": 113.3,
-      "lat": 23.1
+      "lat": 23.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广东",
@@ -703,7 +746,8 @@
     "origin": {
       "province": "广东",
       "lng": 113.3,
-      "lat": 23.1
+      "lat": 23.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广东"
@@ -720,7 +764,8 @@
     "origin": {
       "province": "广东",
       "lng": 113.3,
-      "lat": 23.1
+      "lat": 23.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广东"
@@ -737,7 +782,8 @@
     "origin": {
       "province": "广西",
       "lng": 110.3,
-      "lat": 25.3
+      "lat": 25.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广西"
@@ -753,8 +799,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "海南",
-      "lng": 110.3,
-      "lat": 20
+      "lng": 110.8,
+      "lat": 19.5,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "文昌"
     },
     "spread": [
       "海南"
@@ -771,7 +819,8 @@
     "origin": {
       "province": "海南",
       "lng": 110.3,
-      "lat": 20
+      "lat": 20,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "海南",
@@ -789,7 +838,8 @@
     "origin": {
       "province": "四川",
       "lng": 104.1,
-      "lat": 30.7
+      "lat": 30.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "四川",
@@ -807,7 +857,8 @@
     "origin": {
       "province": "四川",
       "lng": 104.1,
-      "lat": 30.7
+      "lat": 30.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "四川"
@@ -824,7 +875,8 @@
     "origin": {
       "province": "四川",
       "lng": 104.1,
-      "lat": 30.7
+      "lat": 30.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "四川"
@@ -841,7 +893,8 @@
     "origin": {
       "province": "重庆",
       "lng": 106.5,
-      "lat": 29.6
+      "lat": 29.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "重庆",
@@ -859,7 +912,8 @@
     "origin": {
       "province": "重庆",
       "lng": 106.5,
-      "lat": 29.6
+      "lat": 29.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "重庆",
@@ -877,7 +931,8 @@
     "origin": {
       "province": "贵州",
       "lng": 106.7,
-      "lat": 26.6
+      "lat": 26.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "贵州",
@@ -894,8 +949,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "云南",
-      "lng": 102.7,
-      "lat": 25
+      "lng": 103.4,
+      "lat": 23.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "蒙自"
     },
     "spread": [
       "云南"
@@ -911,8 +968,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "云南",
-      "lng": 102.7,
-      "lat": 25
+      "lng": 102.8,
+      "lat": 23.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "建水"
     },
     "spread": [
       "云南"
@@ -929,7 +988,8 @@
     "origin": {
       "province": "西藏",
       "lng": 91.1,
-      "lat": 29.6
+      "lat": 29.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "西藏",
@@ -947,7 +1007,9 @@
     "origin": {
       "province": "西藏",
       "lng": 91.1,
-      "lat": 29.9
+      "lat": 29.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "拉萨"
     },
     "spread": [
       "西藏",
@@ -965,7 +1027,8 @@
     "origin": {
       "province": "陕西",
       "lng": 108.9,
-      "lat": 34.3
+      "lat": 34.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "陕西"
@@ -982,7 +1045,8 @@
     "origin": {
       "province": "陕西",
       "lng": 108.9,
-      "lat": 34.3
+      "lat": 34.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "陕西"
@@ -999,7 +1063,8 @@
     "origin": {
       "province": "陕西",
       "lng": 108.9,
-      "lat": 34.3
+      "lat": 34.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "陕西"
@@ -1016,7 +1081,8 @@
     "origin": {
       "province": "甘肃",
       "lng": 103.8,
-      "lat": 36.1
+      "lat": 36.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "甘肃",
@@ -1034,7 +1100,8 @@
     "origin": {
       "province": "甘肃",
       "lng": 103.8,
-      "lat": 36.1
+      "lat": 36.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "甘肃"
@@ -1051,7 +1118,8 @@
     "origin": {
       "province": "青海",
       "lng": 101.8,
-      "lat": 36.6
+      "lat": 36.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "青海"
@@ -1068,7 +1136,8 @@
     "origin": {
       "province": "青海",
       "lng": 101.8,
-      "lat": 36.6
+      "lat": 36.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "青海",
@@ -1087,7 +1156,8 @@
     "origin": {
       "province": "宁夏",
       "lng": 106.3,
-      "lat": 38.5
+      "lat": 38.5,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "宁夏"
@@ -1104,7 +1174,8 @@
     "origin": {
       "province": "新疆",
       "lng": 87.6,
-      "lat": 43.8
+      "lat": 43.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "新疆"
@@ -1120,8 +1191,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "台湾",
-      "lng": 121.5,
-      "lat": 25
+      "lng": 120.2,
+      "lat": 23,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "台南"
     },
     "spread": [
       "台湾",
@@ -1139,7 +1212,8 @@
     "origin": {
       "province": "广东",
       "lng": 113.3,
-      "lat": 23.1
+      "lat": 23.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广东",
@@ -1156,8 +1230,10 @@
     "dynasty": "先秦",
     "origin": {
       "province": "湖北",
-      "lng": 112.1,
-      "lat": 30.4
+      "lng": 110.98,
+      "lat": 30.83,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "秭归"
     },
     "spread": [
       "全国"
@@ -1174,7 +1250,8 @@
     "origin": {
       "province": "河南",
       "lng": 113.7,
-      "lat": 34.8
+      "lat": 34.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1191,7 +1268,8 @@
     "origin": {
       "province": "安徽",
       "lng": 116.5,
-      "lat": 32.6
+      "lat": 32.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1208,7 +1286,8 @@
     "origin": {
       "province": "河南",
       "lng": 113.7,
-      "lat": 34.8
+      "lat": 34.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1225,7 +1304,8 @@
     "origin": {
       "province": "山东",
       "lng": 117,
-      "lat": 36.7
+      "lat": 36.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1242,7 +1322,8 @@
     "origin": {
       "province": "浙江",
       "lng": 121.5,
-      "lat": 29.9
+      "lat": 29.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1259,7 +1340,8 @@
     "origin": {
       "province": "湖南",
       "lng": 109.7,
-      "lat": 28.2
+      "lat": 28.2,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "湖南",
@@ -1278,7 +1360,8 @@
     "origin": {
       "province": "福建",
       "lng": 119.3,
-      "lat": 26.1
+      "lat": 26.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1295,7 +1378,8 @@
     "origin": {
       "province": "浙江",
       "lng": 120.2,
-      "lat": 30.3
+      "lat": 30.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1312,7 +1396,8 @@
     "origin": {
       "province": "安徽",
       "lng": 116.5,
-      "lat": 32.6
+      "lat": 32.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "全国"
@@ -1329,7 +1414,8 @@
     "origin": {
       "province": "陕西",
       "lng": 108.9,
-      "lat": 34.3
+      "lat": 34.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "陕西",
@@ -1348,7 +1434,8 @@
     "origin": {
       "province": "甘肃",
       "lng": 103.8,
-      "lat": 36.1
+      "lat": 36.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "甘肃",
@@ -1366,7 +1453,8 @@
     "origin": {
       "province": "新疆",
       "lng": 87.6,
-      "lat": 43.8
+      "lat": 43.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "新疆",
@@ -1384,7 +1472,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京"
@@ -1401,7 +1490,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京"
@@ -1418,7 +1508,8 @@
     "origin": {
       "province": "天津",
       "lng": 117.2,
-      "lat": 39.1
+      "lat": 39.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "天津",
@@ -1436,7 +1527,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京",
@@ -1454,7 +1546,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京"
@@ -1471,7 +1564,8 @@
     "origin": {
       "province": "天津",
       "lng": 117.2,
-      "lat": 39.1
+      "lat": 39.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "天津"
@@ -1488,7 +1582,8 @@
     "origin": {
       "province": "河北",
       "lng": 114.6,
-      "lat": 38.1
+      "lat": 38.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河北"
@@ -1505,7 +1600,8 @@
     "origin": {
       "province": "河北",
       "lng": 114.5,
-      "lat": 38
+      "lat": 38,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河北"
@@ -1522,7 +1618,8 @@
     "origin": {
       "province": "山西",
       "lng": 113.7,
-      "lat": 39.7
+      "lat": 39.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山西"
@@ -1539,7 +1636,8 @@
     "origin": {
       "province": "山西",
       "lng": 112.6,
-      "lat": 37.4
+      "lat": 37.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山西"
@@ -1556,7 +1654,8 @@
     "origin": {
       "province": "内蒙古",
       "lng": 111.7,
-      "lat": 40.8
+      "lat": 40.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "内蒙古",
@@ -1574,7 +1673,8 @@
     "origin": {
       "province": "黑龙江",
       "lng": 126.6,
-      "lat": 45.8
+      "lat": 45.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "黑龙江",
@@ -1592,7 +1692,8 @@
     "origin": {
       "province": "吉林",
       "lng": 126.6,
-      "lat": 43.9
+      "lat": 43.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "吉林",
@@ -1610,7 +1711,8 @@
     "origin": {
       "province": "辽宁",
       "lng": 123.4,
-      "lat": 41.8
+      "lat": 41.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "辽宁"
@@ -1627,7 +1729,8 @@
     "origin": {
       "province": "江苏",
       "lng": 119.4,
-      "lat": 32.4
+      "lat": 32.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江苏"
@@ -1644,7 +1747,8 @@
     "origin": {
       "province": "江苏",
       "lng": 119.4,
-      "lat": 32.4
+      "lat": 32.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江苏"
@@ -1660,8 +1764,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "江苏",
-      "lng": 120.6,
-      "lat": 31.3
+      "lng": 120.75,
+      "lat": 31.65,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "常熟"
     },
     "spread": [
       "江苏"
@@ -1678,7 +1784,8 @@
     "origin": {
       "province": "浙江",
       "lng": 120.2,
-      "lat": 30.3
+      "lat": 30.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "浙江"
@@ -1695,7 +1802,8 @@
     "origin": {
       "province": "浙江",
       "lng": 120.2,
-      "lat": 30.3
+      "lat": 30.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "浙江"
@@ -1712,7 +1820,8 @@
     "origin": {
       "province": "浙江",
       "lng": 120.7,
-      "lat": 28
+      "lat": 28,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "浙江"
@@ -1729,7 +1838,8 @@
     "origin": {
       "province": "安徽",
       "lng": 117,
-      "lat": 32.6
+      "lat": 32.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "安徽"
@@ -1745,8 +1855,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "安徽",
-      "lng": 118.2,
-      "lat": 30.1
+      "lng": 118.3,
+      "lat": 29.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "黄山"
     },
     "spread": [
       "安徽"
@@ -1763,7 +1875,8 @@
     "origin": {
       "province": "福建",
       "lng": 118.1,
-      "lat": 24.5
+      "lat": 24.5,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "福建"
@@ -1780,7 +1893,8 @@
     "origin": {
       "province": "江西",
       "lng": 115.9,
-      "lat": 28.7
+      "lat": 28.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江西"
@@ -1797,7 +1911,8 @@
     "origin": {
       "province": "江西",
       "lng": 115.4,
-      "lat": 26.3
+      "lat": 26.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江西"
@@ -1814,7 +1929,8 @@
     "origin": {
       "province": "山东",
       "lng": 117.9,
-      "lat": 36.8
+      "lat": 36.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "山东"
@@ -1831,7 +1947,8 @@
     "origin": {
       "province": "河南",
       "lng": 114.3,
-      "lat": 34.8
+      "lat": 34.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河南"
@@ -1848,7 +1965,8 @@
     "origin": {
       "province": "河南",
       "lng": 114.5,
-      "lat": 35.6
+      "lat": 35.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "河南"
@@ -1865,7 +1983,8 @@
     "origin": {
       "province": "湖南",
       "lng": 112.9,
-      "lat": 28.2
+      "lat": 28.2,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "湖南"
@@ -1882,7 +2001,8 @@
     "origin": {
       "province": "湖南",
       "lng": 112.9,
-      "lat": 28.2
+      "lat": 28.2,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "湖南"
@@ -1899,7 +2019,8 @@
     "origin": {
       "province": "广东",
       "lng": 113.3,
-      "lat": 23.1
+      "lat": 23.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广东"
@@ -1915,8 +2036,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "广东",
-      "lng": 113.3,
-      "lat": 23.1
+      "lng": 113.29,
+      "lat": 22.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "顺德"
     },
     "spread": [
       "广东"
@@ -1933,7 +2056,8 @@
     "origin": {
       "province": "广东",
       "lng": 116.6,
-      "lat": 23.4
+      "lat": 23.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广东"
@@ -1950,7 +2074,8 @@
     "origin": {
       "province": "广西",
       "lng": 111.3,
-      "lat": 23.5
+      "lat": 23.5,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广西"
@@ -1967,7 +2092,8 @@
     "origin": {
       "province": "四川",
       "lng": 104.1,
-      "lat": 30.7
+      "lat": 30.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "四川"
@@ -1984,7 +2110,8 @@
     "origin": {
       "province": "四川",
       "lng": 104.1,
-      "lat": 30.7
+      "lat": 30.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "四川"
@@ -2001,7 +2128,8 @@
     "origin": {
       "province": "贵州",
       "lng": 106.9,
-      "lat": 27.7
+      "lat": 27.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "贵州"
@@ -2018,7 +2146,8 @@
     "origin": {
       "province": "贵州",
       "lng": 106.7,
-      "lat": 26.6
+      "lat": 26.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "贵州"
@@ -2035,7 +2164,8 @@
     "origin": {
       "province": "云南",
       "lng": 102.7,
-      "lat": 25
+      "lat": 25,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "云南"
@@ -2052,7 +2182,8 @@
     "origin": {
       "province": "云南",
       "lng": 102.7,
-      "lat": 25
+      "lat": 25,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "云南"
@@ -2069,7 +2200,8 @@
     "origin": {
       "province": "西藏",
       "lng": 91.1,
-      "lat": 29.6
+      "lat": 29.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "西藏"
@@ -2086,7 +2218,8 @@
     "origin": {
       "province": "陕西",
       "lng": 108.9,
-      "lat": 34.3
+      "lat": 34.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "陕西"
@@ -2103,7 +2236,8 @@
     "origin": {
       "province": "甘肃",
       "lng": 103.8,
-      "lat": 36.1
+      "lat": 36.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "甘肃",
@@ -2121,7 +2255,8 @@
     "origin": {
       "province": "甘肃",
       "lng": 103.8,
-      "lat": 36.1
+      "lat": 36.1,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "甘肃"
@@ -2138,7 +2273,8 @@
     "origin": {
       "province": "青海",
       "lng": 101.8,
-      "lat": 36.6
+      "lat": 36.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "青海"
@@ -2155,7 +2291,8 @@
     "origin": {
       "province": "青海",
       "lng": 101.8,
-      "lat": 36.6
+      "lat": 36.6,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "青海"
@@ -2172,7 +2309,8 @@
     "origin": {
       "province": "宁夏",
       "lng": 106.3,
-      "lat": 38.5
+      "lat": 38.5,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "宁夏"
@@ -2188,8 +2326,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "新疆",
-      "lng": 87.6,
-      "lat": 43.8
+      "lng": 75.99,
+      "lat": 39.47,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "喀什"
     },
     "spread": [
       "新疆"
@@ -2206,7 +2346,8 @@
     "origin": {
       "province": "新疆",
       "lng": 87.6,
-      "lat": 43.8
+      "lat": 43.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "新疆"
@@ -2222,8 +2363,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "澳门",
-      "lng": 113.5,
-      "lat": 22.2
+      "lng": 113.55,
+      "lat": 22.19,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "澳门"
     },
     "spread": [
       "澳门"
@@ -2240,7 +2383,8 @@
     "origin": {
       "province": "广西",
       "lng": 110.3,
-      "lat": 25.3
+      "lat": 25.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广西"
@@ -2256,8 +2400,10 @@
     "dynasty": "宋元",
     "origin": {
       "province": "海南",
-      "lng": 110.5,
-      "lat": 18.8
+      "lng": 110.39,
+      "lat": 18.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "万宁"
     },
     "spread": [
       "海南"
@@ -2273,8 +2419,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "海南",
-      "lng": 110.5,
-      "lat": 18.8
+      "lng": 110.39,
+      "lat": 18.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "万宁"
     },
     "spread": [
       "海南"
@@ -2291,7 +2439,8 @@
     "origin": {
       "province": "四川",
       "lng": 104.6,
-      "lat": 28.8
+      "lat": 28.8,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "四川"
@@ -2308,7 +2457,8 @@
     "origin": {
       "province": "重庆",
       "lng": 106.3,
-      "lat": 29.3
+      "lat": 29.3,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "重庆"
@@ -2325,7 +2475,8 @@
     "origin": {
       "province": "重庆",
       "lng": 106.3,
-      "lat": 29.9
+      "lat": 29.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "重庆"
@@ -2342,7 +2493,8 @@
     "origin": {
       "province": "贵州",
       "lng": 106.9,
-      "lat": 27.7
+      "lat": 27.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "贵州"
@@ -2358,8 +2510,10 @@
     "dynasty": "明清",
     "origin": {
       "province": "贵州",
-      "lng": 106.7,
-      "lat": 26.6
+      "lng": 106.9,
+      "lat": 27.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "遵义"
     },
     "spread": [
       "贵州"
@@ -2376,7 +2530,8 @@
     "origin": {
       "province": "云南",
       "lng": 100.2,
-      "lat": 25.7
+      "lat": 25.7,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "云南"
@@ -2393,7 +2548,8 @@
     "origin": {
       "province": "云南",
       "lng": 100.8,
-      "lat": 22
+      "lat": 22,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "云南"
@@ -2411,7 +2567,8 @@
     "origin": {
       "province": "香港",
       "lng": 114.06,
-      "lat": 22.44
+      "lat": 22.44,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "香港",
@@ -2429,7 +2586,8 @@
     "origin": {
       "province": "香港",
       "lng": 114.1,
-      "lat": 22.4
+      "lat": 22.4,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "香港",
@@ -2447,7 +2605,8 @@
     "origin": {
       "province": "澳门",
       "lng": 113.55,
-      "lat": 22.19
+      "lat": 22.19,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "澳门"
@@ -2464,7 +2623,8 @@
     "origin": {
       "province": "上海",
       "lng": 121.49,
-      "lat": 31.23
+      "lat": 31.23,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "上海"
@@ -2481,7 +2641,8 @@
     "origin": {
       "province": "天津",
       "lng": 117.19,
-      "lat": 39.13
+      "lat": 39.13,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "天津"
@@ -2498,7 +2659,8 @@
     "origin": {
       "province": "台湾",
       "lng": 120.2,
-      "lat": 23
+      "lat": 23,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "台湾"
@@ -2515,7 +2677,8 @@
     "origin": {
       "province": "广东",
       "lng": 113.39,
-      "lat": 22.52
+      "lat": 22.52,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "广东",
@@ -2533,7 +2696,8 @@
     "origin": {
       "province": "北京",
       "lng": 116.4,
-      "lat": 39.9
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "北京",
@@ -2550,8 +2714,10 @@
     "year": 1750,
     "origin": {
       "province": "北京",
-      "lng": 116.41,
-      "lat": 39.91
+      "lng": 116.4,
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "北京"
     },
     "spread": [
       "北京"
@@ -2567,8 +2733,10 @@
     "year": 1500,
     "origin": {
       "province": "北京",
-      "lng": 116.39,
-      "lat": 39.9
+      "lng": 116.4,
+      "lat": 39.9,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置",
+      "city": "北京"
     },
     "spread": [
       "北京"
@@ -2585,7 +2753,8 @@
     "origin": {
       "province": "江苏",
       "lng": 119.02,
-      "lat": 33.5
+      "lat": 33.5,
+      "locationRole": "地域文化展示点，非唯一发源地或商铺位置"
     },
     "spread": [
       "江苏"

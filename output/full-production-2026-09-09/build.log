@@ -1,0 +1,62 @@
+
+> foods@1.0.0 prebuild
+> npm run sync:data && npm run check
+
+
+> foods@1.0.0 sync:data
+> node -e "const fs=require('node:fs'); for(const name of ['foods','food-images','food-stories','food-culture']) fs.copyFileSync('data/'+name+'.json','public/data/'+name+'.json')"
+
+
+> foods@1.0.0 check
+> node scripts/check_app.mjs && node scripts/check_food_stories.mjs && node scripts/check_shanhe.mjs
+
+App data checks passed: 150 food records, 34 provinces, atlas 51 features, runtime copy in sync.
+Food story checks passed: 7 pilot stories, 7 default-visible, grades A=2 B=4 C=1 D=0.
+SHANHE_CHECK_OK {"points":78,"models":[{"name":"shanhe-relief","vertices":22836,"bytes":1266168},{"name":"dongpo-pork","vertices":7292,"bytes":297156},{"name":"zongzi","vertices":5646,"bytes":241464},{"name":"dumplings","vertices":5412,"bytes":235884},{"name":"mooncake","vertices":10524,"bytes":450940}]}
+
+> foods@1.0.0 build
+> vite build
+
+vite v8.1.5 building client environment for production...
+[2K
+
+/foods-map/images/culture/food-067-scene.webp referenced in /foods-map/images/culture/food-067-scene.webp didn't resolve at build time, it will remain unchanged to be resolved at runtime
+transforming...✓ 63 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                 0.95 kB │ gzip:   0.59 kB
+dist/assets/noto-sans-sc-400-DJa8rkfz.woff2   285.66 kB
+dist/assets/noto-sans-sc-500-7PnvPHyk.woff2   290.04 kB
+dist/assets/noto-sans-sc-700-CAVI14ct.woff2   292.66 kB
+dist/assets/noto-serif-sc-400-shgrw4UP.woff2  365.03 kB
+dist/assets/noto-serif-sc-500-Baiz4ggc.woff2  368.66 kB
+dist/assets/noto-serif-sc-700-Cbi9vDIa.woff2  376.44 kB
+dist/assets/library--RBZYOJc.css               16.36 kB │ gzip:   4.19 kB
+dist/assets/index-CpqSQWRd.css                 50.08 kB │ gzip:  11.43 kB
+dist/assets/maplibre-AjIAKigF.css              69.80 kB │ gzip:  10.11 kB
+dist/assets/rolldown-runtime-BgaNhQyE.js        0.78 kB │ gzip:   0.47 kB
+dist/assets/share-BMOiBgVm.js                   4.69 kB │ gzip:   2.47 kB
+dist/assets/map-BCxRJPnv.js                     6.56 kB │ gzip:   2.97 kB
+dist/assets/shanhe-scene-DooZo-cY.js           14.43 kB │ gzip:   6.29 kB
+dist/assets/library-IzOI8G6g.js                16.87 kB │ gzip:   6.93 kB
+dist/assets/browser-QzokXYNF.js                23.47 kB │ gzip:   8.85 kB
+dist/assets/index-DxclttnZ.js                  92.37 kB │ gzip:  40.62 kB
+dist/assets/three-JiUC8fDd.js                 590.46 kB │ gzip: 148.68 kB
+dist/assets/maplibre-DBMIx7Zh.js              975.69 kB │ gzip: 253.63 kB
+
+✓ built in 1.22s
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+> foods@1.0.0 postbuild
+> node scripts/copy_404.mjs && npm run check:dist
+
+GitHub Pages fallback copied: dist/404.html
+
+> foods@1.0.0 check:dist
+> node scripts/check_app.mjs --dist && node scripts/check_shanhe.mjs --dist
+
+App data checks passed: 150 food records, 34 provinces, atlas 51 features, runtime copy in sync.
+SHANHE_CHECK_OK {"points":78,"models":[{"name":"shanhe-relief","vertices":22836,"bytes":1266168},{"name":"dongpo-pork","vertices":7292,"bytes":297156},{"name":"zongzi","vertices":5646,"bytes":241464},{"name":"dumplings","vertices":5412,"bytes":235884},{"name":"mooncake","vertices":10524,"bytes":450940}]}

@@ -1,0 +1,343 @@
+{
+  "base": "http://127.0.0.1:4189/foods-map",
+  "errors": [],
+  "viewports": [
+    {
+      "width": 1440,
+      "projection": true,
+      "drag": true,
+      "fullStories": 12
+    },
+    {
+      "width": 834,
+      "projection": true,
+      "drag": true,
+      "fullStories": 12
+    },
+    {
+      "width": 390,
+      "projection": true,
+      "drag": true,
+      "fullStories": 12
+    }
+  ],
+  "provinces": [
+    {
+      "region": "北京",
+      "foods": 10,
+      "independentSelection": true
+    },
+    {
+      "region": "天津",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "河北",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "山西",
+      "foods": 5,
+      "independentSelection": true
+    },
+    {
+      "region": "内蒙古",
+      "foods": 2,
+      "independentSelection": true
+    },
+    {
+      "region": "辽宁",
+      "foods": 3,
+      "independentSelection": true
+    },
+    {
+      "region": "吉林",
+      "foods": 3,
+      "independentSelection": true
+    },
+    {
+      "region": "黑龙江",
+      "foods": 3,
+      "independentSelection": true
+    },
+    {
+      "region": "上海",
+      "foods": 2,
+      "independentSelection": true
+    },
+    {
+      "region": "江苏",
+      "foods": 7,
+      "independentSelection": true
+    },
+    {
+      "region": "浙江",
+      "foods": 8,
+      "independentSelection": true
+    },
+    {
+      "region": "安徽",
+      "foods": 6,
+      "independentSelection": true
+    },
+    {
+      "region": "福建",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "江西",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "山东",
+      "foods": 5,
+      "independentSelection": true
+    },
+    {
+      "region": "河南",
+      "foods": 7,
+      "independentSelection": true
+    },
+    {
+      "region": "湖北",
+      "foods": 3,
+      "independentSelection": true
+    },
+    {
+      "region": "湖南",
+      "foods": 5,
+      "independentSelection": true
+    },
+    {
+      "region": "广东",
+      "foods": 8,
+      "independentSelection": true
+    },
+    {
+      "region": "广西",
+      "foods": 3,
+      "independentSelection": true
+    },
+    {
+      "region": "海南",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "四川",
+      "foods": 6,
+      "independentSelection": true
+    },
+    {
+      "region": "重庆",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "贵州",
+      "foods": 5,
+      "independentSelection": true
+    },
+    {
+      "region": "云南",
+      "foods": 6,
+      "independentSelection": true
+    },
+    {
+      "region": "西藏",
+      "foods": 3,
+      "independentSelection": true
+    },
+    {
+      "region": "陕西",
+      "foods": 5,
+      "independentSelection": true
+    },
+    {
+      "region": "甘肃",
+      "foods": 5,
+      "independentSelection": true
+    },
+    {
+      "region": "青海",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "宁夏",
+      "foods": 2,
+      "independentSelection": true
+    },
+    {
+      "region": "新疆",
+      "foods": 4,
+      "independentSelection": true
+    },
+    {
+      "region": "台湾",
+      "foods": 2,
+      "independentSelection": true
+    },
+    {
+      "region": "澳门",
+      "foods": 2,
+      "independentSelection": true
+    },
+    {
+      "region": "香港",
+      "foods": 2,
+      "independentSelection": true
+    }
+  ],
+  "stories": [
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-022"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-067"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-068"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-070"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-001"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-007"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-017"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-023"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-026"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-032"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-046"
+    },
+    {
+      "width": 1440,
+      "href": "/foods-map/story/food-059"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-022"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-067"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-068"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-070"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-001"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-007"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-017"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-023"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-026"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-032"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-046"
+    },
+    {
+      "width": 834,
+      "href": "/foods-map/story/food-059"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-022"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-067"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-068"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-070"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-001"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-007"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-017"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-023"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-026"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-032"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-046"
+    },
+    {
+      "width": 390,
+      "href": "/foods-map/story/food-059"
+    }
+  ],
+  "passed": true
+}

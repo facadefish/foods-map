@@ -22,4 +22,6 @@ NotoSerifSC-OFL.txt / NotoSansSC-OFL.txt。
 现有美食插画、纸纹、品牌图片沿用项目原资产；三维页面不以这些图片替代模型。
 古籍引文及其整理本说明随 data/food-stories.json 保留，每篇故事可展开来源。
 
-青绿图文场景：本轮 OpenAI ImageGen 生成四幅原创场景想象，非历史图像。WebP 随 public/images/culture 交付；项目原图、提示方向、生成记录见 docs/assets/shiwei-culture-illustrations.md。透明模型 PNG 保留作三维降级预览，选集和分享改用场景插画。
+青绿图文场景：OpenAI ImageGen 生成十二幅原创场景想象，非历史图像。WebP 随 public/images/culture 交付；项目原图、提示方向、生成记录见 docs/assets/shiwei-culture-illustrations.md。透明模型 PNG 保留作三维降级预览，选集和分享改用场景插画。
+
+全量150味透明图像（首屏精选十二味）：OpenAI ImageGen 生成的现代美食透明图像，不是历史照片或古法复原。WebP 位于 images/atlas，项目 PNG 原图及提示摘要见 docs/assets/shiwei-atlas-foods.md。首页采用真实三维地形与 DOM 图像投影，四篇故事仍保留菜品 GLB。

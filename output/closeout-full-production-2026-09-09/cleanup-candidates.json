@@ -1,0 +1,26 @@
+[
+  {
+    "path": "scripts/inspect_full_geo.cjs",
+    "bytes": 1068,
+    "sha256": "07e3b3f2b3bf8ca48b752aac731dd0e05192990a1a94b900e0eac7c47fad87bf",
+    "reason": "开发或排错中间文件；正式产物截图与验收脚本已覆盖"
+  },
+  {
+    "path": "output/full-production-2026-09-09/geo-national.png",
+    "bytes": 794259,
+    "sha256": "2beeb7aabd363ca4dba0e7b54ec6be8f86a54ca383a3adc847abd187652a8b4c",
+    "reason": "开发或排错中间文件；正式产物截图与验收脚本已覆盖"
+  },
+  {
+    "path": "output/full-production-2026-09-09/geo-xinjiang.png",
+    "bytes": 812965,
+    "sha256": "b9502054cda9251d3d6953a93d771930c7168405f8b5b34c74084a68517a3ed4",
+    "reason": "开发或排错中间文件；正式产物截图与验收脚本已覆盖"
+  },
+  {
+    "path": "output/full-production-2026-09-09/tablet-hit.png",
+    "bytes": 467536,
+    "sha256": "d07f2c2ec4b698fb91bc3b899eceef9052c1ccc127a06095edd0974d7482d513",
+    "reason": "开发或排错中间文件；正式产物截图与验收脚本已覆盖"
+  }
+]

@@ -25,12 +25,13 @@
 - 本机全局 UV_INDEX_URL 指向清华镜像，跑任何 uv 命令必须前缀 `UV_INDEX_URL=https://pypi.org/simple`，否则会弄脏 uv.lock。
 - 产物验收必须跑真实浏览器：dev server 通过 ≠ 产物通过（2026-09-02 产物缺 worker 文件致白板即为教训）。
 
-## 当前状态（2026-09-08）
+## 当前状态（2026-09-09）
 
-山河食图与四篇图文文化长卷已实现；最新验收见 `docs/shiwei-shanhe-culture-validation-2026-09-08.md`，第一轮记录保留在 `docs/shiwei-shanhe-validation-2026-09-08.md`。`PROGRESS.md` 按日期保留历史；当前限制见 `BLOCKED.md` 首节。本轮未提交、未推送、未部署。
+首页十二味固定地图空间定位；选省聚焦并展开全省食单，选集十二篇完整长卷，150 幅透明食物图；149 篇地域资料加东坡肉长卷覆盖全部 150 味。最新验收见 `docs/full-production-2026-09-09.md`。`PROGRESS.md` 保留历史；限制见 `BLOCKED.md`。本轮全量制作纳入本地提交；未推送、未部署。收尾见 `docs/closeout-full-production-2026-09-09.md`。
 
-- `npm run check` 包含基础资源、7 条文本资料、4 篇文化长卷的来源引用、四幅插画以及真实 GLB/全量点位/运行时副本/worker 内容一致性检查。
-- `scripts/accept_shanhe_culture.cjs` 与 `scripts/accept_shanhe_culture_edges.cjs` 是当前产物浏览器断言；通过 `PLAYWRIGHT_PATH` 指向现有 Playwright，`FOODS_BASE` 指向 preview。其他 accept_shanhe 脚本仅对应各轮历史页面。
+- `npm run check` 包含基础资源、7 条文本资料、12 篇文化长卷的来源引用、十二幅插画以及真实 GLB/全量点位/运行时副本/worker 内容一致性检查。
+- `scripts/accept_full_production.cjs`、`scripts/accept_shanhe_play.cjs` 与 `scripts/accept_shanhe_play_edges.cjs` 是当前产物浏览器断言；region 脚本对应前轮四长卷八小篇，保留历史用途；通过 `PLAYWRIGHT_PATH` 指向现有 Playwright，`FOODS_BASE` 指向 preview。culture 脚本对应前轮页面，不再代表当前首页。
+- `data/food-culture.json` 是149篇地域资料的数据源，构建同步到 public；每段正文及工序保留 sourceIds。`scripts/build_culture_corpus.mjs` 是此次初始编辑导入脚本，不是自动爬虫或日常更新入口。扩充资料与150幅透明图像也纳入 check。
 - 三维模型及字体须随项目交付，不依赖用户生成缓存；重做流程在 `docs/assets/shiwei-models.md`。字体工具依赖项目 `uv sync --dev`，普通 npm build 不需要 Python/Blender。
 - 图文为 DOM，Three.js 负责空间；MapLibre 按探索路由加载。不要同时保活两个 WebGL 实例。
 - 小红书 AppID/业务域名/工具未就绪；只完成 `docs/platforms/xiaohongshu.md` 中的准备，不宣称真机兼容或已发布。

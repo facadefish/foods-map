@@ -1,14 +1,15 @@
 import { getJourney } from './journey-data.js';
 
 export const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
-export const content = { foods: [], byId: new Map(), stories: [], media: { items: {} }, historical: { slices: [] } };
+export const content = { foods: [], byId: new Map(), stories: [], culture: { items: {}, sources: {}, coverage: {} }, media: { items: {} }, historical: { slices: [] } };
 export const h = (value = '') => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#039;');
 export const appUrl = (path = '/') => `${BASE}/${path.replace(/^\/+/, '')}`;
 export const assetUrl = path => appUrl(path.replace(/^\.\//, ''));
 export const getFood = id => content.byId.get(id);
 export const evidenceFor = id => content.stories.find(story => story.foodId === id && story.defaultDisplay !== false && story.evidenceGrade !== 'D');
-export const summaryFor = food => getJourney(food.id)?.summary || evidenceFor(food.id)?.statement || food.desc;
+export const summaryFor = food => content.culture.items[food.id]?.deck || getJourney(food.id)?.summary || evidenceFor(food.id)?.statement || `地域名录中的${food.name}。历史与手艺资料待核。`;
 export const foodHref = food => appUrl(getJourney(food.id) ? `/story/${food.id}` : `/food/${food.id}`);
+export const foodCutout = food => content.media.items[food.id]?.src ? assetUrl(content.media.items[food.id].src) : null;
 export const foodImage = food => {
   const journey = getJourney(food.id);
   return journey ? assetUrl(`images/culture/${journey.id}-scene.webp`) : content.media.items[food.id]?.src ? assetUrl(content.media.items[food.id].src) : null;
@@ -26,9 +27,10 @@ async function readData(path, optional = false) {
 }
 
 export async function loadContent() {
-  const [foods, media, stories, historical] = await Promise.all([
+  const [foods, media, stories, historical, culture] = await Promise.all([
     readData('data/foods.json'), readData('data/food-images.json', true),
     readData('data/food-stories.json', true), readData('map/historical/index.json', true),
+    readData('data/food-culture.json', true),
   ]);
   if (!Array.isArray(foods) || !foods.length) throw new Error('美食资料格式有误');
   content.foods = foods;
@@ -36,6 +38,7 @@ export async function loadContent() {
   content.media = media || { items: {} };
   content.stories = stories?.stories || [];
   content.historical = historical || { slices: [] };
+  content.culture = culture || { items: {}, sources: {}, coverage: {} };
 }
 
 export const DYNASTIES = [

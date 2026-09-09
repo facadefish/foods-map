@@ -9,7 +9,7 @@ const runtimeMedia = JSON.parse(await readFile('public/data/food-images.json', '
 
 assert.deepEqual(runtime, canonical, 'public/data/foods.json must match data/foods.json');
 assert.deepEqual(runtimeMedia, media, 'public/data/food-images.json must match data/food-images.json');
-assert.equal(canonical.length, 150, 'the app must ship the 150 reviewed records');
+assert.equal(canonical.length, 150, 'the app must ship the 150 food records');
 assert.equal(new Set(canonical.map(({ origin }) => origin.province)).size, 34);
 assert.equal(new Set(canonical.map(({ name }) => name.trim())).size, canonical.length);
 assert.equal(new Set(canonical.map(({ id }) => id)).size, canonical.length, 'food ids must be unique');
@@ -40,4 +40,4 @@ if (process.argv.includes('--dist')) {
   assert.deepEqual(built, canonical, 'dist/data/foods.json must match data/foods.json');
 }
 
-console.log(`App data checks passed: 150 reviewed records, 34 provinces, atlas ${atlasFeatures.length} features, runtime copy in sync.`);
+console.log(`App data checks passed: 150 food records, 34 provinces, atlas ${atlasFeatures.length} features, runtime copy in sync.`);

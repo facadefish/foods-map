@@ -1,0 +1,50 @@
+[
+  {
+    "family": "Noto Serif SC",
+    "weight": 400,
+    "name": "noto-serif-sc-400.woff2",
+    "bytes": 365036,
+    "glyphCoverage": 2060,
+    "css": "@font-face {\n  font-family: 'Noto Serif SC';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 400;\n  src: url(./generated-fonts/noto-serif-sc-400.woff2) format('woff2');\n}"
+  },
+  {
+    "family": "Noto Serif SC",
+    "weight": 500,
+    "name": "noto-serif-sc-500.woff2",
+    "bytes": 368668,
+    "glyphCoverage": 2060,
+    "css": "@font-face {\n  font-family: 'Noto Serif SC';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 500;\n  src: url(./generated-fonts/noto-serif-sc-500.woff2) format('woff2');\n}"
+  },
+  {
+    "family": "Noto Serif SC",
+    "weight": 700,
+    "name": "noto-serif-sc-700.woff2",
+    "bytes": 376440,
+    "glyphCoverage": 2060,
+    "css": "@font-face {\n  font-family: 'Noto Serif SC';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 700;\n  src: url(./generated-fonts/noto-serif-sc-700.woff2) format('woff2');\n}"
+  },
+  {
+    "family": "Noto Sans SC",
+    "weight": 400,
+    "name": "noto-sans-sc-400.woff2",
+    "bytes": 285668,
+    "glyphCoverage": 2060,
+    "css": "@font-face {\n  font-family: 'Noto Sans SC';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 400;\n  src: url(./generated-fonts/noto-sans-sc-400.woff2) format('woff2');\n}"
+  },
+  {
+    "family": "Noto Sans SC",
+    "weight": 500,
+    "name": "noto-sans-sc-500.woff2",
+    "bytes": 290048,
+    "glyphCoverage": 2060,
+    "css": "@font-face {\n  font-family: 'Noto Sans SC';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 500;\n  src: url(./generated-fonts/noto-sans-sc-500.woff2) format('woff2');\n}"
+  },
+  {
+    "family": "Noto Sans SC",
+    "weight": 700,
+    "name": "noto-sans-sc-700.woff2",
+    "bytes": 292660,
+    "glyphCoverage": 2060,
+    "css": "@font-face {\n  font-family: 'Noto Sans SC';\n  font-style: normal;\n  font-display: swap;\n  font-weight: 700;\n  src: url(./generated-fonts/noto-sans-sc-700.woff2) format('woff2');\n}"
+  }
+]

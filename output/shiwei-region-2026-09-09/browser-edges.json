@@ -1,0 +1,24 @@
+{
+  "base": "http://127.0.0.1:4189/foods-map",
+  "cases": [
+    {
+      "spa": true,
+      "createdGlContexts": 3,
+      "active": 1,
+      "audioClosed": true
+    },
+    {
+      "contextLoss": true,
+      "readable": true
+    },
+    {
+      "image503": true,
+      "readable": true
+    },
+    {
+      "corpus503": true,
+      "speechUnavailable": true
+    }
+  ],
+  "errors": []
+}

@@ -32,7 +32,7 @@ function collectStrings(value, output) {
 
 function collectCharset() {
   const texts = [];
-  for (const relativePath of ['data/foods.json', 'data/food-stories.json', 'data/food-images.json']) {
+  for (const relativePath of ['data/foods.json', 'data/food-stories.json', 'data/food-images.json', 'data/food-culture.json']) {
     collectStrings(readJson(path.join(ROOT, relativePath)), texts);
   }
 

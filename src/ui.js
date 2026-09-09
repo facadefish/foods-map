@@ -1,4 +1,4 @@
-import { h, appUrl, foodImage, foodHref, summaryFor, evidenceFor } from './content.js';
+import { content, h, appUrl, foodImage, foodHref, summaryFor, evidenceFor } from './content.js';
 import { getJourney } from './journey-data.js';
 import { favorites } from './saved.js';
 
@@ -21,7 +21,7 @@ export function foodArt(food, eager = false) {
 export function foodCard(food, index = 0) {
   const journey = getJourney(food.id);
   const saved = favorites.has(food.id);
-  return `<article class="taste-card" data-card-id="${food.id}" style="--card-order:${index % 12}"><a class="taste-art" data-route href="${foodHref(food)}" aria-label="走近${h(food.name)}">${foodArt(food)}<span class="taste-label">${journey ? '图文长卷' : h(food.origin.province)}</span></a><button class="save-button" type="button" data-action="toggle-favorite" data-food-id="${food.id}" aria-pressed="${saved}" aria-label="${saved ? '取消收藏' : '收藏'}${h(food.name)}">${saved ? '♥' : '♡'}</button><div class="taste-card-copy"><p>${h(journey?.theme || food.origin.province)} <span>·</span> ${journey ? '循味成章' : evidenceFor(food.id) ? '有文可循' : '地方风味'}</p><h2><a data-route href="${foodHref(food)}">${h(food.name)}${arrow}</a></h2><p class="taste-excerpt">${h(summaryFor(food))}</p></div></article>`;
+  return `<article class="taste-card" data-card-id="${food.id}" style="--card-order:${index % 12}"><a class="taste-art" data-route href="${foodHref(food)}" aria-label="走近${h(food.name)}">${foodArt(food)}<span class="taste-label">${journey ? '图文长卷' : h(food.origin.province)}</span></a><button class="save-button" type="button" data-action="toggle-favorite" data-food-id="${food.id}" aria-pressed="${saved}" aria-label="${saved ? '取消收藏' : '收藏'}${h(food.name)}">${saved ? '♥' : '♡'}</button><div class="taste-card-copy"><p>${h(journey?.theme || food.origin.province)} <span>·</span> ${journey ? '循味成章' : (content.culture.items[food.id] || evidenceFor(food.id)) ? '有文可循' : '地方风味'}</p><h2><a data-route href="${foodHref(food)}">${h(food.name)}${arrow}</a></h2><p class="taste-excerpt">${h(summaryFor(food))}</p></div></article>`;
 }
 
 let toastTimer;

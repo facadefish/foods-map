@@ -1,6 +1,6 @@
 # 文档与文件导航
 
-更新：2026-09-08。只从下列现役入口判断当前产品，历史评审和旧规范不再作为实施指令。
+更新：2026-09-09。只从下列现役入口判断当前产品，历史评审和旧规范不再作为实施指令。
 
 ## 现役文档
 
@@ -10,11 +10,11 @@
 | Agent 项目规则 | [AGENTS.md](../AGENTS.md) |
 | 当前进度与限制 | [PROGRESS](../PROGRESS.md) / [BLOCKED](../BLOCKED.md) |
 | 产品与设计依据 | [山河食图与文化长卷](design/shiwei-shanhe.md) |
-| 当前产物证据 | [文化长卷验收](shiwei-shanhe-culture-validation-2026-09-08.md) |
+| 当前产物证据 | [150 味全量制作验收](full-production-2026-09-09.md) |
 | 模型、字体及重建 | [三维与字体资产](assets/shiwei-models.md) |
-| 四幅青绿插画与提示 | [文化插画](assets/shiwei-culture-illustrations.md) |
+| 十二幅青绿插画与批次提示 | [文化插画](assets/shiwei-culture-illustrations.md) |
 | 小红书准备与解阻条件 | [平台适配准备](platforms/xiaohongshu.md) |
-| 本次收尾、人工验收、删除候选 | [收尾记录](closeout-2026-09-08.md) |
+| 本次收尾、人工验收、删除候选 | [本轮全量制作收尾](closeout-full-production-2026-09-09.md)；[此前已完成的清理](closeout-2026-09-08.md) |
 
 ## 持续参考
 
@@ -32,9 +32,10 @@
 
 ## 文件保留原则
 
-- `src/`、`data/`、`public/`、`dist/`、依赖清单与锁文件：当前实现和人工验收产物，保留未提交改动。
-- `scripts/accept_shanhe_culture.cjs` 与 `scripts/accept_shanhe_culture_edges.cjs`：现役浏览器检查；其余四个历史页面断言已按确认删除；历史结果仍保留。
-- `output/shiwei-shanhe-culture-2026-09-08/`：最新验收截图、报告、分享图和 `art-masters/` 原图，保留。
+- `src/`、`data/`、`public/`、`dist/`、依赖清单与锁文件：当前实现和人工验收产物，随本地提交交付。
+- `scripts/accept_full_production.cjs`、`scripts/accept_shanhe_play.cjs` 与 `scripts/accept_shanhe_play_edges.cjs`：现役浏览器检查；region、culture 脚本保留为前轮页面证据。
+- [全量150味独立素材](assets/shiwei-atlas-foods.md) 及 `output/shiwei-shanhe-play-2026-09-08/`：当前截图、报告与十二幅 PNG 原图。
+- `output/shiwei-shanhe-culture-2026-09-08/`：前轮长卷截图、报告、分享图和 `art-masters/` 原图，保留。
 - `output/shiwei-shanhe-2026-09-08/terrain-input.json` 与 `.tmp/dem-cache/`：**仍被重建脚本使用**，不可因日期旧或位于临时目录就删除。
 - `output/shiwei-shanhe-refactor-2026-09-08/model-build.log`、既有历史报告/截图、`docs/references/诗词山河.mp4`、本地源码快照：仍用于追溯和复核，保留。
 - `scripts/` 中旧数据整理脚本未在本次执行或改写；其可能直接修改数据源，不属于日常启动步骤。

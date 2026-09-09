@@ -1,0 +1,28 @@
+{
+  "base": "http://127.0.0.1:4189/foods-map",
+  "cases": [
+    {
+      "width": 1440,
+      "anchorLocked": true,
+      "zhejiangFoods": 8,
+      "points": 3,
+      "shortStories": 8
+    },
+    {
+      "width": 834,
+      "anchorLocked": true,
+      "zhejiangFoods": 8,
+      "points": 3,
+      "shortStories": 8
+    },
+    {
+      "width": 390,
+      "anchorLocked": true,
+      "zhejiangFoods": 8,
+      "points": 3,
+      "shortStories": 8
+    }
+  ],
+  "errors": [],
+  "provinces": 34
+}

@@ -1,0 +1,55 @@
+
+> foods@1.0.0 prebuild
+> npm run sync:data && npm run check
+
+
+> foods@1.0.0 sync:data
+> node -e "const fs=require('node:fs'); for(const name of ['foods','food-images','food-stories','food-culture']) fs.copyFileSync('data/'+name+'.json','public/data/'+name+'.json')"
+
+
+> foods@1.0.0 check
+> node scripts/check_app.mjs && node scripts/check_food_stories.mjs && node scripts/check_shanhe.mjs
+
+App data checks passed: 150 food records, 34 provinces, atlas 51 features, runtime copy in sync.
+Food story checks passed: 7 pilot stories, 7 default-visible, grades A=2 B=4 C=1 D=0.
+SHANHE_CHECK_OK {"points":77,"models":[{"name":"shanhe-relief","vertices":22836,"bytes":1266168},{"name":"dongpo-pork","vertices":7292,"bytes":297156},{"name":"zongzi","vertices":5646,"bytes":241464},{"name":"dumplings","vertices":5412,"bytes":235884},{"name":"mooncake","vertices":10524,"bytes":450940}]}
+
+> foods@1.0.0 build
+> vite build
+
+vite v8.1.5 building client environment for production...
+[2K
+transforming...✓ 63 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                 0.95 kB │ gzip:   0.59 kB
+dist/assets/noto-sans-sc-400-MskrCkpH.woff2   205.66 kB
+dist/assets/noto-sans-sc-500-dBKnZlbu.woff2   208.54 kB
+dist/assets/noto-sans-sc-700-Cp4cKt0a.woff2   210.02 kB
+dist/assets/noto-serif-sc-400-DzbakelT.woff2  261.98 kB
+dist/assets/noto-serif-sc-500-BKLgMRvG.woff2  264.45 kB
+dist/assets/noto-serif-sc-700-DWGxEwiq.woff2  269.98 kB
+dist/assets/library--RBZYOJc.css               16.36 kB │ gzip:   4.19 kB
+dist/assets/index-DilE5bdH.css                 47.47 kB │ gzip:  11.04 kB
+dist/assets/maplibre-AjIAKigF.css              69.80 kB │ gzip:  10.11 kB
+dist/assets/rolldown-runtime-BgaNhQyE.js        0.78 kB │ gzip:   0.47 kB
+dist/assets/share-Db1ZZd2g.js                   4.69 kB │ gzip:   2.47 kB
+dist/assets/map-DLy5SYeU.js                     6.56 kB │ gzip:   2.97 kB
+dist/assets/shanhe-scene-x3FidXla.js           14.07 kB │ gzip:   6.19 kB
+dist/assets/library-DAshKJZg.js                15.99 kB │ gzip:   6.60 kB
+dist/assets/browser-QzokXYNF.js                23.47 kB │ gzip:   8.85 kB
+dist/assets/index-C0XqpZll.js                  58.16 kB │ gzip:  25.56 kB
+dist/assets/three-JiUC8fDd.js                 590.46 kB │ gzip: 148.68 kB
+dist/assets/maplibre-DBMIx7Zh.js              975.69 kB │ gzip: 253.63 kB
+
+✓ built in 823ms
+> foods@1.0.0 postbuild
+> node scripts/copy_404.mjs && npm run check:dist
+
+GitHub Pages fallback copied: dist/404.html
+
+> foods@1.0.0 check:dist
+> node scripts/check_app.mjs --dist && node scripts/check_shanhe.mjs --dist
+
+App data checks passed: 150 food records, 34 provinces, atlas 51 features, runtime copy in sync.
+SHANHE_CHECK_OK {"points":77,"models":[{"name":"shanhe-relief","vertices":22836,"bytes":1266168},{"name":"dongpo-pork","vertices":7292,"bytes":297156},{"name":"zongzi","vertices":5646,"bytes":241464},{"name":"dumplings","vertices":5412,"bytes":235884},{"name":"mooncake","vertices":10524,"bytes":450940}]}

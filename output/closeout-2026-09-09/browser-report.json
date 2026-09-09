@@ -1,0 +1,44 @@
+{
+  "base": "http://127.0.0.1:4189/foods-map",
+  "at": "2026-09-09T00:27:44.918Z",
+  "cases": [
+    {
+      "width": 1440,
+      "height": 900,
+      "featured": 12,
+      "quizCompleted": 12,
+      "corpusArticles": 19,
+      "regionCount": 4,
+      "voiceState": "停止朗读",
+      "errors": []
+    },
+    {
+      "width": 834,
+      "height": 900,
+      "featured": 12,
+      "quizCompleted": 12,
+      "corpusArticles": 19,
+      "regionCount": 4,
+      "voiceState": "停止朗读",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "featured": 12,
+      "quizCompleted": 12,
+      "corpusArticles": 19,
+      "regionCount": 4,
+      "voiceState": "停止朗读",
+      "errors": []
+    },
+    {
+      "fallback": "GLB 503",
+      "readable": true
+    },
+    {
+      "reducedMotion": true
+    }
+  ],
+  "errors": []
+}

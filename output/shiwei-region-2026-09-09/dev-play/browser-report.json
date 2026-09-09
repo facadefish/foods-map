@@ -1,0 +1,19 @@
+{
+  "base": "http://127.0.0.1:4188/foods-map",
+  "at": "2026-09-09T01:37:49.157Z",
+  "cases": [
+    {
+      "width": 1440,
+      "height": 900,
+      "featured": 12,
+      "quizCompleted": 12,
+      "corpusArticles": 19,
+      "regionCount": 4,
+      "voiceState": "停止朗读",
+      "errors": []
+    }
+  ],
+  "errors": [
+    "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-featured-id=\"food-026\"]').locator('img')\u001b[22m\n\u001b[2m    - locator resolved to <img alt=\"\" draggable=\"false\" src=\"/foods-map/images/atlas/food-026.webp\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>东坡肉</span> from <button title=\"东坡肉\" type=\"button\" aria-label=\"浙江：东坡肉\" data-food-ids=\"food-022\" data-featured-id=\"food-022\" data-map-position=\"2.169,0.13925355667198616,1.2059999999999997\" data-anchor-position=\"2.349,0.05925355667198616,1.0259999999999998\" class=\"shanhe-place-label atlas-food-label atlas-dish is-tasted has-seal is-selected\">…</button> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <span>东坡肉</span> from <button title=\"东坡肉\" type=\"button\" aria-label=\"浙江：东坡肉\" data-food-ids=\"food-022\" data-featured-id=\"food-022\" data-map-position=\"2.169,0.13925355667198616,1.2059999999999997\" data-anchor-position=\"2.349,0.05925355667198616,1.0259999999999998\" class=\"shanhe-place-label atlas-food-label atlas-dish is-tasted has-seal is-selected\">…</button> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    55 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <span>东坡肉</span> from <button title=\"东坡肉\" type=\"button\" aria-label=\"浙江：东坡肉\" data-food-ids=\"food-022\" data-featured-id=\"food-022\" data-map-position=\"2.169,0.13925355667198616,1.2059999999999997\" data-anchor-position=\"2.349,0.05925355667198616,1.0259999999999998\" class=\"shanhe-place-label atlas-food-label atlas-dish is-tasted has-seal is-selected\">…</button> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at main (C:\\Users\\xushe\\Documents\\CCprojects\\Foods\\scripts\\accept_shanhe_play.cjs:30:32)"
+  ]
+}

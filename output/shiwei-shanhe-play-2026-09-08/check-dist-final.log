@@ -1,0 +1,6 @@
+
+> foods@1.0.0 check:dist
+> node scripts/check_app.mjs --dist && node scripts/check_shanhe.mjs --dist
+
+App data checks passed: 150 food records, 34 provinces, atlas 51 features, runtime copy in sync.
+SHANHE_CHECK_OK {"points":77,"models":[{"name":"shanhe-relief","vertices":22836,"bytes":1266168},{"name":"dongpo-pork","vertices":7292,"bytes":297156},{"name":"zongzi","vertices":5646,"bytes":241464},{"name":"dumplings","vertices":5412,"bytes":235884},{"name":"mooncake","vertices":10524,"bytes":450940}]}

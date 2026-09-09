@@ -7,7 +7,7 @@
     "doc": "docs"
   },
   "scripts": {
-    "sync:data": "node -e \"const fs=require('node:fs'); for(const name of ['foods','food-images','food-stories']) fs.copyFileSync('data/'+name+'.json','public/data/'+name+'.json')\"",
+    "sync:data": "node -e \"const fs=require('node:fs'); for(const name of ['foods','food-images','food-stories','food-culture']) fs.copyFileSync('data/'+name+'.json','public/data/'+name+'.json')\"",
     "check": "node scripts/check_app.mjs && node scripts/check_food_stories.mjs && node scripts/check_shanhe.mjs",
     "check:dist": "node scripts/check_app.mjs --dist && node scripts/check_shanhe.mjs --dist",
     "predev": "npm run sync:data && npm run check",

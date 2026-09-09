@@ -1,0 +1,110 @@
+[
+  {
+    "id": "food-001",
+    "src": "images/atlas/food-001.webp",
+    "bytes": 118056,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-001.png"
+  },
+  {
+    "id": "food-022",
+    "src": "images/atlas/food-022.webp",
+    "bytes": 94160,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-022.png"
+  },
+  {
+    "id": "food-059",
+    "src": "images/atlas/food-059.webp",
+    "bytes": 108128,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-059.png"
+  },
+  {
+    "id": "food-064",
+    "src": "images/atlas/food-064.webp",
+    "bytes": 125972,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-064.png"
+  },
+  {
+    "id": "food-014",
+    "src": "images/atlas/food-014.webp",
+    "bytes": 98490,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-014.png"
+  },
+  {
+    "id": "food-007",
+    "src": "images/atlas/food-007.webp",
+    "bytes": 73672,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-007.png"
+  },
+  {
+    "id": "food-026",
+    "src": "images/atlas/food-026.webp",
+    "bytes": 57566,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-026.png"
+  },
+  {
+    "id": "food-032",
+    "src": "images/atlas/food-032.webp",
+    "bytes": 97428,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-032.png"
+  },
+  {
+    "id": "food-034",
+    "src": "images/atlas/food-034.webp",
+    "bytes": 97502,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-034.png"
+  },
+  {
+    "id": "food-017",
+    "src": "images/atlas/food-017.webp",
+    "bytes": 90304,
+    "width": 1254,
+    "height": 1254,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-017.png"
+  },
+  {
+    "id": "food-046",
+    "src": "images/atlas/food-046.webp",
+    "bytes": 99570,
+    "width": 1312,
+    "height": 1199,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-046.png"
+  },
+  {
+    "id": "food-052",
+    "src": "images/atlas/food-052.webp",
+    "bytes": 85860,
+    "width": 1374,
+    "height": 1145,
+    "alpha": true,
+    "master": "output\\shiwei-shanhe-play-2026-09-08\\masters\\food-052.png"
+  }
+]

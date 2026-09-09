@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "food-001",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-002",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-003",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-004",
+    "province": "天津",
+    "coordinates": [
+      117.2,
+      39.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-005",
+    "province": "河北",
+    "coordinates": [
+      115.5,
+      38.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-006",
+    "province": "河北",
+    "coordinates": [
+      114.8,
+      38
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-007",
+    "province": "山西",
+    "coordinates": [
+      112.5,
+      37.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-008",
+    "province": "山西",
+    "coordinates": [
+      112.2,
+      37.2
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-009",
+    "province": "山西",
+    "coordinates": [
+      112.5,
+      37.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-010",
+    "province": "内蒙古",
+    "coordinates": [
+      111.7,
+      40.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-011",
+    "province": "辽宁",
+    "coordinates": [
+      123.4,
+      41.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-012",
+    "province": "辽宁",
+    "coordinates": [
+      123.4,
+      41.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-013",
+    "province": "吉林",
+    "coordinates": [
+      129.5,
+      42.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-014",
+    "province": "吉林",
+    "coordinates": [
+      124.35,
+      43.17
+    ],
+    "inside": false
+  },
+  {
+    "id": "food-015",
+    "province": "黑龙江",
+    "coordinates": [
+      126.6,
+      45.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-016",
+    "province": "黑龙江",
+    "coordinates": [
+      126.6,
+      45.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-017",
+    "province": "上海",
+    "coordinates": [
+      121.5,
+      31.2
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-018",
+    "province": "江苏",
+    "coordinates": [
+      118.8,
+      32.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-019",
+    "province": "江苏",
+    "coordinates": [
+      119.4,
+      32.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-020",
+    "province": "江苏",
+    "coordinates": [
+      120.6,
+      31.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-021",
+    "province": "浙江",
+    "coordinates": [
+      120.2,
+      30.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-022",
+    "province": "浙江",
+    "coordinates": [
+      120.2,
+      30.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-023",
+    "province": "浙江",
+    "coordinates": [
+      121.5,
+      29.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-024",
+    "province": "安徽",
+    "coordinates": [
+      118.3,
+      29.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-025",
+    "province": "安徽",
+    "coordinates": [
+      118.3,
+      29.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-026",
+    "province": "福建",
+    "coordinates": [
+      119.3,
+      26.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-027",
+    "province": "福建",
+    "coordinates": [
+      117.8,
+      26.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-028",
+    "province": "江西",
+    "coordinates": [
+      115.9,
+      28.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-029",
+    "province": "江西",
+    "coordinates": [
+      115.9,
+      28.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-030",
+    "province": "山东",
+    "coordinates": [
+      117,
+      36.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-031",
+    "province": "山东",
+    "coordinates": [
+      117,
+      36.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-032",
+    "province": "山东",
+    "coordinates": [
+      116.4,
+      37.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-033",
+    "province": "河南",
+    "coordinates": [
+      113.7,
+      34.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-034",
+    "province": "河南",
+    "coordinates": [
+      113.7,
+      34.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-035",
+    "province": "河南",
+    "coordinates": [
+      112.4,
+      34.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-036",
+    "province": "湖北",
+    "coordinates": [
+      114.3,
+      30.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-037",
+    "province": "湖北",
+    "coordinates": [
+      114.3,
+      30.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-038",
+    "province": "湖南",
+    "coordinates": [
+      112.9,
+      28.2
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-039",
+    "province": "湖南",
+    "coordinates": [
+      112.9,
+      28.2
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-040",
+    "province": "广东",
+    "coordinates": [
+      113.3,
+      23.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-041",
+    "province": "广东",
+    "coordinates": [
+      113.3,
+      23.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-042",
+    "province": "广东",
+    "coordinates": [
+      113.3,
+      23.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-043",
+    "province": "广西",
+    "coordinates": [
+      110.3,
+      25.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-044",
+    "province": "海南",
+    "coordinates": [
+      110.8,
+      19.5
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-045",
+    "province": "海南",
+    "coordinates": [
+      110.3,
+      20
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-046",
+    "province": "四川",
+    "coordinates": [
+      104.1,
+      30.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-047",
+    "province": "四川",
+    "coordinates": [
+      104.1,
+      30.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-048",
+    "province": "四川",
+    "coordinates": [
+      104.1,
+      30.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-049",
+    "province": "重庆",
+    "coordinates": [
+      106.5,
+      29.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-050",
+    "province": "重庆",
+    "coordinates": [
+      106.5,
+      29.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-051",
+    "province": "贵州",
+    "coordinates": [
+      106.7,
+      26.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-052",
+    "province": "云南",
+    "coordinates": [
+      103.4,
+      23.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-053",
+    "province": "云南",
+    "coordinates": [
+      102.8,
+      23.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-054",
+    "province": "西藏",
+    "coordinates": [
+      91.1,
+      29.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-055",
+    "province": "西藏",
+    "coordinates": [
+      91.1,
+      29.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-056",
+    "province": "陕西",
+    "coordinates": [
+      108.9,
+      34.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-057",
+    "province": "陕西",
+    "coordinates": [
+      108.9,
+      34.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-058",
+    "province": "陕西",
+    "coordinates": [
+      108.9,
+      34.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-059",
+    "province": "甘肃",
+    "coordinates": [
+      103.8,
+      36.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-060",
+    "province": "甘肃",
+    "coordinates": [
+      103.8,
+      36.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-061",
+    "province": "青海",
+    "coordinates": [
+      101.8,
+      36.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-062",
+    "province": "青海",
+    "coordinates": [
+      101.8,
+      36.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-063",
+    "province": "宁夏",
+    "coordinates": [
+      106.3,
+      38.5
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-064",
+    "province": "新疆",
+    "coordinates": [
+      87.6,
+      43.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-065",
+    "province": "台湾",
+    "coordinates": [
+      120.2,
+      23
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-066",
+    "province": "广东",
+    "coordinates": [
+      113.3,
+      23.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-067",
+    "province": "湖北",
+    "coordinates": [
+      110.98,
+      30.83
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-068",
+    "province": "河南",
+    "coordinates": [
+      113.7,
+      34.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-069",
+    "province": "安徽",
+    "coordinates": [
+      116.5,
+      32.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-070",
+    "province": "河南",
+    "coordinates": [
+      113.7,
+      34.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-071",
+    "province": "山东",
+    "coordinates": [
+      117,
+      36.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-072",
+    "province": "浙江",
+    "coordinates": [
+      121.5,
+      29.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-073",
+    "province": "湖南",
+    "coordinates": [
+      109.7,
+      28.2
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-074",
+    "province": "福建",
+    "coordinates": [
+      119.3,
+      26.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-075",
+    "province": "浙江",
+    "coordinates": [
+      120.2,
+      30.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-076",
+    "province": "安徽",
+    "coordinates": [
+      116.5,
+      32.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-077",
+    "province": "陕西",
+    "coordinates": [
+      108.9,
+      34.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-078",
+    "province": "甘肃",
+    "coordinates": [
+      103.8,
+      36.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-079",
+    "province": "新疆",
+    "coordinates": [
+      87.6,
+      43.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-080",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-081",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-082",
+    "province": "天津",
+    "coordinates": [
+      117.2,
+      39.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-083",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-084",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-085",
+    "province": "天津",
+    "coordinates": [
+      117.2,
+      39.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-086",
+    "province": "河北",
+    "coordinates": [
+      114.6,
+      38.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-087",
+    "province": "河北",
+    "coordinates": [
+      114.5,
+      38
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-088",
+    "province": "山西",
+    "coordinates": [
+      113.7,
+      39.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-089",
+    "province": "山西",
+    "coordinates": [
+      112.6,
+      37.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-090",
+    "province": "内蒙古",
+    "coordinates": [
+      111.7,
+      40.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-091",
+    "province": "黑龙江",
+    "coordinates": [
+      126.6,
+      45.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-092",
+    "province": "吉林",
+    "coordinates": [
+      126.6,
+      43.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-093",
+    "province": "辽宁",
+    "coordinates": [
+      123.4,
+      41.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-094",
+    "province": "江苏",
+    "coordinates": [
+      119.4,
+      32.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-095",
+    "province": "江苏",
+    "coordinates": [
+      119.4,
+      32.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-096",
+    "province": "江苏",
+    "coordinates": [
+      120.75,
+      31.65
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-097",
+    "province": "浙江",
+    "coordinates": [
+      120.2,
+      30.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-098",
+    "province": "浙江",
+    "coordinates": [
+      120.2,
+      30.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-099",
+    "province": "浙江",
+    "coordinates": [
+      120.7,
+      28
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-100",
+    "province": "安徽",
+    "coordinates": [
+      117,
+      32.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-101",
+    "province": "安徽",
+    "coordinates": [
+      118.3,
+      29.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-102",
+    "province": "福建",
+    "coordinates": [
+      118.1,
+      24.5
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-103",
+    "province": "江西",
+    "coordinates": [
+      115.9,
+      28.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-104",
+    "province": "江西",
+    "coordinates": [
+      115.4,
+      26.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-105",
+    "province": "山东",
+    "coordinates": [
+      117.9,
+      36.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-106",
+    "province": "河南",
+    "coordinates": [
+      114.3,
+      34.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-107",
+    "province": "河南",
+    "coordinates": [
+      114.5,
+      35.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-108",
+    "province": "湖南",
+    "coordinates": [
+      112.9,
+      28.2
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-109",
+    "province": "湖南",
+    "coordinates": [
+      112.9,
+      28.2
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-110",
+    "province": "广东",
+    "coordinates": [
+      113.3,
+      23.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-111",
+    "province": "广东",
+    "coordinates": [
+      113.29,
+      22.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-112",
+    "province": "广东",
+    "coordinates": [
+      116.6,
+      23.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-113",
+    "province": "广西",
+    "coordinates": [
+      111.3,
+      23.5
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-114",
+    "province": "四川",
+    "coordinates": [
+      104.1,
+      30.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-115",
+    "province": "四川",
+    "coordinates": [
+      104.1,
+      30.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-116",
+    "province": "贵州",
+    "coordinates": [
+      106.9,
+      27.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-117",
+    "province": "贵州",
+    "coordinates": [
+      106.7,
+      26.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-118",
+    "province": "云南",
+    "coordinates": [
+      102.7,
+      25
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-119",
+    "province": "云南",
+    "coordinates": [
+      102.7,
+      25
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-120",
+    "province": "西藏",
+    "coordinates": [
+      91.1,
+      29.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-121",
+    "province": "陕西",
+    "coordinates": [
+      108.9,
+      34.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-122",
+    "province": "甘肃",
+    "coordinates": [
+      103.8,
+      36.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-123",
+    "province": "甘肃",
+    "coordinates": [
+      103.8,
+      36.1
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-124",
+    "province": "青海",
+    "coordinates": [
+      101.8,
+      36.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-125",
+    "province": "青海",
+    "coordinates": [
+      101.8,
+      36.6
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-126",
+    "province": "宁夏",
+    "coordinates": [
+      106.3,
+      38.5
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-127",
+    "province": "新疆",
+    "coordinates": [
+      75.99,
+      39.47
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-128",
+    "province": "新疆",
+    "coordinates": [
+      87.6,
+      43.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-129",
+    "province": "澳门",
+    "coordinates": [
+      113.55,
+      22.19
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-130",
+    "province": "广西",
+    "coordinates": [
+      110.3,
+      25.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-131",
+    "province": "海南",
+    "coordinates": [
+      110.39,
+      18.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-132",
+    "province": "海南",
+    "coordinates": [
+      110.39,
+      18.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-133",
+    "province": "四川",
+    "coordinates": [
+      104.6,
+      28.8
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-134",
+    "province": "重庆",
+    "coordinates": [
+      106.3,
+      29.3
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-135",
+    "province": "重庆",
+    "coordinates": [
+      106.3,
+      29.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-136",
+    "province": "贵州",
+    "coordinates": [
+      106.9,
+      27.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-137",
+    "province": "贵州",
+    "coordinates": [
+      106.9,
+      27.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-138",
+    "province": "云南",
+    "coordinates": [
+      100.2,
+      25.7
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-139",
+    "province": "云南",
+    "coordinates": [
+      100.8,
+      22
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-140",
+    "province": "香港",
+    "coordinates": [
+      114.06,
+      22.44
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-141",
+    "province": "香港",
+    "coordinates": [
+      114.1,
+      22.4
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-142",
+    "province": "澳门",
+    "coordinates": [
+      113.55,
+      22.19
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-143",
+    "province": "上海",
+    "coordinates": [
+      121.49,
+      31.23
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-144",
+    "province": "天津",
+    "coordinates": [
+      117.19,
+      39.13
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-145",
+    "province": "台湾",
+    "coordinates": [
+      120.2,
+      23
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-146",
+    "province": "广东",
+    "coordinates": [
+      113.39,
+      22.52
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-147",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-148",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-149",
+    "province": "北京",
+    "coordinates": [
+      116.4,
+      39.9
+    ],
+    "inside": true
+  },
+  {
+    "id": "food-150",
+    "province": "江苏",
+    "coordinates": [
+      119.02,
+      33.5
+    ],
+    "inside": true
+  }
+]
