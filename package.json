@@ -1,7 +1,11 @@
 {
   "name": "foods",
   "version": "1.0.0",
-  "description": "",
+  "description": "中华美食三维地图与文化图鉴：150 味、34 处风土、12 篇长卷，逐段标注出处。A 3D atlas of Chinese food culture, built with MapLibre and Three.js.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facadefish/foods-map.git"
+  },
   "main": "index.js",
   "directories": {
     "doc": "docs"
@@ -17,7 +21,20 @@
     "postbuild": "node scripts/copy_404.mjs && npm run check:dist",
     "preview": "vite preview"
   },
-  "keywords": [],
+  "keywords": [
+    "chinese-food",
+    "chinese-cuisine",
+    "food-culture",
+    "food-map",
+    "3d-map",
+    "maplibre",
+    "threejs",
+    "data-visualization",
+    "vite",
+    "static-site",
+    "cultural-atlas",
+    "china"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
