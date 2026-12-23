@@ -16,6 +16,7 @@ each claim carrying a source you can open. A static front end with no backend �
 <p align="center">
   <a href="#license"><img alt="License: MIT + CC BY-NC 4.0" src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY--NC%204.0-2f6f4e?style=flat-square"></a>
   <a href="https://facadefish.github.io/foods-map/"><img alt="Live demo on GitHub Pages" src="https://img.shields.io/badge/demo-GitHub%20Pages-8a5a2b?style=flat-square"></a>
+  <a href="https://github.com/facadefish/foods-map/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/facadefish/foods-map/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="150 dishes" src="https://img.shields.io/badge/data-150%20dishes-b5651d?style=flat-square">
   <img alt="34 regions" src="https://img.shields.io/badge/regions-34-6b7f6a?style=flat-square">
   <img alt="12 long-form stories" src="https://img.shields.io/badge/chapters-12-3d5a4a?style=flat-square">
@@ -221,6 +222,8 @@ foods-map/
 The data sources live in `data/`; after changing copy, re-run font subsetting (see [3D and font assets](docs/assets/shiwei-models.md)). The build emits `dist/404.html` for GitHub Pages deep links.
 
 More docs: [documentation index](docs/README.md) (current, historical and rebuild inputs), [design rationale](docs/design/shiwei-shanhe.md), and [assets](docs/assets/) (models, fonts, food images and illustrations).
+
+On every pull request and every push to a branch other than `master`, [GitHub Actions CI](.github/workflows/ci.yml) runs `npm ci`, `npm run check` and `npm run build` on a full checkout.
 
 Corrections — a dead source, a wrong date — are welcome as issues with a checkable reference. Changes that would turn the project into an account system or add a backend are out of scope.
 

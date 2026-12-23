@@ -16,6 +16,7 @@
 <p align="center">
   <a href="#license"><img alt="License: MIT + CC BY-NC 4.0" src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY--NC%204.0-2f6f4e?style=flat-square"></a>
   <a href="https://facadefish.github.io/foods-map/"><img alt="Live demo on GitHub Pages" src="https://img.shields.io/badge/demo-GitHub%20Pages-8a5a2b?style=flat-square"></a>
+  <a href="https://github.com/facadefish/foods-map/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/facadefish/foods-map/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="150 dishes" src="https://img.shields.io/badge/data-150%20dishes-b5651d?style=flat-square">
   <img alt="34 regions" src="https://img.shields.io/badge/regions-34-6b7f6a?style=flat-square">
   <img alt="12 long-form stories" src="https://img.shields.io/badge/chapters-12-3d5a4a?style=flat-square">
@@ -221,6 +222,8 @@ foods-map/
 数据源在 `data/`；改文案后需重跑字体裁剪（见 [三维与字体资产](docs/assets/shiwei-models.md)）。构建会生成 `dist/404.html`，支持 GitHub Pages 深链回退。
 
 更多文档：[文档与文件导航](docs/README.md)（现役、历史与重建输入分类）、[全站设计依据](docs/design/shiwei-shanhe.md)、[资产说明](docs/assets/)（模型、字体、食物图与插画）。
+
+每次 pull request 或向非 `master` 分支 push，[GitHub Actions CI](.github/workflows/ci.yml) 都会在完整 checkout 上跑 `npm ci`、`npm run check` 与 `npm run build`。
 
 内容纠错（出处失效、年代有误）欢迎开 Issue，附上可核对的来源；不接受把项目改成账号体系或后端的改动。
 
